@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "revision": "student-library-launch-3",
+  "revision": "student-library-launch-5",
   "subjects": [
     {
       "id": "fb01060e1ab82176959e",
@@ -54,19 +54,19 @@
       "id": "213bdf9e0e93ea02a480",
       "title": "Physics",
       "standard": 12,
-      "launchState": "coming_soon"
+      "launchState": "live"
     },
     {
       "id": "ac7179ba6693589c3f02",
       "title": "Chemistry",
       "standard": 12,
-      "launchState": "coming_soon"
+      "launchState": "live"
     },
     {
       "id": "c75caa61b8a4ae6a06b4",
       "title": "Mathematics",
       "standard": 12,
-      "launchState": "coming_soon"
+      "launchState": "live"
     },
     {
       "id": "f7cb8fa5e7569b7552b7",
@@ -286,6 +286,186 @@
   ],
   "items": [
     {
+      "id": "hsc_physics_feb_2025",
+      "standard": 12,
+      "section": "past_papers",
+      "subjectId": "213bdf9e0e93ea02a480",
+      "title": "Physics - Feb 25",
+      "format": "pdf",
+      "availability": "published",
+      "year": 2025,
+      "provider": null,
+      "parentReleaseDates": [],
+      "asset": {
+        "id": "hsc_physics_feb_2025",
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/hsc/hsc-physics-feb-2025.pdf",
+        "size": "300 KB",
+        "title": "Physics - Feb 25",
+        "bundledAsset": "assets/library/papers/hsc-physics-feb-2025.pdf"
+      },
+      "attachments": {}
+    },
+    {
+      "id": "hsc_physics_feb_2026",
+      "standard": 12,
+      "section": "past_papers",
+      "subjectId": "213bdf9e0e93ea02a480",
+      "title": "Physics - Feb 26",
+      "format": "pdf",
+      "availability": "published",
+      "year": 2026,
+      "provider": null,
+      "parentReleaseDates": [],
+      "asset": {
+        "id": "hsc_physics_feb_2026",
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/hsc/hsc-physics-feb-2026.pdf",
+        "size": "304 KB",
+        "title": "Physics - Feb 26",
+        "bundledAsset": "assets/library/papers/hsc-physics-feb-2026.pdf"
+      },
+      "attachments": {}
+    },
+    {
+      "id": "hsc_physics_jul_2026",
+      "standard": 12,
+      "section": "past_papers",
+      "subjectId": "213bdf9e0e93ea02a480",
+      "title": "Physics - July 26",
+      "format": "pdf",
+      "availability": "published",
+      "year": 2026,
+      "provider": null,
+      "parentReleaseDates": [],
+      "asset": {
+        "id": "hsc_physics_jul_2026",
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/hsc/hsc-physics-jul-2026.pdf",
+        "size": "297 KB",
+        "title": "Physics - July 26",
+        "bundledAsset": "assets/library/papers/hsc-physics-jul-2026.pdf"
+      },
+      "attachments": {}
+    },
+    {
+      "id": "hsc_chemistry_jul_2024",
+      "standard": 12,
+      "section": "past_papers",
+      "subjectId": "ac7179ba6693589c3f02",
+      "title": "Chemistry - July 24",
+      "format": "pdf",
+      "availability": "published",
+      "year": 2024,
+      "provider": null,
+      "parentReleaseDates": [],
+      "asset": {
+        "id": "hsc_chemistry_jul_2024",
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/hsc/hsc-chemistry-jul-2024.pdf",
+        "size": "408 KB",
+        "title": "Chemistry - July 24",
+        "bundledAsset": "assets/library/papers/hsc-chemistry-jul-2024.pdf"
+      },
+      "attachments": {}
+    },
+    {
+      "id": "hsc_chemistry_feb_2026",
+      "standard": 12,
+      "section": "past_papers",
+      "subjectId": "ac7179ba6693589c3f02",
+      "title": "Chemistry - Feb 26",
+      "format": "pdf",
+      "availability": "published",
+      "year": 2026,
+      "provider": null,
+      "parentReleaseDates": [],
+      "asset": {
+        "id": "hsc_chemistry_feb_2026",
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/hsc/hsc-chemistry-feb-2026.pdf",
+        "size": "428 KB",
+        "title": "Chemistry - Feb 26",
+        "bundledAsset": "assets/library/papers/hsc-chemistry-feb-2026.pdf"
+      },
+      "attachments": {}
+    },
+    {
+      "id": "hsc_chemistry_jun_2026",
+      "standard": 12,
+      "section": "past_papers",
+      "subjectId": "ac7179ba6693589c3f02",
+      "title": "Chemistry - June 26",
+      "format": "pdf",
+      "availability": "published",
+      "year": 2026,
+      "provider": null,
+      "parentReleaseDates": [],
+      "asset": {
+        "id": "hsc_chemistry_jun_2026",
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/hsc/hsc-chemistry-jun-2026.pdf",
+        "size": "417 KB",
+        "title": "Chemistry - June 26",
+        "bundledAsset": "assets/library/papers/hsc-chemistry-jun-2026.pdf"
+      },
+      "attachments": {}
+    },
+    {
+      "id": "hsc_maths_jul_2026",
+      "standard": 12,
+      "section": "past_papers",
+      "subjectId": "c75caa61b8a4ae6a06b4",
+      "title": "Maths - July 26",
+      "format": "pdf",
+      "availability": "published",
+      "year": 2026,
+      "provider": null,
+      "parentReleaseDates": [],
+      "asset": {
+        "id": "hsc_maths_jul_2026",
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/hsc/hsc-maths-jul-2026.pdf",
+        "size": "302 KB",
+        "title": "Maths - July 26",
+        "bundledAsset": "assets/library/papers/hsc-maths-jul-2026.pdf"
+      },
+      "attachments": {}
+    },
+    {
+      "id": "algebra_june_2026_paperplus",
+      "standard": 10,
+      "section": "past_papers",
+      "subjectId": "fb01060e1ab82176959e",
+      "title": "Maths 1 - June 26",
+      "format": "pdf",
+      "availability": "published",
+      "year": 2026,
+      "provider": null,
+      "parentReleaseDates": [],
+      "asset": {
+        "id": "algebra_june_2026_paperplus",
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/algebra/algebra-june-2026-paperplus.pdf",
+        "size": "296 KB",
+        "title": "Maths 1 - June 26",
+        "bundledAsset": "assets/library/papers/algebra-june-2026-paperplus.pdf"
+      },
+      "attachments": {}
+    },
+    {
+      "id": "algebra_mar_2026_paperplus",
+      "standard": 10,
+      "section": "past_papers",
+      "subjectId": "fb01060e1ab82176959e",
+      "title": "Maths 1 - Mar 26",
+      "format": "pdf",
+      "availability": "published",
+      "year": 2026,
+      "provider": null,
+      "parentReleaseDates": [],
+      "asset": {
+        "id": "algebra_mar_2026_paperplus",
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/algebra/algebra-march-2026-paperplus.pdf",
+        "size": "280 KB",
+        "title": "Maths 1 - Mar 26",
+        "bundledAsset": "assets/library/papers/algebra-march-2026-paperplus.pdf"
+      },
+      "attachments": {}
+    },
+    {
       "id": "354ab9f5551a0fde3056",
       "standard": 10,
       "section": "past_papers",
@@ -295,9 +475,10 @@
       "availability": "published",
       "asset": {
         "id": "maths1_2024",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/School/Std-10/Maths-1/10th-Maths 1-july 2025.pdf",
-        "size": "1 MB",
-        "title": "Maths 1 - July 25"
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/algebra/algebra-july-2025-paperplus.pdf",
+        "size": "293 KB",
+        "title": "Maths 1 - July 25",
+        "bundledAsset": "assets/library/papers/algebra-july-2025-paperplus.pdf"
       },
       "attachments": {
         "answerKey": {
@@ -320,7 +501,13 @@
           "Mathematics 1"
         ]
       },
-      "year": 2025
+      "year": 2025,
+      "previousAsset": {
+        "id": "maths1_2024",
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/School/Std-10/Maths-1/10th-Maths 1-july 2025.pdf",
+        "size": "1 MB",
+        "title": "Maths 1 - July 25"
+      }
     },
     {
       "id": "751426a06c89ec9d8422",
@@ -332,9 +519,10 @@
       "availability": "published",
       "asset": {
         "id": "maths1_2024",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/School/Std-10/Maths-1/10th-Maths 1-Mar 2025.pdf",
-        "size": "1 MB",
-        "title": "Maths 1 - Mar 25"
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/algebra/algebra-march-2025-paperplus.pdf",
+        "size": "294 KB",
+        "title": "Maths 1 - Mar 25",
+        "bundledAsset": "assets/library/papers/algebra-march-2025-paperplus.pdf"
       },
       "attachments": {},
       "provider": null,
@@ -350,7 +538,13 @@
           "Mathematics 1"
         ]
       },
-      "year": 2025
+      "year": 2025,
+      "previousAsset": {
+        "id": "maths1_2024",
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/School/Std-10/Maths-1/10th-Maths 1-Mar 2025.pdf",
+        "size": "1 MB",
+        "title": "Maths 1 - Mar 25"
+      }
     },
     {
       "id": "cb236da68c7966c07344",
@@ -362,9 +556,10 @@
       "availability": "published",
       "asset": {
         "id": "maths1_2024",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/School/Std-10/Maths-1/10th-Maths 1-july 2024.pdf",
-        "size": "1 MB",
-        "title": "Maths 1 - July 24"
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/algebra/algebra-july-2024-paperplus.pdf",
+        "size": "280 KB",
+        "title": "Maths 1 - July 24",
+        "bundledAsset": "assets/library/papers/algebra-july-2024-paperplus.pdf"
       },
       "attachments": {},
       "provider": null,
@@ -380,7 +575,13 @@
           "Mathematics 1"
         ]
       },
-      "year": 2024
+      "year": 2024,
+      "previousAsset": {
+        "id": "maths1_2024",
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/School/Std-10/Maths-1/10th-Maths 1-july 2024.pdf",
+        "size": "1 MB",
+        "title": "Maths 1 - July 24"
+      }
     },
     {
       "id": "6df395a545a44b3a96b6",
@@ -392,9 +593,10 @@
       "availability": "published",
       "asset": {
         "id": "maths1_2024",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/School/Std-10/Maths-1/10th-Maths 1-Mar 2024.pdf",
-        "size": "1 MB",
-        "title": "Maths 1 - Mar 24"
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/algebra/algebra-march-2024-paperplus.pdf",
+        "size": "296 KB",
+        "title": "Maths 1 - Mar 24",
+        "bundledAsset": "assets/library/papers/algebra-march-2024-paperplus.pdf"
       },
       "attachments": {},
       "provider": null,
@@ -410,7 +612,13 @@
           "Mathematics 1"
         ]
       },
-      "year": 2024
+      "year": 2024,
+      "previousAsset": {
+        "id": "maths1_2024",
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/School/Std-10/Maths-1/10th-Maths 1-Mar 2024.pdf",
+        "size": "1 MB",
+        "title": "Maths 1 - Mar 24"
+      }
     },
     {
       "id": "688e1de1099a825914e2",
@@ -422,9 +630,10 @@
       "availability": "published",
       "asset": {
         "id": "maths1_2024",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/School/Std-10/Maths-1/10th-Maths 1-july 2023.pdf",
-        "size": "1 MB",
-        "title": "Maths 1 - July 23"
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/algebra/algebra-july-2023-paperplus.pdf",
+        "size": "290 KB",
+        "title": "Maths 1 - July 23",
+        "bundledAsset": "assets/library/papers/algebra-july-2023-paperplus.pdf"
       },
       "attachments": {},
       "provider": null,
@@ -440,7 +649,13 @@
           "Mathematics 1"
         ]
       },
-      "year": 2023
+      "year": 2023,
+      "previousAsset": {
+        "id": "maths1_2024",
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/School/Std-10/Maths-1/10th-Maths 1-july 2023.pdf",
+        "size": "1 MB",
+        "title": "Maths 1 - July 23"
+      }
     },
     {
       "id": "66d71501d8ca5c935fad",
@@ -452,9 +667,10 @@
       "availability": "published",
       "asset": {
         "id": "maths1_2024",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/School/Std-10/Maths-1/10th-Maths 1-Mar 2023.pdf",
-        "size": "1 MB",
-        "title": "Maths 1 - Mar 23"
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/algebra/algebra-march-2023-paperplus.pdf",
+        "size": "286 KB",
+        "title": "Maths 1 - Mar 23",
+        "bundledAsset": "assets/library/papers/algebra-march-2023-paperplus.pdf"
       },
       "attachments": {},
       "provider": null,
@@ -470,7 +686,13 @@
           "Mathematics 1"
         ]
       },
-      "year": 2023
+      "year": 2023,
+      "previousAsset": {
+        "id": "maths1_2024",
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/School/Std-10/Maths-1/10th-Maths 1-Mar 2023.pdf",
+        "size": "1 MB",
+        "title": "Maths 1 - Mar 23"
+      }
     },
     {
       "id": "ba930be894e620ed8aa2",
@@ -1573,9 +1795,10 @@
       "availability": "published",
       "asset": {
         "id": "phy_12_jun25",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Physics-Question Paper-Jun 25.pdf",
-        "size": "1 MB",
-        "title": "Physics - June 25"
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/hsc/hsc-physics-jun-2025.pdf",
+        "size": "303 KB",
+        "title": "Physics - June 25",
+        "bundledAsset": "assets/library/papers/hsc-physics-jun-2025.pdf"
       },
       "attachments": {
         "answerKey": {
@@ -1597,7 +1820,13 @@
           "Physics"
         ]
       },
-      "year": 2025
+      "year": 2025,
+      "previousAsset": {
+        "id": "phy_12_jun25",
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Physics-Question Paper-Jun 25.pdf",
+        "size": "1 MB",
+        "title": "Physics - June 25"
+      }
     },
     {
       "id": "4b701c5bc317f371337e",
@@ -1609,9 +1838,10 @@
       "availability": "published",
       "asset": {
         "id": "phy_12_jul24",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Physics-Question Paper-Jul 24.pdf",
-        "size": "1 MB",
-        "title": "Physics - July 24"
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/hsc/hsc-physics-jul-2024.pdf",
+        "size": "271 KB",
+        "title": "Physics - July 24",
+        "bundledAsset": "assets/library/papers/hsc-physics-jul-2024.pdf"
       },
       "attachments": {
         "answerKey": {
@@ -1633,7 +1863,13 @@
           "Physics"
         ]
       },
-      "year": 2024
+      "year": 2024,
+      "previousAsset": {
+        "id": "phy_12_jul24",
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Physics-Question Paper-Jul 24.pdf",
+        "size": "1 MB",
+        "title": "Physics - July 24"
+      }
     },
     {
       "id": "a0c165cb70a47b9ecf15",
@@ -1681,9 +1917,10 @@
       "availability": "published",
       "asset": {
         "id": "phy_12_jul23",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Physics-Question Paper-Jul 23.pdf",
-        "size": "1 MB",
-        "title": "Physics - July 23"
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/hsc/hsc-physics-jul-2023.pdf",
+        "size": "283 KB",
+        "title": "Physics - July 23",
+        "bundledAsset": "assets/library/papers/hsc-physics-jul-2023.pdf"
       },
       "attachments": {
         "answerKey": {
@@ -1705,21 +1942,28 @@
           "Physics"
         ]
       },
-      "year": 2023
+      "year": 2023,
+      "previousAsset": {
+        "id": "phy_12_jul23",
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Physics-Question Paper-Jul 23.pdf",
+        "size": "1 MB",
+        "title": "Physics - July 23"
+      }
     },
     {
       "id": "0ef9275ba5b822a19f90",
       "standard": 12,
       "section": "past_papers",
       "subjectId": "213bdf9e0e93ea02a480",
-      "title": "Physics - Mar 23",
+      "title": "Physics - Feb 23",
       "format": "pdf",
       "availability": "unavailable",
       "asset": {
         "id": "phy_12_mar23",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Physics-Question Paper-Mar 23.pdf",
-        "size": "1 MB",
-        "title": "Physics - Mar 23"
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/hsc/hsc-physics-feb-2023.pdf",
+        "size": "283 KB",
+        "title": "Physics - Feb 23",
+        "bundledAsset": "assets/library/papers/hsc-physics-feb-2023.pdf"
       },
       "attachments": {
         "answerKey": {
@@ -1741,7 +1985,13 @@
           "Physics"
         ]
       },
-      "year": 2023
+      "year": 2023,
+      "previousAsset": {
+        "id": "phy_12_mar23",
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Physics-Question Paper-Mar 23.pdf",
+        "size": "1 MB",
+        "title": "Physics - Mar 23"
+      }
     },
     {
       "id": "f3053535784d552de81b",
@@ -1753,9 +2003,10 @@
       "availability": "published",
       "asset": {
         "id": "phy_12_jul22",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Physics-Question Paper-Jul 22.pdf",
-        "size": "1 MB",
-        "title": "Physics - July 22"
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/hsc/hsc-physics-jul-2022.pdf",
+        "size": "356 KB",
+        "title": "Physics - July 22",
+        "bundledAsset": "assets/library/papers/hsc-physics-jul-2022.pdf"
       },
       "attachments": {
         "answerKey": {
@@ -1777,7 +2028,13 @@
           "Physics"
         ]
       },
-      "year": 2022
+      "year": 2022,
+      "previousAsset": {
+        "id": "phy_12_jul22",
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Physics-Question Paper-Jul 22.pdf",
+        "size": "1 MB",
+        "title": "Physics - July 22"
+      }
     },
     {
       "id": "fd66404e920f53de86de",
@@ -1789,9 +2046,10 @@
       "availability": "published",
       "asset": {
         "id": "phy_12_mar22",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Physics-Question Paper-Mar 22.pdf",
-        "size": "1 MB",
-        "title": "Physics - Mar 22"
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/hsc/hsc-physics-mar-2022.pdf",
+        "size": "290 KB",
+        "title": "Physics - Mar 22",
+        "bundledAsset": "assets/library/papers/hsc-physics-mar-2022.pdf"
       },
       "attachments": {
         "answerKey": {
@@ -1813,7 +2071,13 @@
           "Physics"
         ]
       },
-      "year": 2022
+      "year": 2022,
+      "previousAsset": {
+        "id": "phy_12_mar22",
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Physics-Question Paper-Mar 22.pdf",
+        "size": "1 MB",
+        "title": "Physics - Mar 22"
+      }
     },
     {
       "id": "31417898bf89e8ec53b7",
@@ -1825,9 +2089,10 @@
       "availability": "published",
       "asset": {
         "id": "chm_12_jul25",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Chemistry-Question Paper-Jul 25.pdf",
-        "size": "1 MB",
-        "title": "Chemistry - July 25"
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/hsc/hsc-chemistry-jul-2025.pdf",
+        "size": "418 KB",
+        "title": "Chemistry - July 25",
+        "bundledAsset": "assets/library/papers/hsc-chemistry-jul-2025.pdf"
       },
       "attachments": {
         "answerKey": {
@@ -1849,7 +2114,13 @@
           "Chemistry"
         ]
       },
-      "year": 2025
+      "year": 2025,
+      "previousAsset": {
+        "id": "chm_12_jul25",
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Chemistry-Question Paper-Jul 25.pdf",
+        "size": "1 MB",
+        "title": "Chemistry - July 25"
+      }
     },
     {
       "id": "1c13d8547aab72529e19",
@@ -1861,9 +2132,10 @@
       "availability": "published",
       "asset": {
         "id": "chm_12_feb25",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Chemistry-Question Paper-Feb 25.pdf",
-        "size": "1 MB",
-        "title": "Chemistry - Feb 25"
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/hsc/hsc-chemistry-feb-2025.pdf",
+        "size": "408 KB",
+        "title": "Chemistry - Feb 25",
+        "bundledAsset": "assets/library/papers/hsc-chemistry-feb-2025.pdf"
       },
       "attachments": {
         "answerKey": {
@@ -1885,7 +2157,13 @@
           "Chemistry"
         ]
       },
-      "year": 2025
+      "year": 2025,
+      "previousAsset": {
+        "id": "chm_12_feb25",
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Chemistry-Question Paper-Feb 25.pdf",
+        "size": "1 MB",
+        "title": "Chemistry - Feb 25"
+      }
     },
     {
       "id": "d551f1a5de74bbe2c478",
@@ -1897,9 +2175,10 @@
       "availability": "published",
       "asset": {
         "id": "chm_12_feb24",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Chemistry-Question Paper-Feb 24.pdf",
-        "size": "1 MB",
-        "title": "Chemistry - Feb 24"
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/hsc/hsc-chemistry-feb-2024.pdf",
+        "size": "410 KB",
+        "title": "Chemistry - Feb 24",
+        "bundledAsset": "assets/library/papers/hsc-chemistry-feb-2024.pdf"
       },
       "attachments": {
         "answerKey": {
@@ -1921,7 +2200,13 @@
           "Chemistry"
         ]
       },
-      "year": 2024
+      "year": 2024,
+      "previousAsset": {
+        "id": "chm_12_feb24",
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Chemistry-Question Paper-Feb 24.pdf",
+        "size": "1 MB",
+        "title": "Chemistry - Feb 24"
+      }
     },
     {
       "id": "e0288516415970c371ec",
@@ -1933,9 +2218,10 @@
       "availability": "published",
       "asset": {
         "id": "chm_12_jul23",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Chemistry-Question Paper-Jul 23.pdf",
-        "size": "1 MB",
-        "title": "Chemistry - July 23"
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/hsc/hsc-chemistry-jul-2023.pdf",
+        "size": "418 KB",
+        "title": "Chemistry - July 23",
+        "bundledAsset": "assets/library/papers/hsc-chemistry-jul-2023.pdf"
       },
       "attachments": {
         "answerKey": {
@@ -1957,7 +2243,13 @@
           "Chemistry"
         ]
       },
-      "year": 2023
+      "year": 2023,
+      "previousAsset": {
+        "id": "chm_12_jul23",
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Chemistry-Question Paper-Jul 23.pdf",
+        "size": "1 MB",
+        "title": "Chemistry - July 23"
+      }
     },
     {
       "id": "ac27ad55dade4bb57888",
@@ -1969,9 +2261,10 @@
       "availability": "published",
       "asset": {
         "id": "chm_12_mar23",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Chemistry-Question Paper-Mar 23.pdf",
-        "size": "1 MB",
-        "title": "Chemistry - Mar 23"
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/hsc/hsc-chemistry-mar-2023.pdf",
+        "size": "380 KB",
+        "title": "Chemistry - Mar 23",
+        "bundledAsset": "assets/library/papers/hsc-chemistry-mar-2023.pdf"
       },
       "attachments": {
         "answerKey": {
@@ -1993,7 +2286,13 @@
           "Chemistry"
         ]
       },
-      "year": 2023
+      "year": 2023,
+      "previousAsset": {
+        "id": "chm_12_mar23",
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Chemistry-Question Paper-Mar 23.pdf",
+        "size": "1 MB",
+        "title": "Chemistry - Mar 23"
+      }
     },
     {
       "id": "16cca3f5e4a558bf75be",
@@ -2005,9 +2304,10 @@
       "availability": "published",
       "asset": {
         "id": "chm_12_jul22",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Chemistry-Question Paper-Jul 22.pdf",
-        "size": "1 MB",
-        "title": "Chemistry - July 22"
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/hsc/hsc-chemistry-jul-2022.pdf",
+        "size": "443 KB",
+        "title": "Chemistry - July 22",
+        "bundledAsset": "assets/library/papers/hsc-chemistry-jul-2022.pdf"
       },
       "attachments": {
         "answerKey": {
@@ -2029,7 +2329,13 @@
           "Chemistry"
         ]
       },
-      "year": 2022
+      "year": 2022,
+      "previousAsset": {
+        "id": "chm_12_jul22",
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Chemistry-Question Paper-Jul 22.pdf",
+        "size": "1 MB",
+        "title": "Chemistry - July 22"
+      }
     },
     {
       "id": "17d005b6a9fe8d7908e0",
@@ -2041,9 +2347,10 @@
       "availability": "published",
       "asset": {
         "id": "chm_12_mar22",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Chemistry-Question Paper-Mar 22.pdf",
-        "size": "1 MB",
-        "title": "Chemistry - Mar 22"
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/hsc/hsc-chemistry-mar-2022.pdf",
+        "size": "411 KB",
+        "title": "Chemistry - Mar 22",
+        "bundledAsset": "assets/library/papers/hsc-chemistry-mar-2022.pdf"
       },
       "attachments": {
         "answerKey": {
@@ -2065,7 +2372,13 @@
           "Chemistry"
         ]
       },
-      "year": 2022
+      "year": 2022,
+      "previousAsset": {
+        "id": "chm_12_mar22",
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Chemistry-Question Paper-Mar 22.pdf",
+        "size": "1 MB",
+        "title": "Chemistry - Mar 22"
+      }
     },
     {
       "id": "bd946dd96d87549852f7",
@@ -13482,5 +13795,5 @@
       }
     }
   ],
-  "contentRevision": 3
+  "contentRevision": 4
 }
