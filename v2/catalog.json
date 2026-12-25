@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "revision": "student-library-launch-5",
+  "revision": "student-library-launch-6",
   "subjects": [
     {
       "id": "fb01060e1ab82176959e",
@@ -12,7 +12,7 @@
       "id": "a081bd2b126a41e192ea",
       "title": "Geometry",
       "standard": 10,
-      "launchState": "coming_soon"
+      "launchState": "live"
     },
     {
       "id": "ce5301fa143c242b299e",
@@ -33,10 +33,22 @@
       "launchState": "live"
     },
     {
+      "id": "ssc_history",
+      "title": "History",
+      "standard": 10,
+      "launchState": "live"
+    },
+    {
+      "id": "ssc_geography",
+      "title": "Geography",
+      "standard": 10,
+      "launchState": "live"
+    },
+    {
       "id": "0a0a49e4a804df82626b",
       "title": "History & Geography",
       "standard": 10,
-      "launchState": "coming_soon"
+      "launchState": "hidden"
     },
     {
       "id": "075f6cee0be3fe660292",
@@ -259,13 +271,13 @@
       "id": "3c92725f66d6bc0aa30e",
       "title": "Mathematics",
       "standard": 10,
-      "launchState": "coming_soon"
+      "launchState": "hidden"
     },
     {
       "id": "f6a4f9779f0c9078eb59",
       "title": "Science",
       "standard": 10,
-      "launchState": "coming_soon"
+      "launchState": "hidden"
     },
     {
       "id": "93132858d8fa626eb6a9",
@@ -285,6 +297,786 @@
     }
   ],
   "items": [
+    {
+      "id": "geometry_jun_2026_paperplus",
+      "standard": 10,
+      "section": "past_papers",
+      "subjectId": "a081bd2b126a41e192ea",
+      "title": "Maths 2 - June 26",
+      "format": "pdf",
+      "availability": "published",
+      "asset": {
+        "id": "geometry_jun_2026_paperplus",
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/geometry/geometry-june-2026-paperplus.pdf",
+        "size": "246 KB",
+        "title": "Maths 2 - June 26",
+        "bundledAsset": "assets/library/papers/geometry-june-2026-paperplus.pdf"
+      },
+      "attachments": {},
+      "provider": null,
+      "parentReleaseDates": [],
+      "year": 2026
+    },
+    {
+      "id": "geometry_mar_2026_paperplus",
+      "standard": 10,
+      "section": "past_papers",
+      "subjectId": "a081bd2b126a41e192ea",
+      "title": "Maths 2 - Mar 26",
+      "format": "pdf",
+      "availability": "published",
+      "asset": {
+        "id": "geometry_mar_2026_paperplus",
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/geometry/geometry-march-2026-paperplus.pdf",
+        "size": "238 KB",
+        "title": "Maths 2 - Mar 26",
+        "bundledAsset": "assets/library/papers/geometry-march-2026-paperplus.pdf"
+      },
+      "attachments": {},
+      "provider": null,
+      "parentReleaseDates": [],
+      "year": 2026
+    },
+    {
+      "id": "geometry_jul_2025_paperplus",
+      "standard": 10,
+      "section": "past_papers",
+      "subjectId": "a081bd2b126a41e192ea",
+      "title": "Maths 2 - July 25",
+      "format": "pdf",
+      "availability": "published",
+      "asset": {
+        "id": "geometry_jul_2025_paperplus",
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/geometry/geometry-july-2025-paperplus.pdf",
+        "size": "239 KB",
+        "title": "Maths 2 - July 25",
+        "bundledAsset": "assets/library/papers/geometry-july-2025-paperplus.pdf"
+      },
+      "attachments": {},
+      "provider": null,
+      "parentReleaseDates": [],
+      "year": 2025
+    },
+    {
+      "id": "geometry_mar_2025_paperplus",
+      "standard": 10,
+      "section": "past_papers",
+      "subjectId": "a081bd2b126a41e192ea",
+      "title": "Maths 2 - Mar 25",
+      "format": "pdf",
+      "availability": "published",
+      "asset": {
+        "id": "geometry_mar_2025_paperplus",
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/geometry/geometry-march-2025-paperplus.pdf",
+        "size": "243 KB",
+        "title": "Maths 2 - Mar 25",
+        "bundledAsset": "assets/library/papers/geometry-march-2025-paperplus.pdf"
+      },
+      "attachments": {},
+      "provider": null,
+      "parentReleaseDates": [],
+      "year": 2025
+    },
+    {
+      "id": "geometry_jul_2024_paperplus",
+      "standard": 10,
+      "section": "past_papers",
+      "subjectId": "a081bd2b126a41e192ea",
+      "title": "Maths 2 - July 24",
+      "format": "pdf",
+      "availability": "published",
+      "asset": {
+        "id": "geometry_jul_2024_paperplus",
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/geometry/geometry-july-2024-paperplus.pdf",
+        "size": "239 KB",
+        "title": "Maths 2 - July 24",
+        "bundledAsset": "assets/library/papers/geometry-july-2024-paperplus.pdf"
+      },
+      "attachments": {},
+      "provider": null,
+      "parentReleaseDates": [],
+      "year": 2024
+    },
+    {
+      "id": "geometry_mar_2024_paperplus",
+      "standard": 10,
+      "section": "past_papers",
+      "subjectId": "a081bd2b126a41e192ea",
+      "title": "Maths 2 - Mar 24",
+      "format": "pdf",
+      "availability": "published",
+      "asset": {
+        "id": "geometry_mar_2024_paperplus",
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/geometry/geometry-march-2024-paperplus.pdf",
+        "size": "240 KB",
+        "title": "Maths 2 - Mar 24",
+        "bundledAsset": "assets/library/papers/geometry-march-2024-paperplus.pdf"
+      },
+      "attachments": {},
+      "provider": null,
+      "parentReleaseDates": [],
+      "year": 2024
+    },
+    {
+      "id": "geometry_jul_2023_paperplus",
+      "standard": 10,
+      "section": "past_papers",
+      "subjectId": "a081bd2b126a41e192ea",
+      "title": "Maths 2 - July 23",
+      "format": "pdf",
+      "availability": "published",
+      "asset": {
+        "id": "geometry_jul_2023_paperplus",
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/geometry/geometry-july-2023-paperplus.pdf",
+        "size": "249 KB",
+        "title": "Maths 2 - July 23",
+        "bundledAsset": "assets/library/papers/geometry-july-2023-paperplus.pdf"
+      },
+      "attachments": {},
+      "provider": null,
+      "parentReleaseDates": [],
+      "year": 2023
+    },
+    {
+      "id": "geometry_mar_2023_paperplus",
+      "standard": 10,
+      "section": "past_papers",
+      "subjectId": "a081bd2b126a41e192ea",
+      "title": "Maths 2 - Mar 23",
+      "format": "pdf",
+      "availability": "published",
+      "asset": {
+        "id": "geometry_mar_2023_paperplus",
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/geometry/geometry-march-2023-paperplus.pdf",
+        "size": "244 KB",
+        "title": "Maths 2 - Mar 23",
+        "bundledAsset": "assets/library/papers/geometry-march-2023-paperplus.pdf"
+      },
+      "attachments": {},
+      "provider": null,
+      "parentReleaseDates": [],
+      "year": 2023
+    },
+    {
+      "id": "geometry_jul_2022_paperplus",
+      "standard": 10,
+      "section": "past_papers",
+      "subjectId": "a081bd2b126a41e192ea",
+      "title": "Maths 2 - July 22",
+      "format": "pdf",
+      "availability": "published",
+      "asset": {
+        "id": "geometry_jul_2022_paperplus",
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/geometry/geometry-july-2022-paperplus.pdf",
+        "size": "244 KB",
+        "title": "Maths 2 - July 22",
+        "bundledAsset": "assets/library/papers/geometry-july-2022-paperplus.pdf"
+      },
+      "attachments": {},
+      "provider": null,
+      "parentReleaseDates": [],
+      "year": 2022
+    },
+    {
+      "id": "geometry_mar_2022_paperplus",
+      "standard": 10,
+      "section": "past_papers",
+      "subjectId": "a081bd2b126a41e192ea",
+      "title": "Maths 2 - Mar 22",
+      "format": "pdf",
+      "availability": "published",
+      "asset": {
+        "id": "geometry_mar_2022_paperplus",
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/geometry/geometry-march-2022-paperplus.pdf",
+        "size": "241 KB",
+        "title": "Maths 2 - Mar 22",
+        "bundledAsset": "assets/library/papers/geometry-march-2022-paperplus.pdf"
+      },
+      "attachments": {},
+      "provider": null,
+      "parentReleaseDates": [],
+      "year": 2022
+    },
+    {
+      "id": "geometry_nov_2020_paperplus",
+      "standard": 10,
+      "section": "past_papers",
+      "subjectId": "a081bd2b126a41e192ea",
+      "title": "Maths 2 - Nov 20",
+      "format": "pdf",
+      "availability": "published",
+      "asset": {
+        "id": "geometry_nov_2020_paperplus",
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/geometry/geometry-november-2020-paperplus.pdf",
+        "size": "240 KB",
+        "title": "Maths 2 - Nov 20",
+        "bundledAsset": "assets/library/papers/geometry-november-2020-paperplus.pdf"
+      },
+      "attachments": {},
+      "provider": null,
+      "parentReleaseDates": [],
+      "year": 2020
+    },
+    {
+      "id": "english_mar_2026_paperplus",
+      "standard": 10,
+      "section": "past_papers",
+      "subjectId": "10758836d81b2cc7b668",
+      "title": "English - Mar 26",
+      "format": "pdf",
+      "availability": "published",
+      "asset": {
+        "id": "english_mar_2026_paperplus",
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/english/english-march-2026-paperplus.pdf",
+        "size": "278 KB",
+        "title": "English - Mar 26",
+        "bundledAsset": "assets/library/papers/english-march-2026-paperplus.pdf"
+      },
+      "attachments": {},
+      "provider": null,
+      "parentReleaseDates": [],
+      "year": 2026
+    },
+    {
+      "id": "english_jun_2025_paperplus",
+      "standard": 10,
+      "section": "past_papers",
+      "subjectId": "10758836d81b2cc7b668",
+      "title": "English - June 25",
+      "format": "pdf",
+      "availability": "published",
+      "asset": {
+        "id": "english_jun_2025_paperplus",
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/english/english-june-2025-paperplus.pdf",
+        "size": "279 KB",
+        "title": "English - June 25",
+        "bundledAsset": "assets/library/papers/english-june-2025-paperplus.pdf"
+      },
+      "attachments": {},
+      "provider": null,
+      "parentReleaseDates": [],
+      "year": 2025
+    },
+    {
+      "id": "english_mar_2025_paperplus",
+      "standard": 10,
+      "section": "past_papers",
+      "subjectId": "10758836d81b2cc7b668",
+      "title": "English - Mar 25",
+      "format": "pdf",
+      "availability": "published",
+      "asset": {
+        "id": "english_mar_2025_paperplus",
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/english/english-march-2025-paperplus.pdf",
+        "size": "283 KB",
+        "title": "English - Mar 25",
+        "bundledAsset": "assets/library/papers/english-march-2025-paperplus.pdf"
+      },
+      "attachments": {},
+      "provider": null,
+      "parentReleaseDates": [],
+      "year": 2025
+    },
+    {
+      "id": "english_jul_2024_paperplus",
+      "standard": 10,
+      "section": "past_papers",
+      "subjectId": "10758836d81b2cc7b668",
+      "title": "English - July 24",
+      "format": "pdf",
+      "availability": "published",
+      "asset": {
+        "id": "english_jul_2024_paperplus",
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/english/english-july-2024-paperplus.pdf",
+        "size": "276 KB",
+        "title": "English - July 24",
+        "bundledAsset": "assets/library/papers/english-july-2024-paperplus.pdf"
+      },
+      "attachments": {},
+      "provider": null,
+      "parentReleaseDates": [],
+      "year": 2024
+    },
+    {
+      "id": "english_mar_2024_paperplus",
+      "standard": 10,
+      "section": "past_papers",
+      "subjectId": "10758836d81b2cc7b668",
+      "title": "English - Mar 24",
+      "format": "pdf",
+      "availability": "published",
+      "asset": {
+        "id": "english_mar_2024_paperplus",
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/english/english-march-2024-paperplus.pdf",
+        "size": "281 KB",
+        "title": "English - Mar 24",
+        "bundledAsset": "assets/library/papers/english-march-2024-paperplus.pdf"
+      },
+      "attachments": {},
+      "provider": null,
+      "parentReleaseDates": [],
+      "year": 2024
+    },
+    {
+      "id": "english_jul_2023_paperplus",
+      "standard": 10,
+      "section": "past_papers",
+      "subjectId": "10758836d81b2cc7b668",
+      "title": "English - July 23",
+      "format": "pdf",
+      "availability": "published",
+      "asset": {
+        "id": "english_jul_2023_paperplus",
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/english/english-july-2023-paperplus.pdf",
+        "size": "284 KB",
+        "title": "English - July 23",
+        "bundledAsset": "assets/library/papers/english-july-2023-paperplus.pdf"
+      },
+      "attachments": {},
+      "provider": null,
+      "parentReleaseDates": [],
+      "year": 2023
+    },
+    {
+      "id": "english_mar_2023_paperplus",
+      "standard": 10,
+      "section": "past_papers",
+      "subjectId": "10758836d81b2cc7b668",
+      "title": "English - Mar 23",
+      "format": "pdf",
+      "availability": "published",
+      "asset": {
+        "id": "english_mar_2023_paperplus",
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/english/english-march-2023-paperplus.pdf",
+        "size": "280 KB",
+        "title": "English - Mar 23",
+        "bundledAsset": "assets/library/papers/english-march-2023-paperplus.pdf"
+      },
+      "attachments": {},
+      "provider": null,
+      "parentReleaseDates": [],
+      "year": 2023
+    },
+    {
+      "id": "english_jul_2022_paperplus",
+      "standard": 10,
+      "section": "past_papers",
+      "subjectId": "10758836d81b2cc7b668",
+      "title": "English - July 22",
+      "format": "pdf",
+      "availability": "published",
+      "asset": {
+        "id": "english_jul_2022_paperplus",
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/english/english-july-2022-paperplus.pdf",
+        "size": "283 KB",
+        "title": "English - July 22",
+        "bundledAsset": "assets/library/papers/english-july-2022-paperplus.pdf"
+      },
+      "attachments": {},
+      "provider": null,
+      "parentReleaseDates": [],
+      "year": 2022
+    },
+    {
+      "id": "english_mar_2022_paperplus",
+      "standard": 10,
+      "section": "past_papers",
+      "subjectId": "10758836d81b2cc7b668",
+      "title": "English - Mar 22",
+      "format": "pdf",
+      "availability": "published",
+      "asset": {
+        "id": "english_mar_2022_paperplus",
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/english/english-march-2022-paperplus.pdf",
+        "size": "285 KB",
+        "title": "English - Mar 22",
+        "bundledAsset": "assets/library/papers/english-march-2022-paperplus.pdf"
+      },
+      "attachments": {},
+      "provider": null,
+      "parentReleaseDates": [],
+      "year": 2022
+    },
+    {
+      "id": "english_nov_2020_paperplus",
+      "standard": 10,
+      "section": "past_papers",
+      "subjectId": "10758836d81b2cc7b668",
+      "title": "English - Nov 20",
+      "format": "pdf",
+      "availability": "published",
+      "asset": {
+        "id": "english_nov_2020_paperplus",
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/english/english-november-2020-paperplus.pdf",
+        "size": "277 KB",
+        "title": "English - Nov 20",
+        "bundledAsset": "assets/library/papers/english-november-2020-paperplus.pdf"
+      },
+      "attachments": {},
+      "provider": null,
+      "parentReleaseDates": [],
+      "year": 2020
+    },
+    {
+      "id": "history_jun_2026_paperplus",
+      "standard": 10,
+      "section": "past_papers",
+      "subjectId": "ssc_history",
+      "title": "History - June 26",
+      "format": "pdf",
+      "availability": "published",
+      "asset": {
+        "id": "history_jun_2026_paperplus",
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/history/history-june-2026-paperplus.pdf",
+        "size": "255 KB",
+        "title": "History - June 26",
+        "bundledAsset": "assets/library/papers/history-june-2026-paperplus.pdf"
+      },
+      "attachments": {},
+      "provider": null,
+      "parentReleaseDates": [],
+      "year": 2026
+    },
+    {
+      "id": "history_mar_2025_paperplus",
+      "standard": 10,
+      "section": "past_papers",
+      "subjectId": "ssc_history",
+      "title": "History - Mar 25",
+      "format": "pdf",
+      "availability": "published",
+      "asset": {
+        "id": "history_mar_2025_paperplus",
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/history/history-march-2025-paperplus.pdf",
+        "size": "251 KB",
+        "title": "History - Mar 25",
+        "bundledAsset": "assets/library/papers/history-march-2025-paperplus.pdf"
+      },
+      "attachments": {},
+      "provider": null,
+      "parentReleaseDates": [],
+      "year": 2025
+    },
+    {
+      "id": "history_jul_2024_paperplus",
+      "standard": 10,
+      "section": "past_papers",
+      "subjectId": "ssc_history",
+      "title": "History - July 24",
+      "format": "pdf",
+      "availability": "published",
+      "asset": {
+        "id": "history_jul_2024_paperplus",
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/history/history-july-2024-paperplus.pdf",
+        "size": "254 KB",
+        "title": "History - July 24",
+        "bundledAsset": "assets/library/papers/history-july-2024-paperplus.pdf"
+      },
+      "attachments": {},
+      "provider": null,
+      "parentReleaseDates": [],
+      "year": 2024
+    },
+    {
+      "id": "history_mar_2024_paperplus",
+      "standard": 10,
+      "section": "past_papers",
+      "subjectId": "ssc_history",
+      "title": "History - Mar 24",
+      "format": "pdf",
+      "availability": "published",
+      "asset": {
+        "id": "history_mar_2024_paperplus",
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/history/history-march-2024-paperplus.pdf",
+        "size": "252 KB",
+        "title": "History - Mar 24",
+        "bundledAsset": "assets/library/papers/history-march-2024-paperplus.pdf"
+      },
+      "attachments": {},
+      "provider": null,
+      "parentReleaseDates": [],
+      "year": 2024
+    },
+    {
+      "id": "history_jul_2023_paperplus",
+      "standard": 10,
+      "section": "past_papers",
+      "subjectId": "ssc_history",
+      "title": "History - July 23",
+      "format": "pdf",
+      "availability": "published",
+      "asset": {
+        "id": "history_jul_2023_paperplus",
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/history/history-july-2023-paperplus.pdf",
+        "size": "252 KB",
+        "title": "History - July 23",
+        "bundledAsset": "assets/library/papers/history-july-2023-paperplus.pdf"
+      },
+      "attachments": {},
+      "provider": null,
+      "parentReleaseDates": [],
+      "year": 2023
+    },
+    {
+      "id": "history_mar_2023_paperplus",
+      "standard": 10,
+      "section": "past_papers",
+      "subjectId": "ssc_history",
+      "title": "History - Mar 23",
+      "format": "pdf",
+      "availability": "published",
+      "asset": {
+        "id": "history_mar_2023_paperplus",
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/history/history-march-2023-paperplus.pdf",
+        "size": "249 KB",
+        "title": "History - Mar 23",
+        "bundledAsset": "assets/library/papers/history-march-2023-paperplus.pdf"
+      },
+      "attachments": {},
+      "provider": null,
+      "parentReleaseDates": [],
+      "year": 2023
+    },
+    {
+      "id": "history_jul_2022_paperplus",
+      "standard": 10,
+      "section": "past_papers",
+      "subjectId": "ssc_history",
+      "title": "History - July 22",
+      "format": "pdf",
+      "availability": "published",
+      "asset": {
+        "id": "history_jul_2022_paperplus",
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/history/history-july-2022-paperplus.pdf",
+        "size": "253 KB",
+        "title": "History - July 22",
+        "bundledAsset": "assets/library/papers/history-july-2022-paperplus.pdf"
+      },
+      "attachments": {},
+      "provider": null,
+      "parentReleaseDates": [],
+      "year": 2022
+    },
+    {
+      "id": "history_mar_2022_paperplus",
+      "standard": 10,
+      "section": "past_papers",
+      "subjectId": "ssc_history",
+      "title": "History - Mar 22",
+      "format": "pdf",
+      "availability": "published",
+      "asset": {
+        "id": "history_mar_2022_paperplus",
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/history/history-march-2022-paperplus.pdf",
+        "size": "250 KB",
+        "title": "History - Mar 22",
+        "bundledAsset": "assets/library/papers/history-march-2022-paperplus.pdf"
+      },
+      "attachments": {},
+      "provider": null,
+      "parentReleaseDates": [],
+      "year": 2022
+    },
+    {
+      "id": "history_dec_2020_paperplus",
+      "standard": 10,
+      "section": "past_papers",
+      "subjectId": "ssc_history",
+      "title": "History - Dec 20",
+      "format": "pdf",
+      "availability": "published",
+      "asset": {
+        "id": "history_dec_2020_paperplus",
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/history/history-december-2020-paperplus.pdf",
+        "size": "251 KB",
+        "title": "History - Dec 20",
+        "bundledAsset": "assets/library/papers/history-december-2020-paperplus.pdf"
+      },
+      "attachments": {},
+      "provider": null,
+      "parentReleaseDates": [],
+      "year": 2020
+    },
+    {
+      "id": "geography_jun_2026_paperplus",
+      "standard": 10,
+      "section": "past_papers",
+      "subjectId": "ssc_geography",
+      "title": "Geography - June 26",
+      "format": "pdf",
+      "availability": "published",
+      "asset": {
+        "id": "geography_jun_2026_paperplus",
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/geography/geography-june-2026-paperplus.pdf",
+        "size": "555 KB",
+        "title": "Geography - June 26",
+        "bundledAsset": "assets/library/papers/geography-june-2026-paperplus.pdf"
+      },
+      "attachments": {},
+      "provider": null,
+      "parentReleaseDates": [],
+      "year": 2026
+    },
+    {
+      "id": "geography_mar_2026_paperplus",
+      "standard": 10,
+      "section": "past_papers",
+      "subjectId": "ssc_geography",
+      "title": "Geography - Mar 26",
+      "format": "pdf",
+      "availability": "published",
+      "asset": {
+        "id": "geography_mar_2026_paperplus",
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/geography/geography-march-2026-paperplus.pdf",
+        "size": "604 KB",
+        "title": "Geography - Mar 26",
+        "bundledAsset": "assets/library/papers/geography-march-2026-paperplus.pdf"
+      },
+      "attachments": {},
+      "provider": null,
+      "parentReleaseDates": [],
+      "year": 2026
+    },
+    {
+      "id": "geography_mar_2025_paperplus",
+      "standard": 10,
+      "section": "past_papers",
+      "subjectId": "ssc_geography",
+      "title": "Geography - Mar 25",
+      "format": "pdf",
+      "availability": "published",
+      "asset": {
+        "id": "geography_mar_2025_paperplus",
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/geography/geography-march-2025-paperplus.pdf",
+        "size": "527 KB",
+        "title": "Geography - Mar 25",
+        "bundledAsset": "assets/library/papers/geography-march-2025-paperplus.pdf"
+      },
+      "attachments": {},
+      "provider": null,
+      "parentReleaseDates": [],
+      "year": 2025
+    },
+    {
+      "id": "geography_jul_2024_paperplus",
+      "standard": 10,
+      "section": "past_papers",
+      "subjectId": "ssc_geography",
+      "title": "Geography - July 24",
+      "format": "pdf",
+      "availability": "published",
+      "asset": {
+        "id": "geography_jul_2024_paperplus",
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/geography/geography-july-2024-paperplus.pdf",
+        "size": "543 KB",
+        "title": "Geography - July 24",
+        "bundledAsset": "assets/library/papers/geography-july-2024-paperplus.pdf"
+      },
+      "attachments": {},
+      "provider": null,
+      "parentReleaseDates": [],
+      "year": 2024
+    },
+    {
+      "id": "geography_mar_2024_paperplus",
+      "standard": 10,
+      "section": "past_papers",
+      "subjectId": "ssc_geography",
+      "title": "Geography - Mar 24",
+      "format": "pdf",
+      "availability": "published",
+      "asset": {
+        "id": "geography_mar_2024_paperplus",
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/geography/geography-march-2024-paperplus.pdf",
+        "size": "670 KB",
+        "title": "Geography - Mar 24",
+        "bundledAsset": "assets/library/papers/geography-march-2024-paperplus.pdf"
+      },
+      "attachments": {},
+      "provider": null,
+      "parentReleaseDates": [],
+      "year": 2024
+    },
+    {
+      "id": "geography_mar_2023_paperplus",
+      "standard": 10,
+      "section": "past_papers",
+      "subjectId": "ssc_geography",
+      "title": "Geography - Mar 23",
+      "format": "pdf",
+      "availability": "published",
+      "asset": {
+        "id": "geography_mar_2023_paperplus",
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/geography/geography-march-2023-paperplus.pdf",
+        "size": "511 KB",
+        "title": "Geography - Mar 23",
+        "bundledAsset": "assets/library/papers/geography-march-2023-paperplus.pdf"
+      },
+      "attachments": {},
+      "provider": null,
+      "parentReleaseDates": [],
+      "year": 2023
+    },
+    {
+      "id": "geography_jul_2022_paperplus",
+      "standard": 10,
+      "section": "past_papers",
+      "subjectId": "ssc_geography",
+      "title": "Geography - July 22",
+      "format": "pdf",
+      "availability": "published",
+      "asset": {
+        "id": "geography_jul_2022_paperplus",
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/geography/geography-july-2022-paperplus.pdf",
+        "size": "385 KB",
+        "title": "Geography - July 22",
+        "bundledAsset": "assets/library/papers/geography-july-2022-paperplus.pdf"
+      },
+      "attachments": {},
+      "provider": null,
+      "parentReleaseDates": [],
+      "year": 2022
+    },
+    {
+      "id": "geography_mar_2022_paperplus",
+      "standard": 10,
+      "section": "past_papers",
+      "subjectId": "ssc_geography",
+      "title": "Geography - Mar 22",
+      "format": "pdf",
+      "availability": "published",
+      "asset": {
+        "id": "geography_mar_2022_paperplus",
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/geography/geography-march-2022-paperplus.pdf",
+        "size": "561 KB",
+        "title": "Geography - Mar 22",
+        "bundledAsset": "assets/library/papers/geography-march-2022-paperplus.pdf"
+      },
+      "attachments": {},
+      "provider": null,
+      "parentReleaseDates": [],
+      "year": 2022
+    },
+    {
+      "id": "geography_dec_2020_paperplus",
+      "standard": 10,
+      "section": "past_papers",
+      "subjectId": "ssc_geography",
+      "title": "Geography - Dec 20",
+      "format": "pdf",
+      "availability": "published",
+      "asset": {
+        "id": "geography_dec_2020_paperplus",
+        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/geography/geography-december-2020-paperplus.pdf",
+        "size": "673 KB",
+        "title": "Geography - Dec 20",
+        "bundledAsset": "assets/library/papers/geography-december-2020-paperplus.pdf"
+      },
+      "attachments": {},
+      "provider": null,
+      "parentReleaseDates": [],
+      "year": 2020
+    },
     {
       "id": "hsc_physics_feb_2025",
       "standard": 12,
@@ -359,7 +1151,7 @@
       "asset": {
         "id": "hsc_chemistry_jul_2024",
         "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/hsc/hsc-chemistry-jul-2024.pdf",
-        "size": "408 KB",
+        "size": "344 KB",
         "title": "Chemistry - July 24",
         "bundledAsset": "assets/library/papers/hsc-chemistry-jul-2024.pdf"
       },
@@ -379,7 +1171,7 @@
       "asset": {
         "id": "hsc_chemistry_feb_2026",
         "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/hsc/hsc-chemistry-feb-2026.pdf",
-        "size": "428 KB",
+        "size": "382 KB",
         "title": "Chemistry - Feb 26",
         "bundledAsset": "assets/library/papers/hsc-chemistry-feb-2026.pdf"
       },
@@ -399,7 +1191,7 @@
       "asset": {
         "id": "hsc_chemistry_jun_2026",
         "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/hsc/hsc-chemistry-jun-2026.pdf",
-        "size": "417 KB",
+        "size": "352 KB",
         "title": "Chemistry - June 26",
         "bundledAsset": "assets/library/papers/hsc-chemistry-jun-2026.pdf"
       },
@@ -480,14 +1272,7 @@
         "title": "Maths 1 - July 25",
         "bundledAsset": "assets/library/papers/algebra-july-2025-paperplus.pdf"
       },
-      "attachments": {
-        "answerKey": {
-          "id": "maths1_2024_answers",
-          "name": "Maths 1 - July 25 Answer Key",
-          "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/School/Std-10/Maths-1/10th-Maths 1-july 2025.pdf",
-          "size": "1 MB"
-        }
-      },
+      "attachments": {},
       "provider": null,
       "parentReleaseDates": [],
       "legacy": {
@@ -501,13 +1286,7 @@
           "Mathematics 1"
         ]
       },
-      "year": 2025,
-      "previousAsset": {
-        "id": "maths1_2024",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/School/Std-10/Maths-1/10th-Maths 1-july 2025.pdf",
-        "size": "1 MB",
-        "title": "Maths 1 - July 25"
-      }
+      "year": 2025
     },
     {
       "id": "751426a06c89ec9d8422",
@@ -538,13 +1317,7 @@
           "Mathematics 1"
         ]
       },
-      "year": 2025,
-      "previousAsset": {
-        "id": "maths1_2024",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/School/Std-10/Maths-1/10th-Maths 1-Mar 2025.pdf",
-        "size": "1 MB",
-        "title": "Maths 1 - Mar 25"
-      }
+      "year": 2025
     },
     {
       "id": "cb236da68c7966c07344",
@@ -575,13 +1348,7 @@
           "Mathematics 1"
         ]
       },
-      "year": 2024,
-      "previousAsset": {
-        "id": "maths1_2024",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/School/Std-10/Maths-1/10th-Maths 1-july 2024.pdf",
-        "size": "1 MB",
-        "title": "Maths 1 - July 24"
-      }
+      "year": 2024
     },
     {
       "id": "6df395a545a44b3a96b6",
@@ -612,13 +1379,7 @@
           "Mathematics 1"
         ]
       },
-      "year": 2024,
-      "previousAsset": {
-        "id": "maths1_2024",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/School/Std-10/Maths-1/10th-Maths 1-Mar 2024.pdf",
-        "size": "1 MB",
-        "title": "Maths 1 - Mar 24"
-      }
+      "year": 2024
     },
     {
       "id": "688e1de1099a825914e2",
@@ -649,13 +1410,7 @@
           "Mathematics 1"
         ]
       },
-      "year": 2023,
-      "previousAsset": {
-        "id": "maths1_2024",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/School/Std-10/Maths-1/10th-Maths 1-july 2023.pdf",
-        "size": "1 MB",
-        "title": "Maths 1 - July 23"
-      }
+      "year": 2023
     },
     {
       "id": "66d71501d8ca5c935fad",
@@ -686,13 +1441,7 @@
           "Mathematics 1"
         ]
       },
-      "year": 2023,
-      "previousAsset": {
-        "id": "maths1_2024",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/School/Std-10/Maths-1/10th-Maths 1-Mar 2023.pdf",
-        "size": "1 MB",
-        "title": "Maths 1 - Mar 23"
-      }
+      "year": 2023
     },
     {
       "id": "ba930be894e620ed8aa2",
@@ -723,13 +1472,7 @@
           "Mathematics 1"
         ]
       },
-      "year": 2022,
-      "previousAsset": {
-        "id": "maths1_2024",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/School/Std-10/Maths-1/10th-Maths 1-july 2022.pdf",
-        "size": "1 MB",
-        "title": "Maths 1 - July 22"
-      }
+      "year": 2022
     },
     {
       "id": "a731b78c6f1dc9569d93",
@@ -760,13 +1503,7 @@
           "Mathematics 1"
         ]
       },
-      "year": 2022,
-      "previousAsset": {
-        "id": "maths1_2024",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/School/Std-10/Maths-1/10th-Maths 1-Mar 2022.pdf",
-        "size": "1 MB",
-        "title": "Maths 1 - Mar 22"
-      }
+      "year": 2022
     },
     {
       "id": "b1af8314281aa59e01bc",
@@ -797,903 +1534,7 @@
           "Mathematics 1"
         ]
       },
-      "year": 2020,
-      "previousAsset": {
-        "id": "maths1_2024",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/School/Std-10/Maths-1/10th-Maths 1-Nov 2020.pdf",
-        "size": "1 MB",
-        "title": "Maths 1 - Nov 20"
-      }
-    },
-    {
-      "id": "81b4aaa4711206a87227",
-      "standard": 10,
-      "section": "past_papers",
-      "subjectId": "a081bd2b126a41e192ea",
-      "title": "Maths 2 - July 25",
-      "format": "pdf",
-      "availability": "published",
-      "asset": {
-        "id": "maths2_2024",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/School/Std-10/Maths-2/10th-Maths 2-july 2025.pdf",
-        "size": "1 MB",
-        "title": "Maths 2 - July 25"
-      },
-      "attachments": {},
-      "provider": null,
-      "parentReleaseDates": [],
-      "legacy": {
-        "source": "config.json",
-        "pointer": "/categories/0/folders/0/folders/0/folders/0/folders/1/files/0",
-        "breadcrumb": [
-          "School",
-          "Maharashtra Board",
-          "English",
-          "Std-10",
-          "Mathematics 2"
-        ]
-      },
-      "year": 2025
-    },
-    {
-      "id": "15f4285b8a188a668d14",
-      "standard": 10,
-      "section": "past_papers",
-      "subjectId": "a081bd2b126a41e192ea",
-      "title": "Maths 2 - Mar 25",
-      "format": "pdf",
-      "availability": "published",
-      "asset": {
-        "id": "maths2_2024",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/School/Std-10/Maths-2/10th-Maths 2-Mar 2025.pdf",
-        "size": "1 MB",
-        "title": "Maths 2 - Mar 25"
-      },
-      "attachments": {},
-      "provider": null,
-      "parentReleaseDates": [],
-      "legacy": {
-        "source": "config.json",
-        "pointer": "/categories/0/folders/0/folders/0/folders/0/folders/1/files/1",
-        "breadcrumb": [
-          "School",
-          "Maharashtra Board",
-          "English",
-          "Std-10",
-          "Mathematics 2"
-        ]
-      },
-      "year": 2025
-    },
-    {
-      "id": "e78d6c67f6cecdad3709",
-      "standard": 10,
-      "section": "past_papers",
-      "subjectId": "a081bd2b126a41e192ea",
-      "title": "Maths 2 - July 24",
-      "format": "pdf",
-      "availability": "published",
-      "asset": {
-        "id": "maths2_2024",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/School/Std-10/Maths-2/10th-Maths 2-july 2024.pdf",
-        "size": "1 MB",
-        "title": "Maths 2 - July 24"
-      },
-      "attachments": {},
-      "provider": null,
-      "parentReleaseDates": [],
-      "legacy": {
-        "source": "config.json",
-        "pointer": "/categories/0/folders/0/folders/0/folders/0/folders/1/files/2",
-        "breadcrumb": [
-          "School",
-          "Maharashtra Board",
-          "English",
-          "Std-10",
-          "Mathematics 2"
-        ]
-      },
-      "year": 2024
-    },
-    {
-      "id": "4058106ec3abeb1cafe4",
-      "standard": 10,
-      "section": "past_papers",
-      "subjectId": "a081bd2b126a41e192ea",
-      "title": "Maths 2 - Mar 24",
-      "format": "pdf",
-      "availability": "published",
-      "asset": {
-        "id": "maths2_2024",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/School/Std-10/Maths-2/10th-Maths 2-Mar 2024.pdf",
-        "size": "1 MB",
-        "title": "Maths 2 - Mar 24"
-      },
-      "attachments": {},
-      "provider": null,
-      "parentReleaseDates": [],
-      "legacy": {
-        "source": "config.json",
-        "pointer": "/categories/0/folders/0/folders/0/folders/0/folders/1/files/3",
-        "breadcrumb": [
-          "School",
-          "Maharashtra Board",
-          "English",
-          "Std-10",
-          "Mathematics 2"
-        ]
-      },
-      "year": 2024
-    },
-    {
-      "id": "922a4ba7a6b73c545b0c",
-      "standard": 10,
-      "section": "past_papers",
-      "subjectId": "a081bd2b126a41e192ea",
-      "title": "Maths 2 - July 23",
-      "format": "pdf",
-      "availability": "published",
-      "asset": {
-        "id": "maths2_2024",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/School/Std-10/Maths-2/10th-Maths 2-july 2023.pdf",
-        "size": "1 MB",
-        "title": "Maths 2 - July 23"
-      },
-      "attachments": {},
-      "provider": null,
-      "parentReleaseDates": [],
-      "legacy": {
-        "source": "config.json",
-        "pointer": "/categories/0/folders/0/folders/0/folders/0/folders/1/files/4",
-        "breadcrumb": [
-          "School",
-          "Maharashtra Board",
-          "English",
-          "Std-10",
-          "Mathematics 2"
-        ]
-      },
-      "year": 2023
-    },
-    {
-      "id": "9a17371ac9c26974f40c",
-      "standard": 10,
-      "section": "past_papers",
-      "subjectId": "a081bd2b126a41e192ea",
-      "title": "Maths 2 - Mar 23",
-      "format": "pdf",
-      "availability": "published",
-      "asset": {
-        "id": "maths2_2024",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/School/Std-10/Maths-2/10th-Maths 2-Mar 2023.pdf",
-        "size": "1 MB",
-        "title": "Maths 2 - Mar 23"
-      },
-      "attachments": {},
-      "provider": null,
-      "parentReleaseDates": [],
-      "legacy": {
-        "source": "config.json",
-        "pointer": "/categories/0/folders/0/folders/0/folders/0/folders/1/files/5",
-        "breadcrumb": [
-          "School",
-          "Maharashtra Board",
-          "English",
-          "Std-10",
-          "Mathematics 2"
-        ]
-      },
-      "year": 2023
-    },
-    {
-      "id": "933c41f7d13c0a6e4923",
-      "standard": 10,
-      "section": "past_papers",
-      "subjectId": "a081bd2b126a41e192ea",
-      "title": "Maths 2 - July 22",
-      "format": "pdf",
-      "availability": "published",
-      "asset": {
-        "id": "maths2_2024",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/School/Std-10/Maths-2/10th-Maths 2-july 2022.pdf",
-        "size": "1 MB",
-        "title": "Maths 2 - July 22"
-      },
-      "attachments": {},
-      "provider": null,
-      "parentReleaseDates": [],
-      "legacy": {
-        "source": "config.json",
-        "pointer": "/categories/0/folders/0/folders/0/folders/0/folders/1/files/6",
-        "breadcrumb": [
-          "School",
-          "Maharashtra Board",
-          "English",
-          "Std-10",
-          "Mathematics 2"
-        ]
-      },
-      "year": 2022
-    },
-    {
-      "id": "85bd0e3a2b7125bb0290",
-      "standard": 10,
-      "section": "past_papers",
-      "subjectId": "a081bd2b126a41e192ea",
-      "title": "Maths 2 - Mar 22",
-      "format": "pdf",
-      "availability": "published",
-      "asset": {
-        "id": "maths2_2024",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/School/Std-10/Maths-2/10th-Maths 2-Mar 2022.pdf",
-        "size": "1 MB",
-        "title": "Maths 2 - Mar 22"
-      },
-      "attachments": {},
-      "provider": null,
-      "parentReleaseDates": [],
-      "legacy": {
-        "source": "config.json",
-        "pointer": "/categories/0/folders/0/folders/0/folders/0/folders/1/files/7",
-        "breadcrumb": [
-          "School",
-          "Maharashtra Board",
-          "English",
-          "Std-10",
-          "Mathematics 2"
-        ]
-      },
-      "year": 2022
-    },
-    {
-      "id": "d14c1fefa0680b266bf9",
-      "standard": 10,
-      "section": "past_papers",
-      "subjectId": "a081bd2b126a41e192ea",
-      "title": "Maths 2 - Nov 20",
-      "format": "pdf",
-      "availability": "published",
-      "asset": {
-        "id": "maths2_2024",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/School/Std-10/Maths-2/10th-Maths 2-Nov 2020.pdf",
-        "size": "1 MB",
-        "title": "Maths 2 - Nov 20"
-      },
-      "attachments": {},
-      "provider": null,
-      "parentReleaseDates": [],
-      "legacy": {
-        "source": "config.json",
-        "pointer": "/categories/0/folders/0/folders/0/folders/0/folders/1/files/8",
-        "breadcrumb": [
-          "School",
-          "Maharashtra Board",
-          "English",
-          "Std-10",
-          "Mathematics 2"
-        ]
-      },
       "year": 2020
-    },
-    {
-      "id": "9fc0250ebac2baf8ba09",
-      "standard": 10,
-      "section": "past_papers",
-      "subjectId": "ce5301fa143c242b299e",
-      "title": "Science 1 - July 25",
-      "format": "pdf",
-      "availability": "published",
-      "asset": {
-        "id": "science1_2024",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/School/Std-10/Maths-1/10th-Sci 1-july 2025.pdf",
-        "size": "1.0 MB",
-        "title": "Science 1 - July 25"
-      },
-      "attachments": {},
-      "provider": null,
-      "parentReleaseDates": [],
-      "legacy": {
-        "source": "config.json",
-        "pointer": "/categories/0/folders/0/folders/0/folders/0/folders/2/files/0",
-        "breadcrumb": [
-          "School",
-          "Maharashtra Board",
-          "English",
-          "Std-10",
-          "Science 1"
-        ]
-      },
-      "year": 2025
-    },
-    {
-      "id": "a6f3d66fb7b1a6393181",
-      "standard": 10,
-      "section": "past_papers",
-      "subjectId": "ce5301fa143c242b299e",
-      "title": "Science 1 - Mar 25",
-      "format": "pdf",
-      "availability": "published",
-      "asset": {
-        "id": "science1_2024",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/School/Std-10/Maths-1/10th-Sci 1-Mar 2025.pdf",
-        "size": "1.0 MB",
-        "title": "Science 1 - Mar 25"
-      },
-      "attachments": {},
-      "provider": null,
-      "parentReleaseDates": [],
-      "legacy": {
-        "source": "config.json",
-        "pointer": "/categories/0/folders/0/folders/0/folders/0/folders/2/files/1",
-        "breadcrumb": [
-          "School",
-          "Maharashtra Board",
-          "English",
-          "Std-10",
-          "Science 1"
-        ]
-      },
-      "year": 2025
-    },
-    {
-      "id": "5cef6d880953b04d62f9",
-      "standard": 10,
-      "section": "past_papers",
-      "subjectId": "ce5301fa143c242b299e",
-      "title": "Science 1 - July 24",
-      "format": "pdf",
-      "availability": "published",
-      "asset": {
-        "id": "science1_2024",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/School/Std-10/Maths-1/10th-Sci 1-july 2024.pdf",
-        "size": "1.0 MB",
-        "title": "Science 1 - July 24"
-      },
-      "attachments": {},
-      "provider": null,
-      "parentReleaseDates": [],
-      "legacy": {
-        "source": "config.json",
-        "pointer": "/categories/0/folders/0/folders/0/folders/0/folders/2/files/2",
-        "breadcrumb": [
-          "School",
-          "Maharashtra Board",
-          "English",
-          "Std-10",
-          "Science 1"
-        ]
-      },
-      "year": 2024
-    },
-    {
-      "id": "177adf84bbe6a8088c4a",
-      "standard": 10,
-      "section": "past_papers",
-      "subjectId": "ce5301fa143c242b299e",
-      "title": "Science 1 - Mar 24",
-      "format": "pdf",
-      "availability": "published",
-      "asset": {
-        "id": "science1_2024",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/School/Std-10/Maths-1/10th-Sci 1-Mar 2024.pdf",
-        "size": "1.0 MB",
-        "title": "Science 1 - Mar 24"
-      },
-      "attachments": {},
-      "provider": null,
-      "parentReleaseDates": [],
-      "legacy": {
-        "source": "config.json",
-        "pointer": "/categories/0/folders/0/folders/0/folders/0/folders/2/files/3",
-        "breadcrumb": [
-          "School",
-          "Maharashtra Board",
-          "English",
-          "Std-10",
-          "Science 1"
-        ]
-      },
-      "year": 2024
-    },
-    {
-      "id": "92b759abfe092a723b9c",
-      "standard": 10,
-      "section": "past_papers",
-      "subjectId": "ce5301fa143c242b299e",
-      "title": "Science 1 - July 23",
-      "format": "pdf",
-      "availability": "published",
-      "asset": {
-        "id": "science1_2024",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/School/Std-10/Maths-1/10th-Sci 1-july 2023.pdf",
-        "size": "1.0 MB",
-        "title": "Science 1 - July 23"
-      },
-      "attachments": {},
-      "provider": null,
-      "parentReleaseDates": [],
-      "legacy": {
-        "source": "config.json",
-        "pointer": "/categories/0/folders/0/folders/0/folders/0/folders/2/files/4",
-        "breadcrumb": [
-          "School",
-          "Maharashtra Board",
-          "English",
-          "Std-10",
-          "Science 1"
-        ]
-      },
-      "year": 2023
-    },
-    {
-      "id": "b14d576989242899ee23",
-      "standard": 10,
-      "section": "past_papers",
-      "subjectId": "ce5301fa143c242b299e",
-      "title": "Science 1 - Mar 23",
-      "format": "pdf",
-      "availability": "published",
-      "asset": {
-        "id": "science1_2024",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/School/Std-10/Maths-1/10th-Sci 1-Mar 2023.pdf",
-        "size": "1.0 MB",
-        "title": "Science 1 - Mar 23"
-      },
-      "attachments": {},
-      "provider": null,
-      "parentReleaseDates": [],
-      "legacy": {
-        "source": "config.json",
-        "pointer": "/categories/0/folders/0/folders/0/folders/0/folders/2/files/5",
-        "breadcrumb": [
-          "School",
-          "Maharashtra Board",
-          "English",
-          "Std-10",
-          "Science 1"
-        ]
-      },
-      "year": 2023
-    },
-    {
-      "id": "c3561c46d555d893f0b3",
-      "standard": 10,
-      "section": "past_papers",
-      "subjectId": "ce5301fa143c242b299e",
-      "title": "Science 1 - July 22",
-      "format": "pdf",
-      "availability": "published",
-      "asset": {
-        "id": "science1_2024",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/School/Std-10/Maths-1/10th-Sci 1-july 2022.pdf",
-        "size": "1.0 MB",
-        "title": "Science 1 - July 22"
-      },
-      "attachments": {},
-      "provider": null,
-      "parentReleaseDates": [],
-      "legacy": {
-        "source": "config.json",
-        "pointer": "/categories/0/folders/0/folders/0/folders/0/folders/2/files/6",
-        "breadcrumb": [
-          "School",
-          "Maharashtra Board",
-          "English",
-          "Std-10",
-          "Science 1"
-        ]
-      },
-      "year": 2022
-    },
-    {
-      "id": "8b22416327326e0f3337",
-      "standard": 10,
-      "section": "past_papers",
-      "subjectId": "ce5301fa143c242b299e",
-      "title": "Science 1 - Mar 22",
-      "format": "pdf",
-      "availability": "published",
-      "asset": {
-        "id": "science1_2024",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/School/Std-10/Maths-1/10th-Sci 1-Mar 2022.pdf",
-        "size": "1.0 MB",
-        "title": "Science 1 - Mar 22"
-      },
-      "attachments": {},
-      "provider": null,
-      "parentReleaseDates": [],
-      "legacy": {
-        "source": "config.json",
-        "pointer": "/categories/0/folders/0/folders/0/folders/0/folders/2/files/7",
-        "breadcrumb": [
-          "School",
-          "Maharashtra Board",
-          "English",
-          "Std-10",
-          "Science 1"
-        ]
-      },
-      "year": 2022
-    },
-    {
-      "id": "8fbc86356738ac9a1858",
-      "standard": 10,
-      "section": "past_papers",
-      "subjectId": "ce5301fa143c242b299e",
-      "title": "Science 1 - July 20",
-      "format": "pdf",
-      "availability": "published",
-      "asset": {
-        "id": "science1_2024",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/School/Std-10/Maths-1/10th-Sci 1-july 2020.pdf",
-        "size": "1.0 MB",
-        "title": "Science 1 - July 20"
-      },
-      "attachments": {},
-      "provider": null,
-      "parentReleaseDates": [],
-      "legacy": {
-        "source": "config.json",
-        "pointer": "/categories/0/folders/0/folders/0/folders/0/folders/2/files/8",
-        "breadcrumb": [
-          "School",
-          "Maharashtra Board",
-          "English",
-          "Std-10",
-          "Science 1"
-        ]
-      },
-      "year": 2020
-    },
-    {
-      "id": "44df4ca5a5f7951ad59c",
-      "standard": 10,
-      "section": "past_papers",
-      "subjectId": "ce5301fa143c242b299e",
-      "title": "Science 1 - Mar 20",
-      "format": "pdf",
-      "availability": "published",
-      "asset": {
-        "id": "science1_2024",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/School/Std-10/Maths-1/10th-Sci 1-Mar 2020.pdf",
-        "size": "1.0 MB",
-        "title": "Science 1 - Mar 20"
-      },
-      "attachments": {},
-      "provider": null,
-      "parentReleaseDates": [],
-      "legacy": {
-        "source": "config.json",
-        "pointer": "/categories/0/folders/0/folders/0/folders/0/folders/2/files/9",
-        "breadcrumb": [
-          "School",
-          "Maharashtra Board",
-          "English",
-          "Std-10",
-          "Science 1"
-        ]
-      },
-      "year": 2020
-    },
-    {
-      "id": "47093d62bee1f169afae",
-      "standard": 10,
-      "section": "past_papers",
-      "subjectId": "2d47b428a822c9e8b31f",
-      "title": "Science 2 - July 25",
-      "format": "pdf",
-      "availability": "published",
-      "asset": {
-        "id": "science2_2024",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/School/Std-10/Science-2/10th-Sci 2-july 2025.pdf",
-        "size": "1 MB",
-        "title": "Science 2 - July 25"
-      },
-      "attachments": {},
-      "provider": null,
-      "parentReleaseDates": [],
-      "legacy": {
-        "source": "config.json",
-        "pointer": "/categories/0/folders/0/folders/0/folders/0/folders/3/files/0",
-        "breadcrumb": [
-          "School",
-          "Maharashtra Board",
-          "English",
-          "Std-10",
-          "Science 2"
-        ]
-      },
-      "year": 2025
-    },
-    {
-      "id": "4204019169729f2f6cf8",
-      "standard": 10,
-      "section": "past_papers",
-      "subjectId": "2d47b428a822c9e8b31f",
-      "title": "Science 2 - Mar 25",
-      "format": "pdf",
-      "availability": "published",
-      "asset": {
-        "id": "science2_2024",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/School/Std-10/Science-2/10th-Sci 2-Mar 2025.pdf",
-        "size": "1 MB",
-        "title": "Science 2 - Mar 25"
-      },
-      "attachments": {},
-      "provider": null,
-      "parentReleaseDates": [],
-      "legacy": {
-        "source": "config.json",
-        "pointer": "/categories/0/folders/0/folders/0/folders/0/folders/3/files/1",
-        "breadcrumb": [
-          "School",
-          "Maharashtra Board",
-          "English",
-          "Std-10",
-          "Science 2"
-        ]
-      },
-      "year": 2025
-    },
-    {
-      "id": "a219b4c05980050e96fb",
-      "standard": 10,
-      "section": "past_papers",
-      "subjectId": "2d47b428a822c9e8b31f",
-      "title": "Science 2 - July 24",
-      "format": "pdf",
-      "availability": "published",
-      "asset": {
-        "id": "science2_2024",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/School/Std-10/Science-2/10th-Sci 2-july 2024.pdf",
-        "size": "1 MB",
-        "title": "Science 2 - July 24"
-      },
-      "attachments": {},
-      "provider": null,
-      "parentReleaseDates": [],
-      "legacy": {
-        "source": "config.json",
-        "pointer": "/categories/0/folders/0/folders/0/folders/0/folders/3/files/2",
-        "breadcrumb": [
-          "School",
-          "Maharashtra Board",
-          "English",
-          "Std-10",
-          "Science 2"
-        ]
-      },
-      "year": 2024
-    },
-    {
-      "id": "1636599db17c42559c37",
-      "standard": 10,
-      "section": "past_papers",
-      "subjectId": "2d47b428a822c9e8b31f",
-      "title": "Science 2 - Mar 24",
-      "format": "pdf",
-      "availability": "published",
-      "asset": {
-        "id": "science2_2024",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/School/Std-10/Science-2/10th-Sci 2-Mar 2024.pdf",
-        "size": "1 MB",
-        "title": "Science 2 - Mar 24"
-      },
-      "attachments": {},
-      "provider": null,
-      "parentReleaseDates": [],
-      "legacy": {
-        "source": "config.json",
-        "pointer": "/categories/0/folders/0/folders/0/folders/0/folders/3/files/3",
-        "breadcrumb": [
-          "School",
-          "Maharashtra Board",
-          "English",
-          "Std-10",
-          "Science 2"
-        ]
-      },
-      "year": 2024
-    },
-    {
-      "id": "d1a793ed7ad991be0fcf",
-      "standard": 10,
-      "section": "past_papers",
-      "subjectId": "2d47b428a822c9e8b31f",
-      "title": "Science 2 - July 23",
-      "format": "pdf",
-      "availability": "published",
-      "asset": {
-        "id": "science2_2024",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/School/Std-10/Science-2/10th-Sci 2-july 2023.pdf",
-        "size": "1 MB",
-        "title": "Science 2 - July 23"
-      },
-      "attachments": {},
-      "provider": null,
-      "parentReleaseDates": [],
-      "legacy": {
-        "source": "config.json",
-        "pointer": "/categories/0/folders/0/folders/0/folders/0/folders/3/files/4",
-        "breadcrumb": [
-          "School",
-          "Maharashtra Board",
-          "English",
-          "Std-10",
-          "Science 2"
-        ]
-      },
-      "year": 2023
-    },
-    {
-      "id": "8bedb599fb8ad9ef3c1e",
-      "standard": 10,
-      "section": "past_papers",
-      "subjectId": "2d47b428a822c9e8b31f",
-      "title": "Science 2 - Mar 23",
-      "format": "pdf",
-      "availability": "published",
-      "asset": {
-        "id": "science2_2024",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/School/Std-10/Science-2/10th-Sci 2-Mar 2023.pdf",
-        "size": "1 MB",
-        "title": "Science 2 - Mar 23"
-      },
-      "attachments": {},
-      "provider": null,
-      "parentReleaseDates": [],
-      "legacy": {
-        "source": "config.json",
-        "pointer": "/categories/0/folders/0/folders/0/folders/0/folders/3/files/5",
-        "breadcrumb": [
-          "School",
-          "Maharashtra Board",
-          "English",
-          "Std-10",
-          "Science 2"
-        ]
-      },
-      "year": 2023
-    },
-    {
-      "id": "78c2b152b3acc88e9f4d",
-      "standard": 10,
-      "section": "past_papers",
-      "subjectId": "2d47b428a822c9e8b31f",
-      "title": "Science 2 - July 22",
-      "format": "pdf",
-      "availability": "published",
-      "asset": {
-        "id": "science2_2024",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/School/Std-10/Science-2/10th-Sci 2-july 2022.pdf",
-        "size": "1 MB",
-        "title": "Science 2 - July 22"
-      },
-      "attachments": {},
-      "provider": null,
-      "parentReleaseDates": [],
-      "legacy": {
-        "source": "config.json",
-        "pointer": "/categories/0/folders/0/folders/0/folders/0/folders/3/files/6",
-        "breadcrumb": [
-          "School",
-          "Maharashtra Board",
-          "English",
-          "Std-10",
-          "Science 2"
-        ]
-      },
-      "year": 2022
-    },
-    {
-      "id": "1bbcca21c92b63d819f0",
-      "standard": 10,
-      "section": "past_papers",
-      "subjectId": "2d47b428a822c9e8b31f",
-      "title": "Science 2 - Mar 22",
-      "format": "pdf",
-      "availability": "published",
-      "asset": {
-        "id": "science2_2024",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/School/Std-10/Science-2/10th-Sci 2-Mar 2022.pdf",
-        "size": "1 MB",
-        "title": "Science 2 - Mar 22"
-      },
-      "attachments": {},
-      "provider": null,
-      "parentReleaseDates": [],
-      "legacy": {
-        "source": "config.json",
-        "pointer": "/categories/0/folders/0/folders/0/folders/0/folders/3/files/7",
-        "breadcrumb": [
-          "School",
-          "Maharashtra Board",
-          "English",
-          "Std-10",
-          "Science 2"
-        ]
-      },
-      "year": 2022
-    },
-    {
-      "id": "042a053bdfcc69cb9da6",
-      "standard": 10,
-      "section": "past_papers",
-      "subjectId": "2d47b428a822c9e8b31f",
-      "title": "Science 2 - Dec 20",
-      "format": "pdf",
-      "availability": "published",
-      "asset": {
-        "id": "science2_2024",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/School/Std-10/Science-2/10th-Sci 2-Dec 2020.pdf",
-        "size": "1 MB",
-        "title": "Science 2 - Dec 20"
-      },
-      "attachments": {},
-      "provider": null,
-      "parentReleaseDates": [],
-      "legacy": {
-        "source": "config.json",
-        "pointer": "/categories/0/folders/0/folders/0/folders/0/folders/3/files/8",
-        "breadcrumb": [
-          "School",
-          "Maharashtra Board",
-          "English",
-          "Std-10",
-          "Science 2"
-        ]
-      },
-      "year": 2020
-    },
-    {
-      "id": "e53a3adff74ecb5a13d7",
-      "standard": 10,
-      "section": "past_papers",
-      "subjectId": "10758836d81b2cc7b668",
-      "title": "English - Mar 25",
-      "format": "pdf",
-      "availability": "published",
-      "asset": {
-        "id": "english_mar_2025",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/english/march-2025-paperplus.pdf",
-        "size": "1254 KB",
-        "title": "English - Mar 25",
-        "bundledAsset": "assets/library/papers/english-march-2025-paperplus.pdf"
-      },
-      "attachments": {},
-      "provider": null,
-      "parentReleaseDates": [],
-      "year": 2025
-    },
-    {
-      "id": "36c318cfa24931f51ada",
-      "standard": 10,
-      "section": "past_papers",
-      "subjectId": "10758836d81b2cc7b668",
-      "title": "English - 2024",
-      "format": "pdf",
-      "availability": "unavailable",
-      "asset": {
-        "id": "english_2024",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/School/Std-10/English_2024.pdf",
-        "size": "1.8 MB",
-        "title": "English - 2024"
-      },
-      "attachments": {},
-      "provider": null,
-      "parentReleaseDates": [],
-      "legacy": {
-        "source": "config.json",
-        "pointer": "/categories/0/folders/0/folders/0/folders/0/folders/4/files/0",
-        "breadcrumb": [
-          "School",
-          "Maharashtra Board",
-          "English",
-          "Std-10",
-          "English"
-        ]
-      },
-      "year": 2024
     },
     {
       "id": "3dc220290693beb2bc88",
@@ -1800,14 +1641,7 @@
         "title": "Physics - June 25",
         "bundledAsset": "assets/library/papers/hsc-physics-jun-2025.pdf"
       },
-      "attachments": {
-        "answerKey": {
-          "id": "phy_12_jun25_ans",
-          "name": "Physics - June 25 Answer Key",
-          "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Physics-Question Paper-Jun 25.pdf",
-          "size": "1 MB"
-        }
-      },
+      "attachments": {},
       "provider": null,
       "parentReleaseDates": [],
       "legacy": {
@@ -1820,13 +1654,7 @@
           "Physics"
         ]
       },
-      "year": 2025,
-      "previousAsset": {
-        "id": "phy_12_jun25",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Physics-Question Paper-Jun 25.pdf",
-        "size": "1 MB",
-        "title": "Physics - June 25"
-      }
+      "year": 2025
     },
     {
       "id": "4b701c5bc317f371337e",
@@ -1843,61 +1671,12 @@
         "title": "Physics - July 24",
         "bundledAsset": "assets/library/papers/hsc-physics-jul-2024.pdf"
       },
-      "attachments": {
-        "answerKey": {
-          "id": "phy_12_jul24_ans",
-          "name": "Physics - July 24 Answer Key",
-          "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Physics-Question Paper-Jul 24.pdf",
-          "size": "1 MB"
-        }
-      },
+      "attachments": {},
       "provider": null,
       "parentReleaseDates": [],
       "legacy": {
         "source": "config.json",
         "pointer": "/categories/1/folders/0/folders/1/folders/0/files/1",
-        "breadcrumb": [
-          "Junior College",
-          "Science",
-          "Std-12",
-          "Physics"
-        ]
-      },
-      "year": 2024,
-      "previousAsset": {
-        "id": "phy_12_jul24",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Physics-Question Paper-Jul 24.pdf",
-        "size": "1 MB",
-        "title": "Physics - July 24"
-      }
-    },
-    {
-      "id": "a0c165cb70a47b9ecf15",
-      "standard": 12,
-      "section": "past_papers",
-      "subjectId": "213bdf9e0e93ea02a480",
-      "title": "Physics - Feb 24",
-      "format": "pdf",
-      "availability": "published",
-      "asset": {
-        "id": "phy_12_feb24",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Physics-Question Paper-Feb 24.pdf",
-        "size": "1 MB",
-        "title": "Physics - Feb 24"
-      },
-      "attachments": {
-        "answerKey": {
-          "id": "phy_12_feb24_ans",
-          "name": "Physics - Feb 24 Answer Key",
-          "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Physics-Question Paper-Feb 24.pdf",
-          "size": "1 MB"
-        }
-      },
-      "provider": null,
-      "parentReleaseDates": [],
-      "legacy": {
-        "source": "config.json",
-        "pointer": "/categories/1/folders/0/folders/1/folders/0/files/2",
         "breadcrumb": [
           "Junior College",
           "Science",
@@ -1922,14 +1701,7 @@
         "title": "Physics - July 23",
         "bundledAsset": "assets/library/papers/hsc-physics-jul-2023.pdf"
       },
-      "attachments": {
-        "answerKey": {
-          "id": "phy_12_jul23_ans",
-          "name": "Physics - July 23 Answer Key",
-          "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Physics-Question Paper-Jul 23.pdf",
-          "size": "1 MB"
-        }
-      },
+      "attachments": {},
       "provider": null,
       "parentReleaseDates": [],
       "legacy": {
@@ -1942,13 +1714,7 @@
           "Physics"
         ]
       },
-      "year": 2023,
-      "previousAsset": {
-        "id": "phy_12_jul23",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Physics-Question Paper-Jul 23.pdf",
-        "size": "1 MB",
-        "title": "Physics - July 23"
-      }
+      "year": 2023
     },
     {
       "id": "0ef9275ba5b822a19f90",
@@ -1965,14 +1731,7 @@
         "title": "Physics - Feb 23",
         "bundledAsset": "assets/library/papers/hsc-physics-feb-2023.pdf"
       },
-      "attachments": {
-        "answerKey": {
-          "id": "phy_12_mar23_ans",
-          "name": "Physics - Mar 23 Answer Key",
-          "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Physics-Question Paper-Mar 23.pdf",
-          "size": "1 MB"
-        }
-      },
+      "attachments": {},
       "provider": null,
       "parentReleaseDates": [],
       "legacy": {
@@ -1985,13 +1744,7 @@
           "Physics"
         ]
       },
-      "year": 2023,
-      "previousAsset": {
-        "id": "phy_12_mar23",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Physics-Question Paper-Mar 23.pdf",
-        "size": "1 MB",
-        "title": "Physics - Mar 23"
-      }
+      "year": 2023
     },
     {
       "id": "f3053535784d552de81b",
@@ -2008,14 +1761,7 @@
         "title": "Physics - July 22",
         "bundledAsset": "assets/library/papers/hsc-physics-jul-2022.pdf"
       },
-      "attachments": {
-        "answerKey": {
-          "id": "phy_12_july22_ans",
-          "name": "Physics - July 22 Answer Key",
-          "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Physics-Question Paper-Jul 22.pdf",
-          "size": "1 MB"
-        }
-      },
+      "attachments": {},
       "provider": null,
       "parentReleaseDates": [],
       "legacy": {
@@ -2028,13 +1774,7 @@
           "Physics"
         ]
       },
-      "year": 2022,
-      "previousAsset": {
-        "id": "phy_12_jul22",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Physics-Question Paper-Jul 22.pdf",
-        "size": "1 MB",
-        "title": "Physics - July 22"
-      }
+      "year": 2022
     },
     {
       "id": "fd66404e920f53de86de",
@@ -2051,14 +1791,7 @@
         "title": "Physics - Mar 22",
         "bundledAsset": "assets/library/papers/hsc-physics-mar-2022.pdf"
       },
-      "attachments": {
-        "answerKey": {
-          "id": "phy_12_mar22_ans",
-          "name": "Physics - Mar 22 Answer Key",
-          "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Physics-Question Paper-Mar 22.pdf",
-          "size": "1 MB"
-        }
-      },
+      "attachments": {},
       "provider": null,
       "parentReleaseDates": [],
       "legacy": {
@@ -2071,13 +1804,7 @@
           "Physics"
         ]
       },
-      "year": 2022,
-      "previousAsset": {
-        "id": "phy_12_mar22",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Physics-Question Paper-Mar 22.pdf",
-        "size": "1 MB",
-        "title": "Physics - Mar 22"
-      }
+      "year": 2022
     },
     {
       "id": "31417898bf89e8ec53b7",
@@ -2090,18 +1817,11 @@
       "asset": {
         "id": "chm_12_jul25",
         "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/hsc/hsc-chemistry-jul-2025.pdf",
-        "size": "418 KB",
+        "size": "372 KB",
         "title": "Chemistry - July 25",
         "bundledAsset": "assets/library/papers/hsc-chemistry-jul-2025.pdf"
       },
-      "attachments": {
-        "answerKey": {
-          "id": "chm_12_jul25_ans",
-          "name": "Chemistry - July 25 Answer Key",
-          "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Chemistry-Question Paper-Jul 25.pdf",
-          "size": "1 MB"
-        }
-      },
+      "attachments": {},
       "provider": null,
       "parentReleaseDates": [],
       "legacy": {
@@ -2114,13 +1834,7 @@
           "Chemistry"
         ]
       },
-      "year": 2025,
-      "previousAsset": {
-        "id": "chm_12_jul25",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Chemistry-Question Paper-Jul 25.pdf",
-        "size": "1 MB",
-        "title": "Chemistry - July 25"
-      }
+      "year": 2025
     },
     {
       "id": "1c13d8547aab72529e19",
@@ -2133,18 +1847,11 @@
       "asset": {
         "id": "chm_12_feb25",
         "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/hsc/hsc-chemistry-feb-2025.pdf",
-        "size": "408 KB",
+        "size": "363 KB",
         "title": "Chemistry - Feb 25",
         "bundledAsset": "assets/library/papers/hsc-chemistry-feb-2025.pdf"
       },
-      "attachments": {
-        "answerKey": {
-          "id": "chm_12_feb25_ans",
-          "name": "Chemistry - Feb 25 Answer Key",
-          "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Chemistry-Question Paper-Feb 25.pdf",
-          "size": "1 MB"
-        }
-      },
+      "attachments": {},
       "provider": null,
       "parentReleaseDates": [],
       "legacy": {
@@ -2157,13 +1864,7 @@
           "Chemistry"
         ]
       },
-      "year": 2025,
-      "previousAsset": {
-        "id": "chm_12_feb25",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Chemistry-Question Paper-Feb 25.pdf",
-        "size": "1 MB",
-        "title": "Chemistry - Feb 25"
-      }
+      "year": 2025
     },
     {
       "id": "d551f1a5de74bbe2c478",
@@ -2176,18 +1877,11 @@
       "asset": {
         "id": "chm_12_feb24",
         "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/hsc/hsc-chemistry-feb-2024.pdf",
-        "size": "410 KB",
+        "size": "327 KB",
         "title": "Chemistry - Feb 24",
         "bundledAsset": "assets/library/papers/hsc-chemistry-feb-2024.pdf"
       },
-      "attachments": {
-        "answerKey": {
-          "id": "chm_12_feb24_ans",
-          "name": "Chemistry - Feb 24 Answer Key",
-          "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Chemistry-Question Paper-Feb 24.pdf",
-          "size": "1 MB"
-        }
-      },
+      "attachments": {},
       "provider": null,
       "parentReleaseDates": [],
       "legacy": {
@@ -2200,13 +1894,7 @@
           "Chemistry"
         ]
       },
-      "year": 2024,
-      "previousAsset": {
-        "id": "chm_12_feb24",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Chemistry-Question Paper-Feb 24.pdf",
-        "size": "1 MB",
-        "title": "Chemistry - Feb 24"
-      }
+      "year": 2024
     },
     {
       "id": "e0288516415970c371ec",
@@ -2219,18 +1907,11 @@
       "asset": {
         "id": "chm_12_jul23",
         "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/hsc/hsc-chemistry-jul-2023.pdf",
-        "size": "418 KB",
+        "size": "335 KB",
         "title": "Chemistry - July 23",
         "bundledAsset": "assets/library/papers/hsc-chemistry-jul-2023.pdf"
       },
-      "attachments": {
-        "answerKey": {
-          "id": "chm_12_jul23_ans",
-          "name": "Chemistry - July 23 Answer Key",
-          "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Chemistry-Question Paper-Jul 23.pdf",
-          "size": "1 MB"
-        }
-      },
+      "attachments": {},
       "provider": null,
       "parentReleaseDates": [],
       "legacy": {
@@ -2243,13 +1924,7 @@
           "Chemistry"
         ]
       },
-      "year": 2023,
-      "previousAsset": {
-        "id": "chm_12_jul23",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Chemistry-Question Paper-Jul 23.pdf",
-        "size": "1 MB",
-        "title": "Chemistry - July 23"
-      }
+      "year": 2023
     },
     {
       "id": "ac27ad55dade4bb57888",
@@ -2262,18 +1937,11 @@
       "asset": {
         "id": "chm_12_mar23",
         "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/hsc/hsc-chemistry-mar-2023.pdf",
-        "size": "380 KB",
+        "size": "335 KB",
         "title": "Chemistry - Mar 23",
         "bundledAsset": "assets/library/papers/hsc-chemistry-mar-2023.pdf"
       },
-      "attachments": {
-        "answerKey": {
-          "id": "chm_12_mar23_ans",
-          "name": "Chemistry - Mar 23 Answer Key",
-          "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Chemistry-Question Paper-Mar 23.pdf",
-          "size": "1 MB"
-        }
-      },
+      "attachments": {},
       "provider": null,
       "parentReleaseDates": [],
       "legacy": {
@@ -2286,13 +1954,7 @@
           "Chemistry"
         ]
       },
-      "year": 2023,
-      "previousAsset": {
-        "id": "chm_12_mar23",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Chemistry-Question Paper-Mar 23.pdf",
-        "size": "1 MB",
-        "title": "Chemistry - Mar 23"
-      }
+      "year": 2023
     },
     {
       "id": "16cca3f5e4a558bf75be",
@@ -2305,18 +1967,11 @@
       "asset": {
         "id": "chm_12_jul22",
         "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/hsc/hsc-chemistry-jul-2022.pdf",
-        "size": "443 KB",
+        "size": "369 KB",
         "title": "Chemistry - July 22",
         "bundledAsset": "assets/library/papers/hsc-chemistry-jul-2022.pdf"
       },
-      "attachments": {
-        "answerKey": {
-          "id": "chm_12_jul22_ans",
-          "name": "Chemistry - July 22 Answer Key",
-          "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Chemistry-Question Paper-Jul 22.pdf",
-          "size": "1 MB"
-        }
-      },
+      "attachments": {},
       "provider": null,
       "parentReleaseDates": [],
       "legacy": {
@@ -2329,13 +1984,7 @@
           "Chemistry"
         ]
       },
-      "year": 2022,
-      "previousAsset": {
-        "id": "chm_12_jul22",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Chemistry-Question Paper-Jul 22.pdf",
-        "size": "1 MB",
-        "title": "Chemistry - July 22"
-      }
+      "year": 2022
     },
     {
       "id": "17d005b6a9fe8d7908e0",
@@ -2348,18 +1997,11 @@
       "asset": {
         "id": "chm_12_mar22",
         "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/v2/papers/hsc/hsc-chemistry-mar-2022.pdf",
-        "size": "411 KB",
+        "size": "347 KB",
         "title": "Chemistry - Mar 22",
         "bundledAsset": "assets/library/papers/hsc-chemistry-mar-2022.pdf"
       },
-      "attachments": {
-        "answerKey": {
-          "id": "chm_12_mar22_ans",
-          "name": "Chemistry - Mar 22 Answer Key",
-          "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Chemistry-Question Paper-Mar 22.pdf",
-          "size": "1 MB"
-        }
-      },
+      "attachments": {},
       "provider": null,
       "parentReleaseDates": [],
       "legacy": {
@@ -2372,913 +2014,7 @@
           "Chemistry"
         ]
       },
-      "year": 2022,
-      "previousAsset": {
-        "id": "chm_12_mar22",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Chemistry-Question Paper-Mar 22.pdf",
-        "size": "1 MB",
-        "title": "Chemistry - Mar 22"
-      }
-    },
-    {
-      "id": "bd946dd96d87549852f7",
-      "standard": 12,
-      "section": "past_papers",
-      "subjectId": "ac7179ba6693589c3f02",
-      "title": "Chemistry - Feb 20",
-      "format": "pdf",
-      "availability": "published",
-      "asset": {
-        "id": "chm_12_feb20",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Chemistry-Question Paper-Feb 20.pdf",
-        "size": "1 MB",
-        "title": "Chemistry - Feb 20"
-      },
-      "attachments": {
-        "answerKey": {
-          "id": "chm_12_feb20_ans",
-          "name": "Chemistry - Feb 20 Answer Key",
-          "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Chemistry-Question Paper-Feb 20.pdf",
-          "size": "1 MB"
-        }
-      },
-      "provider": null,
-      "parentReleaseDates": [],
-      "legacy": {
-        "source": "config.json",
-        "pointer": "/categories/1/folders/0/folders/1/folders/1/files/7",
-        "breadcrumb": [
-          "Junior College",
-          "Science",
-          "Std-12",
-          "Chemistry"
-        ]
-      },
-      "year": 2020
-    },
-    {
-      "id": "dfbc6ca7998d574b0526",
-      "standard": 12,
-      "section": "past_papers",
-      "subjectId": "c75caa61b8a4ae6a06b4",
-      "title": "Maths - Feb 25",
-      "format": "pdf",
-      "availability": "published",
-      "asset": {
-        "id": "maths_12_feb25",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Maths-Question Paper-Feb 25.pdf",
-        "size": "1 MB",
-        "title": "Maths - Feb 25"
-      },
-      "attachments": {
-        "answerKey": {
-          "id": "maths_12_feb25_ans",
-          "name": "Maths - Feb 25 Answer Key",
-          "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Maths-Question Paper-Feb 25.pdf",
-          "size": "1 MB"
-        }
-      },
-      "provider": null,
-      "parentReleaseDates": [],
-      "legacy": {
-        "source": "config.json",
-        "pointer": "/categories/1/folders/0/folders/1/folders/2/files/0",
-        "breadcrumb": [
-          "Junior College",
-          "Science",
-          "Std-12",
-          "Mathematics"
-        ]
-      },
-      "year": 2025
-    },
-    {
-      "id": "c156b587a4386868e702",
-      "standard": 12,
-      "section": "past_papers",
-      "subjectId": "c75caa61b8a4ae6a06b4",
-      "title": "Maths - July 24",
-      "format": "pdf",
-      "availability": "published",
-      "asset": {
-        "id": "maths_12_jul24",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Maths-Question Paper-Jul 24.pdf",
-        "size": "1 MB",
-        "title": "Maths - July 24"
-      },
-      "attachments": {
-        "answerKey": {
-          "id": "maths_12_jul24_ans",
-          "name": "Maths - July 24 Answer Key",
-          "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Maths-Question Paper-Jul 24.pdf",
-          "size": "1 MB"
-        }
-      },
-      "provider": null,
-      "parentReleaseDates": [],
-      "legacy": {
-        "source": "config.json",
-        "pointer": "/categories/1/folders/0/folders/1/folders/2/files/1",
-        "breadcrumb": [
-          "Junior College",
-          "Science",
-          "Std-12",
-          "Mathematics"
-        ]
-      },
-      "year": 2024
-    },
-    {
-      "id": "abe66e3bb8495743b977",
-      "standard": 12,
-      "section": "past_papers",
-      "subjectId": "c75caa61b8a4ae6a06b4",
-      "title": "Maths - Mar 24",
-      "format": "pdf",
-      "availability": "published",
-      "asset": {
-        "id": "maths_12_mar24",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Maths-Question Paper-Mar 24.pdf",
-        "size": "1 MB",
-        "title": "Maths - Mar 24"
-      },
-      "attachments": {
-        "answerKey": {
-          "id": "maths_12_mar24_ans",
-          "name": "Maths - Mar 24 Answer Key",
-          "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Maths-Question Paper-Mar 24.pdf",
-          "size": "1 MB"
-        }
-      },
-      "provider": null,
-      "parentReleaseDates": [],
-      "legacy": {
-        "source": "config.json",
-        "pointer": "/categories/1/folders/0/folders/1/folders/2/files/2",
-        "breadcrumb": [
-          "Junior College",
-          "Science",
-          "Std-12",
-          "Mathematics"
-        ]
-      },
-      "year": 2024
-    },
-    {
-      "id": "6825d9cb412e2b5cfb2b",
-      "standard": 12,
-      "section": "past_papers",
-      "subjectId": "c75caa61b8a4ae6a06b4",
-      "title": "Maths - July 23",
-      "format": "pdf",
-      "availability": "published",
-      "asset": {
-        "id": "maths_12_jul23",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Maths-Question Paper-Jul 23.pdf",
-        "size": "1 MB",
-        "title": "Maths - July 23"
-      },
-      "attachments": {
-        "answerKey": {
-          "id": "maths_12_jul23_ans",
-          "name": "Maths - July 23 Answer Key",
-          "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Maths-Question Paper-Jul 23.pdf",
-          "size": "1 MB"
-        }
-      },
-      "provider": null,
-      "parentReleaseDates": [],
-      "legacy": {
-        "source": "config.json",
-        "pointer": "/categories/1/folders/0/folders/1/folders/2/files/3",
-        "breadcrumb": [
-          "Junior College",
-          "Science",
-          "Std-12",
-          "Mathematics"
-        ]
-      },
-      "year": 2023
-    },
-    {
-      "id": "1125f99dcf6a0e1af379",
-      "standard": 12,
-      "section": "past_papers",
-      "subjectId": "c75caa61b8a4ae6a06b4",
-      "title": "Maths - Mar 23",
-      "format": "pdf",
-      "availability": "published",
-      "asset": {
-        "id": "maths_12_mar23",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Maths-Question Paper-Mar 23.pdf",
-        "size": "1 MB",
-        "title": "Maths - Mar 23"
-      },
-      "attachments": {
-        "answerKey": {
-          "id": "maths_12_mar23_ans",
-          "name": "Maths - Mar 23 Answer Key",
-          "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Maths-Question Paper-Mar 23.pdf",
-          "size": "1 MB"
-        }
-      },
-      "provider": null,
-      "parentReleaseDates": [],
-      "legacy": {
-        "source": "config.json",
-        "pointer": "/categories/1/folders/0/folders/1/folders/2/files/4",
-        "breadcrumb": [
-          "Junior College",
-          "Science",
-          "Std-12",
-          "Mathematics"
-        ]
-      },
-      "year": 2023
-    },
-    {
-      "id": "e6eb3b713b211f344b65",
-      "standard": 12,
-      "section": "past_papers",
-      "subjectId": "c75caa61b8a4ae6a06b4",
-      "title": "Maths - July 22",
-      "format": "pdf",
-      "availability": "unavailable",
-      "asset": {
-        "id": "maths_12_jul22",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Maths-Question Paper-Jul 22.pdf",
-        "size": "-- MB",
-        "title": "Maths - July 22"
-      },
-      "attachments": {
-        "answerKey": {
-          "id": "maths_12_jul22_ans",
-          "name": "Maths - July 22 Answer Key",
-          "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Maths-Question Paper-Jul 22.pdf",
-          "size": "-- MB"
-        }
-      },
-      "provider": null,
-      "parentReleaseDates": [],
-      "legacy": {
-        "source": "config.json",
-        "pointer": "/categories/1/folders/0/folders/1/folders/2/files/5",
-        "breadcrumb": [
-          "Junior College",
-          "Science",
-          "Std-12",
-          "Mathematics"
-        ]
-      },
       "year": 2022
-    },
-    {
-      "id": "e0d9d19a8428ea840154",
-      "standard": 12,
-      "section": "past_papers",
-      "subjectId": "c75caa61b8a4ae6a06b4",
-      "title": "Maths - Mar 22",
-      "format": "pdf",
-      "availability": "published",
-      "asset": {
-        "id": "maths_12_mar22",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Maths-Question Paper-Mar 22.pdf",
-        "size": "1 MB",
-        "title": "Maths - Mar 22"
-      },
-      "attachments": {
-        "answerKey": {
-          "id": "maths_12_mar22_ans",
-          "name": "Maths - Mar 22 Answer Key",
-          "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Maths-Question Paper-Mar 22.pdf",
-          "size": "1 MB"
-        }
-      },
-      "provider": null,
-      "parentReleaseDates": [],
-      "legacy": {
-        "source": "config.json",
-        "pointer": "/categories/1/folders/0/folders/1/folders/2/files/6",
-        "breadcrumb": [
-          "Junior College",
-          "Science",
-          "Std-12",
-          "Mathematics"
-        ]
-      },
-      "year": 2022
-    },
-    {
-      "id": "3815a4eef5882967e116",
-      "standard": 12,
-      "section": "past_papers",
-      "subjectId": "c75caa61b8a4ae6a06b4",
-      "title": "Maths - Feb 20",
-      "format": "pdf",
-      "availability": "published",
-      "asset": {
-        "id": "maths_12_feb20",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Maths-Question Paper-Feb 20.pdf",
-        "size": "1 MB",
-        "title": "Maths - Feb 20"
-      },
-      "attachments": {
-        "answerKey": {
-          "id": "maths_12_feb20_ans",
-          "name": "Maths - Feb 20 Answer Key",
-          "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Maths-Question Paper-Feb 20.pdf",
-          "size": "1 MB"
-        }
-      },
-      "provider": null,
-      "parentReleaseDates": [],
-      "legacy": {
-        "source": "config.json",
-        "pointer": "/categories/1/folders/0/folders/1/folders/2/files/7",
-        "breadcrumb": [
-          "Junior College",
-          "Science",
-          "Std-12",
-          "Mathematics"
-        ]
-      },
-      "year": 2020
-    },
-    {
-      "id": "893953c99249712e9163",
-      "standard": 12,
-      "section": "past_papers",
-      "subjectId": "f7cb8fa5e7569b7552b7",
-      "title": "Biology - Jul 25",
-      "format": "pdf",
-      "availability": "published",
-      "asset": {
-        "id": "bio_12_jul25",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Biology-Question Paper-Jul 25.pdf",
-        "size": "1 MB",
-        "title": "Biology - Jul 25"
-      },
-      "attachments": {
-        "answerKey": {
-          "id": "bio_12_jul25_ans",
-          "name": "Biology - Jul 25 Answer Key",
-          "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Biology-Question Paper-Jul 25.pdf",
-          "size": "1 MB"
-        }
-      },
-      "provider": null,
-      "parentReleaseDates": [],
-      "legacy": {
-        "source": "config.json",
-        "pointer": "/categories/1/folders/0/folders/1/folders/3/files/0",
-        "breadcrumb": [
-          "Junior College",
-          "Science",
-          "Std-12",
-          "Biology"
-        ]
-      },
-      "year": 2025
-    },
-    {
-      "id": "d039cde37c3e31008b9a",
-      "standard": 12,
-      "section": "past_papers",
-      "subjectId": "f7cb8fa5e7569b7552b7",
-      "title": "Biology - Feb 25",
-      "format": "pdf",
-      "availability": "published",
-      "asset": {
-        "id": "bio_12_feb25",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Biology-Question Paper-Feb 25.pdf",
-        "size": "1 MB",
-        "title": "Biology - Feb 25"
-      },
-      "attachments": {
-        "answerKey": {
-          "id": "bio_12_feb25_ans",
-          "name": "Biology - Feb 25 Answer Key",
-          "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Biology-Question Paper-Feb 25.pdf",
-          "size": "1 MB"
-        }
-      },
-      "provider": null,
-      "parentReleaseDates": [],
-      "legacy": {
-        "source": "config.json",
-        "pointer": "/categories/1/folders/0/folders/1/folders/3/files/1",
-        "breadcrumb": [
-          "Junior College",
-          "Science",
-          "Std-12",
-          "Biology"
-        ]
-      },
-      "year": 2025
-    },
-    {
-      "id": "8a5380288ae1a8ef14bd",
-      "standard": 12,
-      "section": "past_papers",
-      "subjectId": "f7cb8fa5e7569b7552b7",
-      "title": "Biology - July 24",
-      "format": "pdf",
-      "availability": "published",
-      "asset": {
-        "id": "bio_12_jul24",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Biology-Question Paper-Jul 24.pdf",
-        "size": "1 MB",
-        "title": "Biology - July 24"
-      },
-      "attachments": {
-        "answerKey": {
-          "id": "bio_12_jul24_ans",
-          "name": "Biology - July 24 Answer Key",
-          "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Biology-Question Paper-Jul 24.pdf",
-          "size": "1 MB"
-        }
-      },
-      "provider": null,
-      "parentReleaseDates": [],
-      "legacy": {
-        "source": "config.json",
-        "pointer": "/categories/1/folders/0/folders/1/folders/3/files/2",
-        "breadcrumb": [
-          "Junior College",
-          "Science",
-          "Std-12",
-          "Biology"
-        ]
-      },
-      "year": 2024
-    },
-    {
-      "id": "2b88ea63174d1f905272",
-      "standard": 12,
-      "section": "past_papers",
-      "subjectId": "f7cb8fa5e7569b7552b7",
-      "title": "Biology - Mar 24",
-      "format": "pdf",
-      "availability": "published",
-      "asset": {
-        "id": "bio_12_mar24",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Biology-Question Paper-Mar 24.pdf",
-        "size": "1 MB",
-        "title": "Biology - Mar 24"
-      },
-      "attachments": {
-        "answerKey": {
-          "id": "bio_12_mar24_ans",
-          "name": "Biology - Mar 24 Answer Key",
-          "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Biology-Question Paper-Mar 24.pdf",
-          "size": "1 MB"
-        }
-      },
-      "provider": null,
-      "parentReleaseDates": [],
-      "legacy": {
-        "source": "config.json",
-        "pointer": "/categories/1/folders/0/folders/1/folders/3/files/3",
-        "breadcrumb": [
-          "Junior College",
-          "Science",
-          "Std-12",
-          "Biology"
-        ]
-      },
-      "year": 2024
-    },
-    {
-      "id": "a7679e1c186ee4ebe85c",
-      "standard": 12,
-      "section": "past_papers",
-      "subjectId": "f7cb8fa5e7569b7552b7",
-      "title": "Biology - July 23",
-      "format": "pdf",
-      "availability": "published",
-      "asset": {
-        "id": "bio_12_jul23",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Biology-Question Paper-Jul 23.pdf",
-        "size": "1 MB",
-        "title": "Biology - July 23"
-      },
-      "attachments": {
-        "answerKey": {
-          "id": "bio_12_jul23_ans",
-          "name": "Biology - July 23 Answer Key",
-          "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Biology-Question Paper-Jul 23.pdf",
-          "size": "1 MB"
-        }
-      },
-      "provider": null,
-      "parentReleaseDates": [],
-      "legacy": {
-        "source": "config.json",
-        "pointer": "/categories/1/folders/0/folders/1/folders/3/files/4",
-        "breadcrumb": [
-          "Junior College",
-          "Science",
-          "Std-12",
-          "Biology"
-        ]
-      },
-      "year": 2023
-    },
-    {
-      "id": "26ea34842df23ce9a8a1",
-      "standard": 12,
-      "section": "past_papers",
-      "subjectId": "f7cb8fa5e7569b7552b7",
-      "title": "Biology - Mar 23",
-      "format": "pdf",
-      "availability": "published",
-      "asset": {
-        "id": "bio_12_mar23",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Biology-Question Paper-Mar 23.pdf",
-        "size": "1 MB",
-        "title": "Biology - Mar 23"
-      },
-      "attachments": {
-        "answerKey": {
-          "id": "bio_12_mar23_ans",
-          "name": "Biology - Mar 23 Answer Key",
-          "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Biology-Question Paper-Mar 23.pdf",
-          "size": "1 MB"
-        }
-      },
-      "provider": null,
-      "parentReleaseDates": [],
-      "legacy": {
-        "source": "config.json",
-        "pointer": "/categories/1/folders/0/folders/1/folders/3/files/5",
-        "breadcrumb": [
-          "Junior College",
-          "Science",
-          "Std-12",
-          "Biology"
-        ]
-      },
-      "year": 2023
-    },
-    {
-      "id": "e5c76ac9b7875a154a66",
-      "standard": 12,
-      "section": "past_papers",
-      "subjectId": "f7cb8fa5e7569b7552b7",
-      "title": "Biology - July 22",
-      "format": "pdf",
-      "availability": "published",
-      "asset": {
-        "id": "bio_12_jul22",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Biology-Question Paper-Jul 22.pdf",
-        "size": "1 MB",
-        "title": "Biology - July 22"
-      },
-      "attachments": {
-        "answerKey": {
-          "id": "bio_12_jul22_ans",
-          "name": "Biology - July 22 Answer Key",
-          "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Biology-Question Paper-Jul 22.pdf",
-          "size": "1 MB"
-        }
-      },
-      "provider": null,
-      "parentReleaseDates": [],
-      "legacy": {
-        "source": "config.json",
-        "pointer": "/categories/1/folders/0/folders/1/folders/3/files/6",
-        "breadcrumb": [
-          "Junior College",
-          "Science",
-          "Std-12",
-          "Biology"
-        ]
-      },
-      "year": 2022
-    },
-    {
-      "id": "15b8a9e8b07c2649ee97",
-      "standard": 12,
-      "section": "past_papers",
-      "subjectId": "f7cb8fa5e7569b7552b7",
-      "title": "Biology - March 22",
-      "format": "pdf",
-      "availability": "published",
-      "asset": {
-        "id": "bio_12_mar22",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Biology-Question Paper-Mar 22.pdf",
-        "size": "1 MB",
-        "title": "Biology - March 22"
-      },
-      "attachments": {
-        "answerKey": {
-          "id": "bio_12_mar22_ans",
-          "name": "Biology - March 22 Answer Key",
-          "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Biology-Question Paper-Mar 22.pdf",
-          "size": "1 MB"
-        }
-      },
-      "provider": null,
-      "parentReleaseDates": [],
-      "legacy": {
-        "source": "config.json",
-        "pointer": "/categories/1/folders/0/folders/1/folders/3/files/7",
-        "breadcrumb": [
-          "Junior College",
-          "Science",
-          "Std-12",
-          "Biology"
-        ]
-      },
-      "year": 2022
-    },
-    {
-      "id": "937a9d0f82679f3c659c",
-      "standard": 12,
-      "section": "past_papers",
-      "subjectId": "f7cb8fa5e7569b7552b7",
-      "title": "Biology - Mar 20",
-      "format": "pdf",
-      "availability": "published",
-      "asset": {
-        "id": "bio_12_mar20",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Biology-Question Paper-Mar 20.pdf",
-        "size": "1 MB",
-        "title": "Biology - Mar 20"
-      },
-      "attachments": {
-        "answerKey": {
-          "id": "bio_12_mar20_ans",
-          "name": "Biology - Mar 20 Answer Key",
-          "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-Biology-Question Paper-Mar 20.pdf",
-          "size": "1 MB"
-        }
-      },
-      "provider": null,
-      "parentReleaseDates": [],
-      "legacy": {
-        "source": "config.json",
-        "pointer": "/categories/1/folders/0/folders/1/folders/3/files/8",
-        "breadcrumb": [
-          "Junior College",
-          "Science",
-          "Std-12",
-          "Biology"
-        ]
-      },
-      "year": 2020
-    },
-    {
-      "id": "34c7c5810f8c6540d82c",
-      "standard": 12,
-      "section": "past_papers",
-      "subjectId": "6b497214ac53b4550387",
-      "title": "English - June 25",
-      "format": "pdf",
-      "availability": "published",
-      "asset": {
-        "id": "eng_12_jun25",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-English-Question Paper-Jun 25.pdf",
-        "size": "1 MB",
-        "title": "English - June 25"
-      },
-      "attachments": {
-        "answerKey": {
-          "id": "eng_12_jun25_ans",
-          "name": "English - June 25 Answer Key",
-          "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-English-Question Paper-Jun 25.pdf",
-          "size": "1 MB"
-        }
-      },
-      "provider": null,
-      "parentReleaseDates": [],
-      "legacy": {
-        "source": "config.json",
-        "pointer": "/categories/1/folders/0/folders/1/folders/4/files/0",
-        "breadcrumb": [
-          "Junior College",
-          "Science",
-          "Std-12",
-          "English"
-        ]
-      },
-      "year": 2025
-    },
-    {
-      "id": "3f83514b657d49a38e9a",
-      "standard": 12,
-      "section": "past_papers",
-      "subjectId": "6b497214ac53b4550387",
-      "title": "English - Feb 25",
-      "format": "pdf",
-      "availability": "published",
-      "asset": {
-        "id": "eng_12_feb25",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-English-Question Paper-Feb 25.pdf",
-        "size": "1 MB",
-        "title": "English - Feb 25"
-      },
-      "attachments": {
-        "answerKey": {
-          "id": "eng_12_feb25_ans",
-          "name": "English - Feb 25 Answer Key",
-          "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-English-Question Paper-Feb 25.pdf",
-          "size": "1 MB"
-        }
-      },
-      "provider": null,
-      "parentReleaseDates": [],
-      "legacy": {
-        "source": "config.json",
-        "pointer": "/categories/1/folders/0/folders/1/folders/4/files/1",
-        "breadcrumb": [
-          "Junior College",
-          "Science",
-          "Std-12",
-          "English"
-        ]
-      },
-      "year": 2025
-    },
-    {
-      "id": "457d4056610f946fb671",
-      "standard": 12,
-      "section": "past_papers",
-      "subjectId": "6b497214ac53b4550387",
-      "title": "English - July 24",
-      "format": "pdf",
-      "availability": "published",
-      "asset": {
-        "id": "eng_12_jul24",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-English-Question Paper-Jul 24.pdf",
-        "size": "1 MB",
-        "title": "English - July 24"
-      },
-      "attachments": {
-        "answerKey": {
-          "id": "eng_12_jul24_ans",
-          "name": "English - July 24 Answer Key",
-          "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-English-Question Paper-Jul 24.pdf",
-          "size": "1 MB"
-        }
-      },
-      "provider": null,
-      "parentReleaseDates": [],
-      "legacy": {
-        "source": "config.json",
-        "pointer": "/categories/1/folders/0/folders/1/folders/4/files/2",
-        "breadcrumb": [
-          "Junior College",
-          "Science",
-          "Std-12",
-          "English"
-        ]
-      },
-      "year": 2024
-    },
-    {
-      "id": "cc7aba275462be6f8dac",
-      "standard": 12,
-      "section": "past_papers",
-      "subjectId": "6b497214ac53b4550387",
-      "title": "English - Feb 24",
-      "format": "pdf",
-      "availability": "published",
-      "asset": {
-        "id": "eng_12_feb24",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-English-Question Paper-Feb 24.pdf",
-        "size": "1 MB",
-        "title": "English - Feb 24"
-      },
-      "attachments": {
-        "answerKey": {
-          "id": "eng_12_feb24_ans",
-          "name": "English - Feb 24 Answer Key",
-          "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-English-Question Paper-Feb 24.pdf",
-          "size": "1 MB"
-        }
-      },
-      "provider": null,
-      "parentReleaseDates": [],
-      "legacy": {
-        "source": "config.json",
-        "pointer": "/categories/1/folders/0/folders/1/folders/4/files/3",
-        "breadcrumb": [
-          "Junior College",
-          "Science",
-          "Std-12",
-          "English"
-        ]
-      },
-      "year": 2024
-    },
-    {
-      "id": "035195cec8601c022c0e",
-      "standard": 12,
-      "section": "past_papers",
-      "subjectId": "6b497214ac53b4550387",
-      "title": "English - July 23",
-      "format": "pdf",
-      "availability": "published",
-      "asset": {
-        "id": "eng_12_jul23",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-English-Question Paper-Jul 23.pdf",
-        "size": "1 MB",
-        "title": "English - July 23"
-      },
-      "attachments": {
-        "answerKey": {
-          "id": "eng_12_jul23_ans",
-          "name": "English - July 23 Answer Key",
-          "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-English-Question Paper-Jul 23.pdf",
-          "size": "1 MB"
-        }
-      },
-      "provider": null,
-      "parentReleaseDates": [],
-      "legacy": {
-        "source": "config.json",
-        "pointer": "/categories/1/folders/0/folders/1/folders/4/files/4",
-        "breadcrumb": [
-          "Junior College",
-          "Science",
-          "Std-12",
-          "English"
-        ]
-      },
-      "year": 2023
-    },
-    {
-      "id": "9900a2a48678d886a739",
-      "standard": 12,
-      "section": "past_papers",
-      "subjectId": "6b497214ac53b4550387",
-      "title": "English - Feb 23",
-      "format": "pdf",
-      "availability": "published",
-      "asset": {
-        "id": "eng_12_feb23",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-English-Question Paper-Feb 23.pdf",
-        "size": "1 MB",
-        "title": "English - Feb 23"
-      },
-      "attachments": {
-        "answerKey": {
-          "id": "eng_12_feb23_ans",
-          "name": "English - Feb 23 Answer Key",
-          "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-English-Question Paper-Feb 23.pdf",
-          "size": "1 MB"
-        }
-      },
-      "provider": null,
-      "parentReleaseDates": [],
-      "legacy": {
-        "source": "config.json",
-        "pointer": "/categories/1/folders/0/folders/1/folders/4/files/5",
-        "breadcrumb": [
-          "Junior College",
-          "Science",
-          "Std-12",
-          "English"
-        ]
-      },
-      "year": 2023
-    },
-    {
-      "id": "2b3650ab811dd4d48fbc",
-      "standard": 12,
-      "section": "past_papers",
-      "subjectId": "6b497214ac53b4550387",
-      "title": "English - Feb 20",
-      "format": "pdf",
-      "availability": "unavailable",
-      "asset": {
-        "id": "eng_12_feb20",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-English-Question Paper-Feb 20.pdf",
-        "size": "1 MB",
-        "title": "English - Feb 20"
-      },
-      "attachments": {
-        "answerKey": {
-          "id": "eng_12_feb20_ans",
-          "name": "English - Feb 20 Answer Key",
-          "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/Past Papers/12th-English-Question Paper-Feb 20.pdf",
-          "size": "1 MB"
-        }
-      },
-      "provider": null,
-      "parentReleaseDates": [],
-      "legacy": {
-        "source": "config.json",
-        "pointer": "/categories/1/folders/0/folders/1/folders/4/files/6",
-        "breadcrumb": [
-          "Junior College",
-          "Science",
-          "Std-12",
-          "English"
-        ]
-      },
-      "year": 2020
     },
     {
       "id": "f43b2c2205e782a4fc07",
@@ -11963,66 +10699,6 @@
       }
     },
     {
-      "id": "cbdf230128b71f4d5ed1",
-      "standard": 12,
-      "section": "resources",
-      "subjectId": "f7cb8fa5e7569b7552b7",
-      "title": "Biology Digest",
-      "format": "pdf",
-      "availability": "published",
-      "asset": {
-        "id": "std12_biology_digest",
-        "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/resources/ilovepdf_merged-8-39.pdf",
-        "size": "5 chapters",
-        "title": "Biology Digest"
-      },
-      "attachments": {
-        "chapterParts": [
-          {
-            "id": "std12_biology_ch01",
-            "name": "Biology Chapter 01",
-            "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/resources/ilovepdf_merged-8-39.pdf",
-            "size": "6.2 MB"
-          },
-          {
-            "id": "std12_biology_ch02",
-            "name": "Biology Chapter 02",
-            "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/resources/ilovepdf_merged-40-84.pdf",
-            "size": "5.9 MB"
-          },
-          {
-            "id": "std12_biology_ch03",
-            "name": "Biology Chapter 03",
-            "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/resources/ilovepdf_merged-85-122.pdf",
-            "size": "6.4 MB"
-          },
-          {
-            "id": "std12_biology_ch04",
-            "name": "Biology Chapter 04",
-            "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/resources/ilovepdf_merged-123-157.pdf",
-            "size": "6.1 MB"
-          },
-          {
-            "id": "std12_biology_ch05",
-            "name": "Biology Chapter 05",
-            "url": "https://raw.githubusercontent.com/abdullahsohel/PaperVault/main/Junior-College/Science/resources/ilovepdf_merged-158-191.pdf",
-            "size": "6.0 MB"
-          }
-        ]
-      },
-      "provider": null,
-      "parentReleaseDates": [],
-      "legacy": {
-        "source": "resources_config.json",
-        "pointer": "/categories/1/folders/0/folders/2/files/0",
-        "breadcrumb": [
-          "Junior College",
-          "Science",
-          "Std-12 Digests"
-        ]
-      }
-    },
-    {
       "id": "49dfcf76038cc0fd5651",
       "standard": null,
       "section": "resources",
@@ -13795,5 +12471,5 @@
       }
     }
   ],
-  "contentRevision": 4
+  "contentRevision": 5
 }
