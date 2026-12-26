@@ -1,5 +1,5 @@
 {
- "revision": 7,
+ "revision": 8,
  "subjects": [
   {
    "id": "aiml_sem5_stat",
@@ -3147,6 +3147,1194 @@
    ]
   },
   {
+   "id": "ec_sem5_dsa",
+   "level": "degree",
+   "branch": "ec",
+   "semester": 5,
+   "title": "Data Structures & Algorithm",
+   "papers": [
+    {
+     "id": "ec_s5_dsa_may22",
+     "title": "Data Structures & Algorithm · May 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem5-dsa-may-2022.pdf",
+     "size": "197 KB"
+    }
+   ]
+  },
+  {
+   "id": "ec_sem5_iptv",
+   "level": "degree",
+   "branch": "ec",
+   "semester": 5,
+   "title": "Digital & IPTV Engineering",
+   "papers": [
+    {
+     "id": "ec_s5_iptv_may22",
+     "title": "Digital & IPTV Engineering · May 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem5-iptv-may-2022.pdf",
+     "size": "190 KB"
+    }
+   ]
+  },
+  {
+   "id": "ec_sem5_sent",
+   "level": "degree",
+   "branch": "ec",
+   "semester": 5,
+   "title": "Sensor Technology",
+   "papers": [
+    {
+     "id": "ec_s5_sent_may22",
+     "title": "Sensor Technology · May 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem5-sent-may-2022.pdf",
+     "size": "191 KB"
+    }
+   ]
+  },
+  {
+   "id": "ec_sem6_ema",
+   "level": "degree",
+   "branch": "ec",
+   "semester": 6,
+   "title": "Electromagnetics & Antenna",
+   "papers": [
+    {
+     "id": "ec_s6_ema_dec25",
+     "title": "Electromagnetics & Antenna · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem6-ema-dec-2025.pdf",
+     "size": "187 KB"
+    },
+    {
+     "id": "ec_s6_ema_may25",
+     "title": "Electromagnetics & Antenna · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem6-ema-may-2025.pdf",
+     "size": "187 KB"
+    },
+    {
+     "id": "ec_s6_ema_dec24",
+     "title": "Electromagnetics & Antenna · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem6-ema-dec-2024.pdf",
+     "size": "188 KB"
+    },
+    {
+     "id": "ec_s6_ema_may24",
+     "title": "Electromagnetics & Antenna · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem6-ema-may-2024.pdf",
+     "size": "190 KB"
+    },
+    {
+     "id": "ec_s6_ema_dec23",
+     "title": "Electromagnetics & Antenna · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem6-ema-dec-2023.pdf",
+     "size": "207 KB"
+    },
+    {
+     "id": "ec_s6_ema_may23",
+     "title": "Electromagnetics & Antenna · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem6-ema-may-2023.pdf",
+     "size": "187 KB"
+    },
+    {
+     "id": "ec_s6_ema_may22",
+     "title": "Electromagnetics & Antenna · May 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem6-ema-may-2022.pdf",
+     "size": "215 KB"
+    }
+   ]
+  },
+  {
+   "id": "ec_sem6_ccn",
+   "level": "degree",
+   "branch": "ec",
+   "semester": 6,
+   "title": "Computer Communication Networks",
+   "papers": [
+    {
+     "id": "ec_s6_ccn_dec25",
+     "title": "Computer Communication Networks · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem6-ccn-dec-2025.pdf",
+     "size": "188 KB"
+    },
+    {
+     "id": "ec_s6_ccn_may25",
+     "title": "Computer Communication Networks · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem6-ccn-may-2025.pdf",
+     "size": "189 KB"
+    },
+    {
+     "id": "ec_s6_ccn_dec24",
+     "title": "Computer Communication Networks · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem6-ccn-dec-2024.pdf",
+     "size": "186 KB"
+    },
+    {
+     "id": "ec_s6_ccn_may24",
+     "title": "Computer Communication Networks · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem6-ccn-may-2024.pdf",
+     "size": "189 KB"
+    },
+    {
+     "id": "ec_s6_ccn_dec23",
+     "title": "Computer Communication Networks · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem6-ccn-dec-2023.pdf",
+     "size": "190 KB"
+    },
+    {
+     "id": "ec_s6_ccn_may23",
+     "title": "Computer Communication Networks · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem6-ccn-may-2023.pdf",
+     "size": "190 KB"
+    },
+    {
+     "id": "ec_s6_ccn_dec22",
+     "title": "Computer Communication Networks · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem6-ccn-dec-2022.pdf",
+     "size": "190 KB"
+    },
+    {
+     "id": "ec_s6_ccn_may22",
+     "title": "Computer Communication Networks · May 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem6-ccn-may-2022.pdf",
+     "size": "193 KB"
+    }
+   ]
+  },
+  {
+   "id": "ec_sem6_ipmv",
+   "level": "degree",
+   "branch": "ec",
+   "semester": 6,
+   "title": "Image Processing & Machine Vision",
+   "papers": [
+    {
+     "id": "ec_s6_ipmv_dec25",
+     "title": "Image Processing & Machine Vision · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem6-ipmv-dec-2025.pdf",
+     "size": "239 KB"
+    },
+    {
+     "id": "ec_s6_ipmv_may25",
+     "title": "Image Processing & Machine Vision · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem6-ipmv-may-2025.pdf",
+     "size": "217 KB"
+    },
+    {
+     "id": "ec_s6_ipmv_dec24",
+     "title": "Image Processing & Machine Vision · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem6-ipmv-dec-2024.pdf",
+     "size": "292 KB"
+    },
+    {
+     "id": "ec_s6_ipmv_may24",
+     "title": "Image Processing & Machine Vision · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem6-ipmv-may-2024.pdf",
+     "size": "252 KB"
+    },
+    {
+     "id": "ec_s6_ipmv_dec23",
+     "title": "Image Processing & Machine Vision · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem6-ipmv-dec-2023.pdf",
+     "size": "289 KB"
+    },
+    {
+     "id": "ec_s6_ipmv_may23",
+     "title": "Image Processing & Machine Vision · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem6-ipmv-may-2023.pdf",
+     "size": "248 KB"
+    },
+    {
+     "id": "ec_s6_ipmv_dec22",
+     "title": "Image Processing & Machine Vision · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem6-ipmv-dec-2022.pdf",
+     "size": "200 KB"
+    },
+    {
+     "id": "ec_s6_ipmv_may22",
+     "title": "Image Processing & Machine Vision · May 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem6-ipmv-may-2022.pdf",
+     "size": "266 KB"
+    }
+   ]
+  },
+  {
+   "id": "ec_sem6_annfl",
+   "level": "degree",
+   "branch": "ec",
+   "semester": 6,
+   "title": "Artificial Neural Network & Fuzzy Logic",
+   "papers": [
+    {
+     "id": "ec_s6_annfl_dec25",
+     "title": "Artificial Neural Network & Fuzzy Logic · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem6-annfl-dec-2025.pdf",
+     "size": "193 KB"
+    },
+    {
+     "id": "ec_s6_annfl_may25",
+     "title": "Artificial Neural Network & Fuzzy Logic · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem6-annfl-may-2025.pdf",
+     "size": "184 KB"
+    },
+    {
+     "id": "ec_s6_annfl_dec24",
+     "title": "Artificial Neural Network & Fuzzy Logic · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem6-annfl-dec-2024.pdf",
+     "size": "186 KB"
+    },
+    {
+     "id": "ec_s6_annfl_may24",
+     "title": "Artificial Neural Network & Fuzzy Logic · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem6-annfl-may-2024.pdf",
+     "size": "187 KB"
+    },
+    {
+     "id": "ec_s6_annfl_dec23",
+     "title": "Artificial Neural Network & Fuzzy Logic · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem6-annfl-dec-2023.pdf",
+     "size": "193 KB"
+    },
+    {
+     "id": "ec_s6_annfl_may23",
+     "title": "Artificial Neural Network & Fuzzy Logic · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem6-annfl-may-2023.pdf",
+     "size": "191 KB"
+    },
+    {
+     "id": "ec_s6_annfl_dec22",
+     "title": "Artificial Neural Network & Fuzzy Logic · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem6-annfl-dec-2022.pdf",
+     "size": "192 KB"
+    },
+    {
+     "id": "ec_s6_annfl_may22",
+     "title": "Artificial Neural Network & Fuzzy Logic · May 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem6-annfl-may-2022.pdf",
+     "size": "201 KB"
+    }
+   ]
+  },
+  {
+   "id": "ec_sem6_iot",
+   "level": "degree",
+   "branch": "ec",
+   "semester": 6,
+   "title": "IoT & Industry 4.0",
+   "papers": [
+    {
+     "id": "ec_s6_iot_dec25",
+     "title": "IoT & Industry 4.0 · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem6-iot-dec-2025.pdf",
+     "size": "185 KB"
+    },
+    {
+     "id": "ec_s6_iot_may25",
+     "title": "IoT & Industry 4.0 · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem6-iot-may-2025.pdf",
+     "size": "184 KB"
+    },
+    {
+     "id": "ec_s6_iot_dec24",
+     "title": "IoT & Industry 4.0 · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem6-iot-dec-2024.pdf",
+     "size": "187 KB"
+    },
+    {
+     "id": "ec_s6_iot_may24",
+     "title": "IoT & Industry 4.0 · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem6-iot-may-2024.pdf",
+     "size": "186 KB"
+    },
+    {
+     "id": "ec_s6_iot_dec23",
+     "title": "IoT & Industry 4.0 · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem6-iot-dec-2023.pdf",
+     "size": "185 KB"
+    },
+    {
+     "id": "ec_s6_iot_dec22",
+     "title": "IoT & Industry 4.0 · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem6-iot-dec-2022.pdf",
+     "size": "183 KB"
+    },
+    {
+     "id": "ec_s6_iot_may22",
+     "title": "IoT & Industry 4.0 · May 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem6-iot-may-2022.pdf",
+     "size": "192 KB"
+    }
+   ]
+  },
+  {
+   "id": "ec_sem6_dbms",
+   "level": "degree",
+   "branch": "ec",
+   "semester": 6,
+   "title": "Database Management System",
+   "papers": [
+    {
+     "id": "ec_s6_dbms_dec25",
+     "title": "Database Management System · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem6-dbms-dec-2025.pdf",
+     "size": "188 KB"
+    },
+    {
+     "id": "ec_s6_dbms_may25",
+     "title": "Database Management System · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem6-dbms-may-2025.pdf",
+     "size": "188 KB"
+    },
+    {
+     "id": "ec_s6_dbms_dec24",
+     "title": "Database Management System · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem6-dbms-dec-2024.pdf",
+     "size": "186 KB"
+    },
+    {
+     "id": "ec_s6_dbms_dec23",
+     "title": "Database Management System · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem6-dbms-dec-2023.pdf",
+     "size": "187 KB"
+    },
+    {
+     "id": "ec_s6_dbms_dec22",
+     "title": "Database Management System · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem6-dbms-dec-2022.pdf",
+     "size": "187 KB"
+    },
+    {
+     "id": "ec_s6_dbms_may22",
+     "title": "Database Management System · May 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem6-dbms-may-2022.pdf",
+     "size": "193 KB"
+    }
+   ]
+  },
+  {
+   "id": "ec_sem6_coa",
+   "level": "degree",
+   "branch": "ec",
+   "semester": 6,
+   "title": "Computer Organization & Architecture",
+   "papers": [
+    {
+     "id": "ec_s6_coa_may24",
+     "title": "Computer Organization & Architecture · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem6-coa-may-2024.pdf",
+     "size": "187 KB"
+    },
+    {
+     "id": "ec_s6_coa_dec22",
+     "title": "Computer Organization & Architecture · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem6-coa-dec-2022.pdf",
+     "size": "186 KB"
+    }
+   ]
+  },
+  {
+   "id": "ec_sem6_radar",
+   "level": "degree",
+   "branch": "ec",
+   "semester": 6,
+   "title": "Radar Engineering",
+   "papers": [
+    {
+     "id": "ec_s6_radar_dec23",
+     "title": "Radar Engineering · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem6-radar-dec-2023.pdf",
+     "size": "183 KB"
+    },
+    {
+     "id": "ec_s6_radar_dec22",
+     "title": "Radar Engineering · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem6-radar-dec-2022.pdf",
+     "size": "182 KB"
+    },
+    {
+     "id": "ec_s6_radar_may22",
+     "title": "Radar Engineering · May 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem6-radar-may-2022.pdf",
+     "size": "188 KB"
+    }
+   ]
+  },
+  {
+   "id": "ec_sem6_df",
+   "level": "degree",
+   "branch": "ec",
+   "semester": 6,
+   "title": "Digital Forensic",
+   "papers": [
+    {
+     "id": "ec_s6_df_may24",
+     "title": "Digital Forensic · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem6-df-may-2024.pdf",
+     "size": "184 KB"
+    },
+    {
+     "id": "ec_s6_df_dec22",
+     "title": "Digital Forensic · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem6-df-dec-2022.pdf",
+     "size": "185 KB"
+    },
+    {
+     "id": "ec_s6_df_may22",
+     "title": "Digital Forensic · May 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem6-df-may-2022.pdf",
+     "size": "194 KB"
+    }
+   ]
+  },
+  {
+   "id": "ec_sem6_dfh",
+   "level": "degree",
+   "branch": "ec",
+   "semester": 6,
+   "title": "Digital Forensic (Honours)",
+   "papers": [
+    {
+     "id": "ec_s6_dfh_dec23",
+     "title": "Digital Forensic (Honours) · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem6-dfh-dec-2023.pdf",
+     "size": "187 KB"
+    }
+   ]
+  },
+  {
+   "id": "ec_sem7_mwe",
+   "level": "degree",
+   "branch": "ec",
+   "semester": 7,
+   "title": "Microwave Engineering",
+   "papers": [
+    {
+     "id": "ec_s7_mwe_may26",
+     "title": "Microwave Engineering · May 2026",
+     "year": 2026,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem7-mwe-may-2026.pdf",
+     "size": "187 KB"
+    },
+    {
+     "id": "ec_s7_mwe_dec25",
+     "title": "Microwave Engineering · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem7-mwe-dec-2025.pdf",
+     "size": "189 KB"
+    },
+    {
+     "id": "ec_s7_mwe_may25",
+     "title": "Microwave Engineering · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem7-mwe-may-2025.pdf",
+     "size": "188 KB"
+    },
+    {
+     "id": "ec_s7_mwe_dec24",
+     "title": "Microwave Engineering · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem7-mwe-dec-2024.pdf",
+     "size": "202 KB"
+    },
+    {
+     "id": "ec_s7_mwe_may24",
+     "title": "Microwave Engineering · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem7-mwe-may-2024.pdf",
+     "size": "188 KB"
+    },
+    {
+     "id": "ec_s7_mwe_dec23",
+     "title": "Microwave Engineering · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem7-mwe-dec-2023.pdf",
+     "size": "190 KB"
+    },
+    {
+     "id": "ec_s7_mwe_dec22",
+     "title": "Microwave Engineering · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem7-mwe-dec-2022.pdf",
+     "size": "189 KB"
+    }
+   ]
+  },
+  {
+   "id": "ec_sem7_mcs",
+   "level": "degree",
+   "branch": "ec",
+   "semester": 7,
+   "title": "Mobile Communication System",
+   "papers": [
+    {
+     "id": "ec_s7_mcs_may26",
+     "title": "Mobile Communication System · May 2026",
+     "year": 2026,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem7-mcs-may-2026.pdf",
+     "size": "187 KB"
+    },
+    {
+     "id": "ec_s7_mcs_dec25",
+     "title": "Mobile Communication System · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem7-mcs-dec-2025.pdf",
+     "size": "190 KB"
+    },
+    {
+     "id": "ec_s7_mcs_may25",
+     "title": "Mobile Communication System · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem7-mcs-may-2025.pdf",
+     "size": "188 KB"
+    },
+    {
+     "id": "ec_s7_mcs_dec24",
+     "title": "Mobile Communication System · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem7-mcs-dec-2024.pdf",
+     "size": "192 KB"
+    },
+    {
+     "id": "ec_s7_mcs_may24",
+     "title": "Mobile Communication System · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem7-mcs-may-2024.pdf",
+     "size": "188 KB"
+    },
+    {
+     "id": "ec_s7_mcs_dec23",
+     "title": "Mobile Communication System · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem7-mcs-dec-2023.pdf",
+     "size": "189 KB"
+    },
+    {
+     "id": "ec_s7_mcs_may23",
+     "title": "Mobile Communication System · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem7-mcs-may-2023.pdf",
+     "size": "191 KB"
+    },
+    {
+     "id": "ec_s7_mcs_dec22",
+     "title": "Mobile Communication System · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem7-mcs-dec-2022.pdf",
+     "size": "188 KB"
+    }
+   ]
+  },
+  {
+   "id": "ec_sem7_ccs",
+   "level": "degree",
+   "branch": "ec",
+   "semester": 7,
+   "title": "Cloud Computing & Security",
+   "papers": [
+    {
+     "id": "ec_s7_ccs_may26",
+     "title": "Cloud Computing & Security · May 2026",
+     "year": 2026,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem7-ccs-may-2026.pdf",
+     "size": "186 KB"
+    },
+    {
+     "id": "ec_s7_ccs_dec25",
+     "title": "Cloud Computing & Security · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem7-ccs-dec-2025.pdf",
+     "size": "186 KB"
+    },
+    {
+     "id": "ec_s7_ccs_may25",
+     "title": "Cloud Computing & Security · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem7-ccs-may-2025.pdf",
+     "size": "186 KB"
+    },
+    {
+     "id": "ec_s7_ccs_dec24",
+     "title": "Cloud Computing & Security · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem7-ccs-dec-2024.pdf",
+     "size": "185 KB"
+    },
+    {
+     "id": "ec_s7_ccs_may24",
+     "title": "Cloud Computing & Security · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem7-ccs-may-2024.pdf",
+     "size": "185 KB"
+    },
+    {
+     "id": "ec_s7_ccs_dec23",
+     "title": "Cloud Computing & Security · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem7-ccs-dec-2023.pdf",
+     "size": "182 KB"
+    },
+    {
+     "id": "ec_s7_ccs_may23",
+     "title": "Cloud Computing & Security · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem7-ccs-may-2023.pdf",
+     "size": "185 KB"
+    },
+    {
+     "id": "ec_s7_ccs_dec22",
+     "title": "Cloud Computing & Security · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem7-ccs-dec-2022.pdf",
+     "size": "184 KB"
+    }
+   ]
+  },
+  {
+   "id": "ec_sem7_ice",
+   "level": "degree",
+   "branch": "ec",
+   "semester": 7,
+   "title": "Internet Communication Engineering",
+   "papers": [
+    {
+     "id": "ec_s7_ice_may26",
+     "title": "Internet Communication Engineering · May 2026",
+     "year": 2026,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem7-ice-may-2026.pdf",
+     "size": "184 KB"
+    },
+    {
+     "id": "ec_s7_ice_dec25",
+     "title": "Internet Communication Engineering · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem7-ice-dec-2025.pdf",
+     "size": "184 KB"
+    },
+    {
+     "id": "ec_s7_ice_may25",
+     "title": "Internet Communication Engineering · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem7-ice-may-2025.pdf",
+     "size": "186 KB"
+    },
+    {
+     "id": "ec_s7_ice_dec24",
+     "title": "Internet Communication Engineering · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem7-ice-dec-2024.pdf",
+     "size": "186 KB"
+    },
+    {
+     "id": "ec_s7_ice_may24",
+     "title": "Internet Communication Engineering · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem7-ice-may-2024.pdf",
+     "size": "186 KB"
+    },
+    {
+     "id": "ec_s7_ice_dec23",
+     "title": "Internet Communication Engineering · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem7-ice-dec-2023.pdf",
+     "size": "185 KB"
+    },
+    {
+     "id": "ec_s7_ice_may23",
+     "title": "Internet Communication Engineering · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem7-ice-may-2023.pdf",
+     "size": "185 KB"
+    },
+    {
+     "id": "ec_s7_ice_dec22",
+     "title": "Internet Communication Engineering · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem7-ice-dec-2022.pdf",
+     "size": "184 KB"
+    }
+   ]
+  },
+  {
+   "id": "ec_sem7_5g",
+   "level": "degree",
+   "branch": "ec",
+   "semester": 7,
+   "title": "5G Technology",
+   "papers": [
+    {
+     "id": "ec_s7_5g_may24",
+     "title": "5G Technology · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem7-5g-may-2024.pdf",
+     "size": "186 KB"
+    },
+    {
+     "id": "ec_s7_5g_dec22",
+     "title": "5G Technology · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem7-5g-dec-2022.pdf",
+     "size": "183 KB"
+    }
+   ]
+  },
+  {
+   "id": "ec_sem7_adsp",
+   "level": "degree",
+   "branch": "ec",
+   "semester": 7,
+   "title": "Advanced Digital Signal Processing",
+   "papers": [
+    {
+     "id": "ec_s7_adsp_dec23",
+     "title": "Advanced Digital Signal Processing · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem7-adsp-dec-2023.pdf",
+     "size": "191 KB"
+    },
+    {
+     "id": "ec_s7_adsp_dec22",
+     "title": "Advanced Digital Signal Processing · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem7-adsp-dec-2022.pdf",
+     "size": "187 KB"
+    }
+   ]
+  },
+  {
+   "id": "ec_sem7_rob",
+   "level": "degree",
+   "branch": "ec",
+   "semester": 7,
+   "title": "Robotics",
+   "papers": [
+    {
+     "id": "ec_s7_rob_dec25",
+     "title": "Robotics · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem7-rob-dec-2025.pdf",
+     "size": "552 KB"
+    },
+    {
+     "id": "ec_s7_rob_dec23",
+     "title": "Robotics · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem7-rob-dec-2023.pdf",
+     "size": "248 KB"
+    }
+   ]
+  },
+  {
+   "id": "ec_sem7_qc",
+   "level": "degree",
+   "branch": "ec",
+   "semester": 7,
+   "title": "Quantum Computing",
+   "papers": [
+    {
+     "id": "ec_s7_qc_dec23",
+     "title": "Quantum Computing · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem7-qc-dec-2023.pdf",
+     "size": "183 KB"
+    }
+   ]
+  },
+  {
+   "id": "ec_sem7_dl",
+   "level": "degree",
+   "branch": "ec",
+   "semester": 7,
+   "title": "Deep Learning",
+   "papers": [
+    {
+     "id": "ec_s7_dl_dec25",
+     "title": "Deep Learning · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem7-dl-dec-2025.pdf",
+     "size": "186 KB"
+    }
+   ]
+  },
+  {
+   "id": "ec_sem7_dshsc",
+   "level": "degree",
+   "branch": "ec",
+   "semester": 7,
+   "title": "Data Science for Health & Social Care",
+   "papers": [
+    {
+     "id": "ec_s7_dshsc_dec25",
+     "title": "Data Science for Health & Social Care · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem7-dshsc-dec-2025.pdf",
+     "size": "184 KB"
+    }
+   ]
+  },
+  {
+   "id": "ec_sem8_ocn",
+   "level": "degree",
+   "branch": "ec",
+   "semester": 8,
+   "title": "Optical Communication & Networks",
+   "papers": [
+    {
+     "id": "ec_s8_ocn_dec25",
+     "title": "Optical Communication & Networks · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem8-ocn-dec-2025.pdf",
+     "size": "188 KB"
+    },
+    {
+     "id": "ec_s8_ocn_may25",
+     "title": "Optical Communication & Networks · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem8-ocn-may-2025.pdf",
+     "size": "189 KB"
+    },
+    {
+     "id": "ec_s8_ocn_dec24",
+     "title": "Optical Communication & Networks · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem8-ocn-dec-2024.pdf",
+     "size": "189 KB"
+    },
+    {
+     "id": "ec_s8_ocn_may24",
+     "title": "Optical Communication & Networks · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem8-ocn-may-2024.pdf",
+     "size": "189 KB"
+    },
+    {
+     "id": "ec_s8_ocn_dec23",
+     "title": "Optical Communication & Networks · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem8-ocn-dec-2023.pdf",
+     "size": "188 KB"
+    },
+    {
+     "id": "ec_s8_ocn_may23",
+     "title": "Optical Communication & Networks · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem8-ocn-may-2023.pdf",
+     "size": "191 KB"
+    }
+   ]
+  },
+  {
+   "id": "ec_sem8_wn",
+   "level": "degree",
+   "branch": "ec",
+   "semester": 8,
+   "title": "Wireless Networks",
+   "papers": [
+    {
+     "id": "ec_s8_wn_dec25",
+     "title": "Wireless Networks · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem8-wn-dec-2025.pdf",
+     "size": "190 KB"
+    },
+    {
+     "id": "ec_s8_wn_may25",
+     "title": "Wireless Networks · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem8-wn-may-2025.pdf",
+     "size": "187 KB"
+    },
+    {
+     "id": "ec_s8_wn_dec24",
+     "title": "Wireless Networks · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem8-wn-dec-2024.pdf",
+     "size": "187 KB"
+    },
+    {
+     "id": "ec_s8_wn_may24",
+     "title": "Wireless Networks · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem8-wn-may-2024.pdf",
+     "size": "188 KB"
+    },
+    {
+     "id": "ec_s8_wn_dec23",
+     "title": "Wireless Networks · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem8-wn-dec-2023.pdf",
+     "size": "228 KB"
+    },
+    {
+     "id": "ec_s8_wn_may23",
+     "title": "Wireless Networks · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem8-wn-may-2023.pdf",
+     "size": "187 KB"
+    }
+   ]
+  },
+  {
+   "id": "ec_sem8_snsc",
+   "level": "degree",
+   "branch": "ec",
+   "semester": 8,
+   "title": "Satellite & Nano Satellite Communication",
+   "papers": [
+    {
+     "id": "ec_s8_snsc_dec25",
+     "title": "Satellite & Nano Satellite Communication · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem8-snsc-dec-2025.pdf",
+     "size": "194 KB"
+    },
+    {
+     "id": "ec_s8_snsc_may25",
+     "title": "Satellite & Nano Satellite Communication · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem8-snsc-may-2025.pdf",
+     "size": "188 KB"
+    },
+    {
+     "id": "ec_s8_snsc_dec24",
+     "title": "Satellite & Nano Satellite Communication · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem8-snsc-dec-2024.pdf",
+     "size": "188 KB"
+    },
+    {
+     "id": "ec_s8_snsc_may24",
+     "title": "Satellite & Nano Satellite Communication · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem8-snsc-may-2024.pdf",
+     "size": "194 KB"
+    },
+    {
+     "id": "ec_s8_snsc_dec23",
+     "title": "Satellite & Nano Satellite Communication · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem8-snsc-dec-2023.pdf",
+     "size": "187 KB"
+    },
+    {
+     "id": "ec_s8_snsc_may23",
+     "title": "Satellite & Nano Satellite Communication · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem8-snsc-may-2023.pdf",
+     "size": "185 KB"
+    }
+   ]
+  },
+  {
+   "id": "ec_sem8_rfd",
+   "level": "degree",
+   "branch": "ec",
+   "semester": 8,
+   "title": "RF Design",
+   "papers": [
+    {
+     "id": "ec_s8_rfd_may25",
+     "title": "RF Design · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem8-rfd-may-2025.pdf",
+     "size": "210 KB"
+    },
+    {
+     "id": "ec_s8_rfd_dec24",
+     "title": "RF Design · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem8-rfd-dec-2024.pdf",
+     "size": "216 KB"
+    }
+   ]
+  },
+  {
+   "id": "ec_sem8_nlp",
+   "level": "degree",
+   "branch": "ec",
+   "semester": 8,
+   "title": "Natural Language Processing",
+   "papers": [
+    {
+     "id": "ec_s8_nlp_dec23",
+     "title": "Natural Language Processing · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem8-nlp-dec-2023.pdf",
+     "size": "188 KB"
+    }
+   ]
+  },
+  {
    "id": "it_sem3_pcpf",
    "level": "degree",
    "branch": "it",
@@ -4033,48 +5221,6 @@
    ]
   },
   {
-   "id": "it_sem5_maiml",
-   "level": "degree",
-   "branch": "it",
-   "semester": 5,
-   "title": "Mathematics for AI & ML",
-   "papers": [
-    {
-     "id": "it_s5_maiml_dec25",
-     "title": "Mathematics for AI & ML · Dec 2025",
-     "year": 2025,
-     "scheme": "REV-2019 'C'",
-     "file": "it-sem5-maiml-dec-2025.pdf",
-     "size": "196 KB"
-    },
-    {
-     "id": "it_s5_maiml_may25",
-     "title": "Mathematics for AI & ML · May 2025",
-     "year": 2025,
-     "scheme": "REV-2019 'C'",
-     "file": "it-sem5-maiml-may-2025.pdf",
-     "size": "193 KB"
-    }
-   ]
-  },
-  {
-   "id": "it_sem5_mds",
-   "level": "degree",
-   "branch": "it",
-   "semester": 5,
-   "title": "Mathematics for Data Science",
-   "papers": [
-    {
-     "id": "it_s5_mds_may25",
-     "title": "Mathematics for Data Science · May 2025",
-     "year": 2025,
-     "scheme": "REV-2019 'C'",
-     "file": "it-sem5-mds-may-2025.pdf",
-     "size": "226 KB"
-    }
-   ]
-  },
-  {
    "id": "it_sem5_se",
    "level": "degree",
    "branch": "it",
@@ -4516,40 +5662,6 @@
    ]
   },
   {
-   "id": "it_sem6_gtai",
-   "level": "degree",
-   "branch": "it",
-   "semester": 6,
-   "title": "Game Theory using AI & ML",
-   "papers": [
-    {
-     "id": "it_s6_gtai_may25",
-     "title": "Game Theory using AI & ML · May 2025",
-     "year": 2025,
-     "scheme": "REV-2019 'C'",
-     "file": "it-sem6-gtai-may-2025.pdf",
-     "size": "194 KB"
-    }
-   ]
-  },
-  {
-   "id": "it_sem6_slds",
-   "level": "degree",
-   "branch": "it",
-   "semester": 6,
-   "title": "Statistical Learning for Data Science",
-   "papers": [
-    {
-     "id": "it_s6_slds_may25",
-     "title": "Statistical Learning for Data Science · May 2025",
-     "year": 2025,
-     "scheme": "REV-2019 'C'",
-     "file": "it-sem6-slds-may-2025.pdf",
-     "size": "192 KB"
-    }
-   ]
-  },
-  {
    "id": "it_sem7_aids2",
    "level": "degree",
    "branch": "it",
@@ -4967,23 +6079,6 @@
    ]
   },
   {
-   "id": "it_sem7_aihc",
-   "level": "degree",
-   "branch": "it",
-   "semester": 7,
-   "title": "AI & ML in Healthcare",
-   "papers": [
-    {
-     "id": "it_s7_aihc_dec25",
-     "title": "AI & ML in Healthcare · Dec 2025",
-     "year": 2025,
-     "scheme": "REV-2019 'C'",
-     "file": "it-sem7-aihc-dec-2025.pdf",
-     "size": "190 KB"
-    }
-   ]
-  },
-  {
    "id": "it_sem8_bcdlt",
    "level": "degree",
    "branch": "it",
@@ -5244,23 +6339,6 @@
      "year": 2025,
      "scheme": "REV-2019 'C'",
      "file": "it-sem8-twma-may-2025.pdf",
-     "size": "185 KB"
-    }
-   ]
-  },
-  {
-   "id": "it_sem8_twmd",
-   "level": "degree",
-   "branch": "it",
-   "semester": 8,
-   "title": "Text, Web & Social Media Analytics (Data Science)",
-   "papers": [
-    {
-     "id": "it_s8_twmd_may25",
-     "title": "Text, Web & Social Media Analytics (Data Science) · May 2025",
-     "year": 2025,
-     "scheme": "REV-2019 'C'",
-     "file": "it-sem8-twmd-may-2025.pdf",
      "size": "185 KB"
     }
    ]
@@ -5813,6 +6891,125 @@
    ]
   },
   {
+   "id": "it_sem5_maiml",
+   "level": "degree",
+   "semester": 5,
+   "title": "Mathematics for AI & ML",
+   "papers": [
+    {
+     "id": "it_s5_maiml_dec25",
+     "title": "Mathematics for AI & ML · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "it-sem5-maiml-dec-2025.pdf",
+     "size": "196 KB"
+    },
+    {
+     "id": "it_s5_maiml_may25",
+     "title": "Mathematics for AI & ML · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "it-sem5-maiml-may-2025.pdf",
+     "size": "193 KB"
+    }
+   ],
+   "branches": [
+    "it",
+    "ec",
+    "ee"
+   ]
+  },
+  {
+   "id": "it_sem5_mds",
+   "level": "degree",
+   "semester": 5,
+   "title": "Mathematics for Data Science",
+   "papers": [
+    {
+     "id": "it_s5_mds_dec25",
+     "title": "Mathematics for Data Science · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "it-sem5-mds-dec-2025.pdf",
+     "size": "224 KB"
+    },
+    {
+     "id": "it_s5_mds_may25",
+     "title": "Mathematics for Data Science · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "it-sem5-mds-may-2025.pdf",
+     "size": "226 KB"
+    }
+   ],
+   "branches": [
+    "it",
+    "aiml",
+    "ec",
+    "ee"
+   ]
+  },
+  {
+   "id": "it_sem6_gtai",
+   "level": "degree",
+   "semester": 6,
+   "title": "Game Theory using AI & ML",
+   "papers": [
+    {
+     "id": "it_s6_gtai_may25",
+     "title": "Game Theory using AI & ML · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "it-sem6-gtai-may-2025.pdf",
+     "size": "194 KB"
+    }
+   ],
+   "branches": [
+    "it",
+    "ec"
+   ]
+  },
+  {
+   "id": "it_sem6_slds",
+   "level": "degree",
+   "semester": 6,
+   "title": "Statistical Learning for Data Science",
+   "papers": [
+    {
+     "id": "it_s6_slds_may25",
+     "title": "Statistical Learning for Data Science · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "it-sem6-slds-may-2025.pdf",
+     "size": "192 KB"
+    }
+   ],
+   "branches": [
+    "it",
+    "ec"
+   ]
+  },
+  {
+   "id": "it_sem7_aihc",
+   "level": "degree",
+   "semester": 7,
+   "title": "AI & ML in Healthcare",
+   "papers": [
+    {
+     "id": "it_s7_aihc_dec25",
+     "title": "AI & ML in Healthcare · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "it-sem7-aihc-dec-2025.pdf",
+     "size": "190 KB"
+    }
+   ],
+   "branches": [
+    "it",
+    "ec"
+   ]
+  },
+  {
    "id": "cs_sem7_mis",
    "level": "degree",
    "semester": 7,
@@ -5947,7 +7144,8 @@
    "branches": [
     "cs",
     "it",
-    "aiml"
+    "aiml",
+    "ec"
    ]
   },
   {
@@ -5965,6 +7163,14 @@
      "size": "186 KB"
     },
     {
+     "id": "cs_s7_dmmm_dec24",
+     "title": "Disaster Management & Mitigation Measures · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem7-dmmm-dec-2024.pdf",
+     "size": "186 KB"
+    },
+    {
      "id": "cs_s7_dmmm_dec22",
      "title": "Disaster Management & Mitigation Measures · Dec 2022",
      "year": 2022,
@@ -5976,7 +7182,8 @@
    "branches": [
     "cs",
     "it",
-    "aiml"
+    "aiml",
+    "ec"
    ]
   },
   {
@@ -5985,11 +7192,20 @@
    "branches": [
     "cs",
     "it",
-    "aiml"
+    "aiml",
+    "ec"
    ],
    "semester": 7,
    "title": "Product Lifecycle Management",
    "papers": [
+    {
+     "id": "it_s7_plm_dec25",
+     "title": "Product Lifecycle Management · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "it-sem7-plm-dec-2025.pdf",
+     "size": "186 KB"
+    },
     {
      "id": "it_s7_plm_dec23",
      "title": "Product Lifecycle Management · Dec 2023",
@@ -6027,6 +7243,26 @@
      "file": "it-sem7-eam-dec-2023.pdf",
      "size": "194 KB"
     }
+   ]
+  },
+  {
+   "id": "it_sem8_twmd",
+   "level": "degree",
+   "semester": 8,
+   "title": "Text, Web & Social Media Analytics (Data Science)",
+   "papers": [
+    {
+     "id": "it_s8_twmd_may25",
+     "title": "Text, Web & Social Media Analytics (Data Science) · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "it-sem8-twmd-may-2025.pdf",
+     "size": "185 KB"
+    }
+   ],
+   "branches": [
+    "it",
+    "ec"
    ]
   },
   {
@@ -6079,7 +7315,8 @@
    "branches": [
     "cs",
     "it",
-    "aiml"
+    "aiml",
+    "ec"
    ]
   },
   {
@@ -6108,7 +7345,8 @@
    "branches": [
     "cs",
     "it",
-    "aiml"
+    "aiml",
+    "ec"
    ]
   },
   {
@@ -6145,7 +7383,8 @@
    "branches": [
     "cs",
     "it",
-    "aiml"
+    "aiml",
+    "ec"
    ]
   },
   {
@@ -6198,7 +7437,8 @@
    "branches": [
     "cs",
     "it",
-    "aiml"
+    "aiml",
+    "ec"
    ]
   },
   {
@@ -6207,6 +7447,14 @@
    "semester": 8,
    "title": "Digital Business Management",
    "papers": [
+    {
+     "id": "cs_s8_dbm_may25",
+     "title": "Digital Business Management · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem8-dbm-may-2025.pdf",
+     "size": "184 KB"
+    },
     {
      "id": "cs_s8_dbm_may24",
      "title": "Digital Business Management · May 2024",
@@ -6235,7 +7483,8 @@
    "branches": [
     "cs",
     "it",
-    "aiml"
+    "aiml",
+    "ec"
    ]
   },
   {
@@ -6264,7 +7513,8 @@
    "branches": [
     "cs",
     "it",
-    "aiml"
+    "aiml",
+    "ec"
    ]
   },
   {
@@ -6285,7 +7535,8 @@
    "branches": [
     "cs",
     "it",
-    "aiml"
+    "aiml",
+    "ec"
    ]
   },
   {
@@ -6294,7 +7545,8 @@
    "branches": [
     "cs",
     "it",
-    "aiml"
+    "aiml",
+    "ec"
    ],
    "semester": 8,
    "title": "Human Resource Management",
@@ -6315,7 +7567,8 @@
    "branches": [
     "cs",
     "it",
-    "aiml"
+    "aiml",
+    "ec"
    ],
    "semester": 8,
    "title": "IPR & Patenting",
@@ -6327,6 +7580,14 @@
      "scheme": "REV-2019 'C'",
      "file": "it-sem8-ipr-may-2024.pdf",
      "size": "181 KB"
+    },
+    {
+     "id": "it_s8_ipr_dec23",
+     "title": "IPR & Patenting · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "it-sem8-ipr-dec-2023.pdf",
+     "size": "183 KB"
     }
    ]
   },
