@@ -1,5 +1,5 @@
 {
- "revision": 1,
+ "revision": 2,
  "subjects": [
   {
    "id": "cs_sem3_ds",
@@ -1202,6 +1202,578 @@
      "scheme": "REV-2019 'C'",
      "file": "it-sem5-se-dec-2022.pdf",
      "size": "104 KB"
+    }
+   ]
+  },
+  {
+   "id": "k311302",
+   "level": "diploma",
+   "branches": [
+    "cs",
+    "it",
+    "aiml",
+    "ee",
+    "ec",
+    "me",
+    "ce",
+    "ae"
+   ],
+   "semester": 1,
+   "title": "Basic Mathematics",
+   "papers": [
+    {
+     "id": "k311302_s26",
+     "title": "Basic Mathematics · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k311302-summer-2026.pdf",
+     "size": "212 KB"
+    },
+    {
+     "id": "k311302_w25",
+     "title": "Basic Mathematics · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k311302-winter-2025.pdf",
+     "size": "217 KB"
+    },
+    {
+     "id": "k311302_s25",
+     "title": "Basic Mathematics · Summer 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k311302-summer-2025.pdf",
+     "size": "229 KB"
+    },
+    {
+     "id": "k311302_w24",
+     "title": "Basic Mathematics · Winter 2024",
+     "year": 2024,
+     "scheme": "K-Scheme",
+     "file": "k311302-winter-2024.pdf",
+     "size": "215 KB"
+    },
+    {
+     "id": "k311302_s24",
+     "title": "Basic Mathematics · Summer 2024",
+     "year": 2024,
+     "scheme": "K-Scheme",
+     "file": "k311302-summer-2024.pdf",
+     "size": "240 KB"
+    },
+    {
+     "id": "k311302_w23",
+     "title": "Basic Mathematics · Winter 2023",
+     "year": 2023,
+     "scheme": "K-Scheme",
+     "file": "k311302-winter-2023.pdf",
+     "size": "222 KB"
+    }
+   ]
+  },
+  {
+   "id": "k311303",
+   "level": "diploma",
+   "branches": [
+    "cs",
+    "it",
+    "aiml",
+    "ee",
+    "ec",
+    "me",
+    "ce",
+    "ae"
+   ],
+   "semester": 1,
+   "title": "Communication Skills (English)",
+   "papers": [
+    {
+     "id": "k311303_s26",
+     "title": "Communication Skills (English) · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k311303-summer-2026.pdf",
+     "size": "444 KB"
+    },
+    {
+     "id": "k311303_w25",
+     "title": "Communication Skills (English) · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k311303-winter-2025.pdf",
+     "size": "473 KB"
+    },
+    {
+     "id": "k311303_s25",
+     "title": "Communication Skills (English) · Summer 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k311303-summer-2025.pdf",
+     "size": "563 KB"
+    },
+    {
+     "id": "k311303_w24",
+     "title": "Communication Skills (English) · Winter 2024",
+     "year": 2024,
+     "scheme": "K-Scheme",
+     "file": "k311303-winter-2024.pdf",
+     "size": "537 KB"
+    },
+    {
+     "id": "k311303_s24",
+     "title": "Communication Skills (English) · Summer 2024",
+     "year": 2024,
+     "scheme": "K-Scheme",
+     "file": "k311303-summer-2024.pdf",
+     "size": "844 KB"
+    },
+    {
+     "id": "k311303_w23",
+     "title": "Communication Skills (English) · Winter 2023",
+     "year": 2023,
+     "scheme": "K-Scheme",
+     "file": "k311303-winter-2023.pdf",
+     "size": "507 KB"
+    }
+   ]
+  },
+  {
+   "id": "k312301",
+   "level": "diploma",
+   "branches": [
+    "cs",
+    "it",
+    "aiml",
+    "ee",
+    "ec",
+    "me",
+    "ce",
+    "ae"
+   ],
+   "semester": 2,
+   "title": "Applied Mathematics",
+   "papers": [
+    {
+     "id": "k312301_s26",
+     "title": "Applied Mathematics · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k312301-summer-2026.pdf",
+     "size": "216 KB"
+    },
+    {
+     "id": "k312301_w25",
+     "title": "Applied Mathematics · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k312301-winter-2025.pdf",
+     "size": "221 KB"
+    },
+    {
+     "id": "k312301_s25",
+     "title": "Applied Mathematics · Summer 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k312301-summer-2025.pdf",
+     "size": "220 KB"
+    },
+    {
+     "id": "k312301_w24",
+     "title": "Applied Mathematics · Winter 2024",
+     "year": 2024,
+     "scheme": "K-Scheme",
+     "file": "k312301-winter-2024.pdf",
+     "size": "222 KB"
+    },
+    {
+     "id": "k312301_s24",
+     "title": "Applied Mathematics · Summer 2024",
+     "year": 2024,
+     "scheme": "K-Scheme",
+     "file": "k312301-summer-2024.pdf",
+     "size": "228 KB"
+    }
+   ]
+  },
+  {
+   "id": "k312303",
+   "level": "diploma",
+   "branches": [
+    "cs",
+    "it",
+    "aiml"
+   ],
+   "semester": 2,
+   "title": "Programming in C",
+   "papers": [
+    {
+     "id": "k312303_s26",
+     "title": "Programming in C · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k312303-summer-2026.pdf",
+     "size": "184 KB"
+    },
+    {
+     "id": "k312303_w25",
+     "title": "Programming in C · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k312303-winter-2025.pdf",
+     "size": "184 KB"
+    },
+    {
+     "id": "k312303_s25",
+     "title": "Programming in C · Summer 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k312303-summer-2025.pdf",
+     "size": "189 KB"
+    },
+    {
+     "id": "k312303_w24",
+     "title": "Programming in C · Winter 2024",
+     "year": 2024,
+     "scheme": "K-Scheme",
+     "file": "k312303-winter-2024.pdf",
+     "size": "184 KB"
+    },
+    {
+     "id": "k312303_s24",
+     "title": "Programming in C · Summer 2024",
+     "year": 2024,
+     "scheme": "K-Scheme",
+     "file": "k312303-summer-2024.pdf",
+     "size": "184 KB"
+    }
+   ]
+  },
+  {
+   "id": "k312309",
+   "level": "diploma",
+   "branches": [
+    "ee"
+   ],
+   "semester": 2,
+   "title": "Elements of Electronics",
+   "papers": [
+    {
+     "id": "k312309_s26",
+     "title": "Elements of Electronics · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k312309-summer-2026.pdf",
+     "size": "204 KB"
+    },
+    {
+     "id": "k312309_w25",
+     "title": "Elements of Electronics · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k312309-winter-2025.pdf",
+     "size": "192 KB"
+    },
+    {
+     "id": "k312309_s25",
+     "title": "Elements of Electronics · Summer 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k312309-summer-2025.pdf",
+     "size": "231 KB"
+    },
+    {
+     "id": "k312309_w24",
+     "title": "Elements of Electronics · Winter 2024",
+     "year": 2024,
+     "scheme": "K-Scheme",
+     "file": "k312309-winter-2024.pdf",
+     "size": "189 KB"
+    },
+    {
+     "id": "k312309_s24",
+     "title": "Elements of Electronics · Summer 2024",
+     "year": 2024,
+     "scheme": "K-Scheme",
+     "file": "k312309-summer-2024.pdf",
+     "size": "188 KB"
+    }
+   ]
+  },
+  {
+   "id": "k312310",
+   "level": "diploma",
+   "branches": [
+    "ee"
+   ],
+   "semester": 2,
+   "title": "Fundamentals of Electrical Engineering",
+   "papers": [
+    {
+     "id": "k312310_s26",
+     "title": "Fundamentals of Electrical Engineering · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k312310-summer-2026.pdf",
+     "size": "199 KB"
+    },
+    {
+     "id": "k312310_w25",
+     "title": "Fundamentals of Electrical Engineering · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k312310-winter-2025.pdf",
+     "size": "212 KB"
+    },
+    {
+     "id": "k312310_s25",
+     "title": "Fundamentals of Electrical Engineering · Summer 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k312310-summer-2025.pdf",
+     "size": "199 KB"
+    },
+    {
+     "id": "k312310_w24",
+     "title": "Fundamentals of Electrical Engineering · Winter 2024",
+     "year": 2024,
+     "scheme": "K-Scheme",
+     "file": "k312310-winter-2024.pdf",
+     "size": "210 KB"
+    },
+    {
+     "id": "k312310_s24",
+     "title": "Fundamentals of Electrical Engineering · Summer 2024",
+     "year": 2024,
+     "scheme": "K-Scheme",
+     "file": "k312310-summer-2024.pdf",
+     "size": "197 KB"
+    }
+   ]
+  },
+  {
+   "id": "k312311",
+   "level": "diploma",
+   "branches": [
+    "me",
+    "ae"
+   ],
+   "semester": 2,
+   "title": "Engineering Drawing",
+   "papers": [
+    {
+     "id": "k312311_s26",
+     "title": "Engineering Drawing · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k312311-summer-2026.pdf",
+     "size": "595 KB"
+    },
+    {
+     "id": "k312311_w25",
+     "title": "Engineering Drawing · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k312311-winter-2025.pdf",
+     "size": "650 KB"
+    },
+    {
+     "id": "k312311_s25",
+     "title": "Engineering Drawing · Summer 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k312311-summer-2025.pdf",
+     "size": "675 KB"
+    },
+    {
+     "id": "k312311_w24",
+     "title": "Engineering Drawing · Winter 2024",
+     "year": 2024,
+     "scheme": "K-Scheme",
+     "file": "k312311-winter-2024.pdf",
+     "size": "543 KB"
+    },
+    {
+     "id": "k312311_s24",
+     "title": "Engineering Drawing · Summer 2024",
+     "year": 2024,
+     "scheme": "K-Scheme",
+     "file": "k312311-summer-2024.pdf",
+     "size": "991 KB"
+    }
+   ]
+  },
+  {
+   "id": "k312312",
+   "level": "diploma",
+   "branches": [
+    "ce",
+    "me",
+    "ae"
+   ],
+   "semester": 2,
+   "title": "Engineering Mechanics",
+   "papers": [
+    {
+     "id": "k312312_s26",
+     "title": "Engineering Mechanics · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k312312-summer-2026.pdf",
+     "size": "389 KB"
+    },
+    {
+     "id": "k312312_w25",
+     "title": "Engineering Mechanics · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k312312-winter-2025.pdf",
+     "size": "278 KB"
+    },
+    {
+     "id": "k312312_s25",
+     "title": "Engineering Mechanics · Summer 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k312312-summer-2025.pdf",
+     "size": "407 KB"
+    },
+    {
+     "id": "k312312_w24",
+     "title": "Engineering Mechanics · Winter 2024",
+     "year": 2024,
+     "scheme": "K-Scheme",
+     "file": "k312312-winter-2024.pdf",
+     "size": "421 KB"
+    },
+    {
+     "id": "k312312_s24",
+     "title": "Engineering Mechanics · Summer 2024",
+     "year": 2024,
+     "scheme": "K-Scheme",
+     "file": "k312312-summer-2024.pdf",
+     "size": "428 KB"
+    }
+   ]
+  },
+  {
+   "id": "k312313",
+   "level": "diploma",
+   "branches": [
+    "me",
+    "ae"
+   ],
+   "semester": 2,
+   "title": "Manufacturing Technology",
+   "papers": [
+    {
+     "id": "k312313_s26",
+     "title": "Manufacturing Technology · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k312313-summer-2026.pdf",
+     "size": "187 KB"
+    },
+    {
+     "id": "k312313_w25",
+     "title": "Manufacturing Technology · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k312313-winter-2025.pdf",
+     "size": "185 KB"
+    },
+    {
+     "id": "k312313_s25",
+     "title": "Manufacturing Technology · Summer 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k312313-summer-2025.pdf",
+     "size": "186 KB"
+    },
+    {
+     "id": "k312313_w24",
+     "title": "Manufacturing Technology · Winter 2024",
+     "year": 2024,
+     "scheme": "K-Scheme",
+     "file": "k312313-winter-2024.pdf",
+     "size": "186 KB"
+    },
+    {
+     "id": "k312313_s24",
+     "title": "Manufacturing Technology · Summer 2024",
+     "year": 2024,
+     "scheme": "K-Scheme",
+     "file": "k312313-summer-2024.pdf",
+     "size": "184 KB"
+    }
+   ]
+  },
+  {
+   "id": "k312314",
+   "level": "diploma",
+   "branches": [
+    "ec"
+   ],
+   "semester": 2,
+   "title": "Basic Electronics",
+   "papers": [
+    {
+     "id": "k312314_s26",
+     "title": "Basic Electronics · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k312314-summer-2026.pdf",
+     "size": "190 KB"
+    },
+    {
+     "id": "k312314_w25",
+     "title": "Basic Electronics · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k312314-winter-2025.pdf",
+     "size": "189 KB"
+    },
+    {
+     "id": "k312314_s25",
+     "title": "Basic Electronics · Summer 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k312314-summer-2025.pdf",
+     "size": "190 KB"
+    },
+    {
+     "id": "k312314_w24",
+     "title": "Basic Electronics · Winter 2024",
+     "year": 2024,
+     "scheme": "K-Scheme",
+     "file": "k312314-winter-2024.pdf",
+     "size": "191 KB"
+    },
+    {
+     "id": "k312314_s24",
+     "title": "Basic Electronics · Summer 2024",
+     "year": 2024,
+     "scheme": "K-Scheme",
+     "file": "k312314-summer-2024.pdf",
+     "size": "191 KB"
+    }
+   ]
+  },
+  {
+   "id": "k312315",
+   "level": "diploma",
+   "branches": [
+    "ec"
+   ],
+   "semester": 2,
+   "title": "Elements of Electrical Engineering",
+   "papers": [
+    {
+     "id": "k312315_s26",
+     "title": "Elements of Electrical Engineering · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k312315-summer-2026.pdf",
+     "size": "189 KB"
     }
    ]
   }
