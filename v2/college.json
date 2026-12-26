@@ -1,5 +1,5 @@
 {
- "revision": 3,
+ "revision": 4,
  "subjects": [
   {
    "id": "cs_sem3_ds",
@@ -63,6 +63,14 @@
      "scheme": "REV-2019 'C'",
      "file": "cs-sem3-ds-nov-2022.pdf",
      "size": "169 KB"
+    },
+    {
+     "id": "cs_s3_ds_may22",
+     "title": "Data Structures · May 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem3-ds-may-2022.pdf",
+     "size": "194 KB"
     }
    ]
   },
@@ -120,6 +128,14 @@
      "scheme": "REV-2019 'C'",
      "file": "cs-sem3-dlca-dec-2022.pdf",
      "size": "136 KB"
+    },
+    {
+     "id": "cs_s3_dlca_may22",
+     "title": "DLCA · May 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem3-dlca-may-2022.pdf",
+     "size": "234 KB"
     },
     {
      "id": "cs_s3_dlca_may20",
@@ -185,6 +201,136 @@
      "scheme": "REV-2019 'C'",
      "file": "cs-sem3-cg-dec-2022.pdf",
      "size": "112 KB"
+    }
+   ]
+  },
+  {
+   "id": "cs_sem3_dsgt",
+   "level": "degree",
+   "branch": "cs",
+   "semester": 3,
+   "title": "Discrete Structures & Graph Theory",
+   "papers": [
+    {
+     "id": "cs_s3_dsgt_may25",
+     "title": "Discrete Structures & Graph Theory · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem3-dsgt-may-2025.pdf",
+     "size": "227 KB"
+    },
+    {
+     "id": "cs_s3_dsgt_dec24",
+     "title": "Discrete Structures & Graph Theory · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem3-dsgt-dec-2024.pdf",
+     "size": "229 KB"
+    },
+    {
+     "id": "cs_s3_dsgt_may24",
+     "title": "Discrete Structures & Graph Theory · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem3-dsgt-may-2024.pdf",
+     "size": "226 KB"
+    },
+    {
+     "id": "cs_s3_dsgt_dec23",
+     "title": "Discrete Structures & Graph Theory · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem3-dsgt-dec-2023.pdf",
+     "size": "236 KB"
+    },
+    {
+     "id": "cs_s3_dsgt_may23",
+     "title": "Discrete Structures & Graph Theory · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem3-dsgt-may-2023.pdf",
+     "size": "234 KB"
+    },
+    {
+     "id": "cs_s3_dsgt_dec22",
+     "title": "Discrete Structures & Graph Theory · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem3-dsgt-dec-2022.pdf",
+     "size": "228 KB"
+    },
+    {
+     "id": "cs_s3_dsgt_may22",
+     "title": "Discrete Structures & Graph Theory · May 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem3-dsgt-may-2022.pdf",
+     "size": "227 KB"
+    }
+   ]
+  },
+  {
+   "id": "cs_sem3_em3",
+   "level": "degree",
+   "branch": "cs",
+   "semester": 3,
+   "title": "Engineering Mathematics 3",
+   "papers": [
+    {
+     "id": "cs_s3_em3_may25",
+     "title": "Engineering Mathematics 3 · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem3-em3-may-2025.pdf",
+     "size": "228 KB"
+    },
+    {
+     "id": "cs_s3_em3_dec24",
+     "title": "Engineering Mathematics 3 · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem3-em3-dec-2024.pdf",
+     "size": "217 KB"
+    },
+    {
+     "id": "cs_s3_em3_may24",
+     "title": "Engineering Mathematics 3 · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem3-em3-may-2024.pdf",
+     "size": "235 KB"
+    },
+    {
+     "id": "cs_s3_em3_dec23",
+     "title": "Engineering Mathematics 3 · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem3-em3-dec-2023.pdf",
+     "size": "211 KB"
+    },
+    {
+     "id": "cs_s3_em3_may23",
+     "title": "Engineering Mathematics 3 · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem3-em3-may-2023.pdf",
+     "size": "216 KB"
+    },
+    {
+     "id": "cs_s3_em3_dec22",
+     "title": "Engineering Mathematics 3 · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem3-em3-dec-2022.pdf",
+     "size": "212 KB"
+    },
+    {
+     "id": "cs_s3_em3_may22",
+     "title": "Engineering Mathematics 3 · May 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem3-em3-may-2022.pdf",
+     "size": "260 KB"
     }
    ]
   },
@@ -724,6 +870,14 @@
    "title": "Data Warehousing & Mining",
    "papers": [
     {
+     "id": "cs_s5_dwm_dec25",
+     "title": "Data Warehousing & Mining · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem5-dwm-dec-2025.pdf",
+     "size": "198 KB"
+    },
+    {
      "id": "cs_s5_dwm_may25",
      "title": "Data Warehousing & Mining · May 2025",
      "year": 2025,
@@ -788,6 +942,14 @@
    "semester": 5,
    "title": "Internet Programming",
    "papers": [
+    {
+     "id": "cs_s5_ip_dec25",
+     "title": "Internet Programming · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem5-ip-dec-2025.pdf",
+     "size": "187 KB"
+    },
     {
      "id": "cs_s5_ip_may25",
      "title": "Internet Programming · May 2025",
@@ -1145,6 +1307,819 @@
      "scheme": "REV-2019 'C'",
      "file": "cs-sem6-spcc-may-2025.pdf",
      "size": "190 KB"
+    },
+    {
+     "id": "cs_s6_spcc_dec24",
+     "title": "System Programming & Compiler Construction · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem6-spcc-dec-2024.pdf",
+     "size": "185 KB"
+    },
+    {
+     "id": "cs_s6_spcc_dec23",
+     "title": "System Programming & Compiler Construction · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem6-spcc-dec-2023.pdf",
+     "size": "194 KB"
+    },
+    {
+     "id": "cs_s6_spcc_may23",
+     "title": "System Programming & Compiler Construction · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem6-spcc-may-2023.pdf",
+     "size": "187 KB"
+    },
+    {
+     "id": "cs_s6_spcc_dec22",
+     "title": "System Programming & Compiler Construction · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem6-spcc-dec-2022.pdf",
+     "size": "187 KB"
+    },
+    {
+     "id": "cs_s6_spcc_may22",
+     "title": "System Programming & Compiler Construction · May 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem6-spcc-may-2022.pdf",
+     "size": "199 KB"
+    }
+   ]
+  },
+  {
+   "id": "cs_sem7_ml",
+   "level": "degree",
+   "branch": "cs",
+   "semester": 7,
+   "title": "Machine Learning",
+   "papers": [
+    {
+     "id": "cs_s7_ml_may26",
+     "title": "Machine Learning · May 2026",
+     "year": 2026,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem7-ml-may-2026.pdf",
+     "size": "189 KB"
+    },
+    {
+     "id": "cs_s7_ml_dec25",
+     "title": "Machine Learning · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem7-ml-dec-2025.pdf",
+     "size": "193 KB"
+    },
+    {
+     "id": "cs_s7_ml_may25",
+     "title": "Machine Learning · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem7-ml-may-2025.pdf",
+     "size": "189 KB"
+    },
+    {
+     "id": "cs_s7_ml_dec24",
+     "title": "Machine Learning · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem7-ml-dec-2024.pdf",
+     "size": "193 KB"
+    },
+    {
+     "id": "cs_s7_ml_may24",
+     "title": "Machine Learning · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem7-ml-may-2024.pdf",
+     "size": "195 KB"
+    },
+    {
+     "id": "cs_s7_ml_dec23",
+     "title": "Machine Learning · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem7-ml-dec-2023.pdf",
+     "size": "195 KB"
+    },
+    {
+     "id": "cs_s7_ml_may23",
+     "title": "Machine Learning · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem7-ml-may-2023.pdf",
+     "size": "189 KB"
+    },
+    {
+     "id": "cs_s7_ml_dec22",
+     "title": "Machine Learning · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem7-ml-dec-2022.pdf",
+     "size": "192 KB"
+    }
+   ]
+  },
+  {
+   "id": "cs_sem7_bda",
+   "level": "degree",
+   "branch": "cs",
+   "semester": 7,
+   "title": "Big Data Analytics",
+   "papers": [
+    {
+     "id": "cs_s7_bda_dec25",
+     "title": "Big Data Analytics · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem7-bda-dec-2025.pdf",
+     "size": "198 KB"
+    },
+    {
+     "id": "cs_s7_bda_may25",
+     "title": "Big Data Analytics · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem7-bda-may-2025.pdf",
+     "size": "199 KB"
+    },
+    {
+     "id": "cs_s7_bda_dec24",
+     "title": "Big Data Analytics · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem7-bda-dec-2024.pdf",
+     "size": "198 KB"
+    },
+    {
+     "id": "cs_s7_bda_may24",
+     "title": "Big Data Analytics · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem7-bda-may-2024.pdf",
+     "size": "195 KB"
+    },
+    {
+     "id": "cs_s7_bda_dec23",
+     "title": "Big Data Analytics · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem7-bda-dec-2023.pdf",
+     "size": "195 KB"
+    },
+    {
+     "id": "cs_s7_bda_may23",
+     "title": "Big Data Analytics · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem7-bda-may-2023.pdf",
+     "size": "200 KB"
+    },
+    {
+     "id": "cs_s7_bda_dec22",
+     "title": "Big Data Analytics · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem7-bda-dec-2022.pdf",
+     "size": "199 KB"
+    }
+   ]
+  },
+  {
+   "id": "cs_sem7_nlp",
+   "level": "degree",
+   "branch": "cs",
+   "semester": 7,
+   "title": "Natural Language Processing",
+   "papers": [
+    {
+     "id": "cs_s7_nlp_may26",
+     "title": "Natural Language Processing · May 2026",
+     "year": 2026,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem7-nlp-may-2026.pdf",
+     "size": "190 KB"
+    },
+    {
+     "id": "cs_s7_nlp_dec25",
+     "title": "Natural Language Processing · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem7-nlp-dec-2025.pdf",
+     "size": "187 KB"
+    },
+    {
+     "id": "cs_s7_nlp_may25",
+     "title": "Natural Language Processing · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem7-nlp-may-2025.pdf",
+     "size": "195 KB"
+    },
+    {
+     "id": "cs_s7_nlp_dec24",
+     "title": "Natural Language Processing · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem7-nlp-dec-2024.pdf",
+     "size": "187 KB"
+    },
+    {
+     "id": "cs_s7_nlp_may24",
+     "title": "Natural Language Processing · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem7-nlp-may-2024.pdf",
+     "size": "182 KB"
+    },
+    {
+     "id": "cs_s7_nlp_dec23",
+     "title": "Natural Language Processing · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem7-nlp-dec-2023.pdf",
+     "size": "188 KB"
+    },
+    {
+     "id": "cs_s7_nlp_may23",
+     "title": "Natural Language Processing · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem7-nlp-may-2023.pdf",
+     "size": "191 KB"
+    },
+    {
+     "id": "cs_s7_nlp_dec22",
+     "title": "Natural Language Processing · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem7-nlp-dec-2022.pdf",
+     "size": "185 KB"
+    }
+   ]
+  },
+  {
+   "id": "cs_sem7_bc",
+   "level": "degree",
+   "branch": "cs",
+   "semester": 7,
+   "title": "Blockchain",
+   "papers": [
+    {
+     "id": "cs_s7_bc_dec25",
+     "title": "Blockchain · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem7-bc-dec-2025.pdf",
+     "size": "183 KB"
+    },
+    {
+     "id": "cs_s7_bc_may25",
+     "title": "Blockchain · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem7-bc-may-2025.pdf",
+     "size": "183 KB"
+    },
+    {
+     "id": "cs_s7_bc_dec24",
+     "title": "Blockchain · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem7-bc-dec-2024.pdf",
+     "size": "184 KB"
+    },
+    {
+     "id": "cs_s7_bc_may24",
+     "title": "Blockchain · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem7-bc-may-2024.pdf",
+     "size": "183 KB"
+    },
+    {
+     "id": "cs_s7_bc_dec23",
+     "title": "Blockchain · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem7-bc-dec-2023.pdf",
+     "size": "182 KB"
+    },
+    {
+     "id": "cs_s7_bc_may23",
+     "title": "Blockchain · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem7-bc-may-2023.pdf",
+     "size": "182 KB"
+    },
+    {
+     "id": "cs_s7_bc_dec22",
+     "title": "Blockchain · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem7-bc-dec-2022.pdf",
+     "size": "183 KB"
+    }
+   ]
+  },
+  {
+   "id": "cs_sem7_ir",
+   "level": "degree",
+   "branch": "cs",
+   "semester": 7,
+   "title": "Information Retrieval",
+   "papers": [
+    {
+     "id": "cs_s7_ir_may26",
+     "title": "Information Retrieval · May 2026",
+     "year": 2026,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem7-ir-may-2026.pdf",
+     "size": "184 KB"
+    },
+    {
+     "id": "cs_s7_ir_dec25",
+     "title": "Information Retrieval · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem7-ir-dec-2025.pdf",
+     "size": "184 KB"
+    },
+    {
+     "id": "cs_s7_ir_dec22",
+     "title": "Information Retrieval · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem7-ir-dec-2022.pdf",
+     "size": "183 KB"
+    }
+   ]
+  },
+  {
+   "id": "cs_sem7_mis",
+   "level": "degree",
+   "branch": "cs",
+   "semester": 7,
+   "title": "Management Information Systems",
+   "papers": [
+    {
+     "id": "cs_s7_mis_dec25",
+     "title": "Management Information Systems · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem7-mis-dec-2025.pdf",
+     "size": "186 KB"
+    },
+    {
+     "id": "cs_s7_mis_may25",
+     "title": "Management Information Systems · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem7-mis-may-2025.pdf",
+     "size": "185 KB"
+    },
+    {
+     "id": "cs_s7_mis_dec24",
+     "title": "Management Information Systems · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem7-mis-dec-2024.pdf",
+     "size": "184 KB"
+    },
+    {
+     "id": "cs_s7_mis_may24",
+     "title": "Management Information Systems · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem7-mis-may-2024.pdf",
+     "size": "184 KB"
+    },
+    {
+     "id": "cs_s7_mis_dec23",
+     "title": "Management Information Systems · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem7-mis-dec-2023.pdf",
+     "size": "185 KB"
+    },
+    {
+     "id": "cs_s7_mis_may23",
+     "title": "Management Information Systems · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem7-mis-may-2023.pdf",
+     "size": "185 KB"
+    },
+    {
+     "id": "cs_s7_mis_dec22",
+     "title": "Management Information Systems · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem7-mis-dec-2022.pdf",
+     "size": "184 KB"
+    }
+   ]
+  },
+  {
+   "id": "cs_sem7_csl",
+   "level": "degree",
+   "branch": "cs",
+   "semester": 7,
+   "title": "Cyber Security & Laws",
+   "papers": [
+    {
+     "id": "cs_s7_csl_may26",
+     "title": "Cyber Security & Laws · May 2026",
+     "year": 2026,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem7-csl-may-2026.pdf",
+     "size": "185 KB"
+    },
+    {
+     "id": "cs_s7_csl_dec25",
+     "title": "Cyber Security & Laws · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem7-csl-dec-2025.pdf",
+     "size": "184 KB"
+    },
+    {
+     "id": "cs_s7_csl_dec23",
+     "title": "Cyber Security & Laws · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem7-csl-dec-2023.pdf",
+     "size": "185 KB"
+    },
+    {
+     "id": "cs_s7_csl_may23",
+     "title": "Cyber Security & Laws · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem7-csl-may-2023.pdf",
+     "size": "185 KB"
+    }
+   ]
+  },
+  {
+   "id": "cs_sem7_dmmm",
+   "level": "degree",
+   "branch": "cs",
+   "semester": 7,
+   "title": "Disaster Management & Mitigation Measures",
+   "papers": [
+    {
+     "id": "cs_s7_dmmm_dec22",
+     "title": "Disaster Management & Mitigation Measures · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem7-dmmm-dec-2022.pdf",
+     "size": "186 KB"
+    }
+   ]
+  },
+  {
+   "id": "cs_sem8_dc",
+   "level": "degree",
+   "branch": "cs",
+   "semester": 8,
+   "title": "Distributed Computing",
+   "papers": [
+    {
+     "id": "cs_s8_dc_dec25",
+     "title": "Distributed Computing · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem8-dc-dec-2025.pdf",
+     "size": "184 KB"
+    },
+    {
+     "id": "cs_s8_dc_may25",
+     "title": "Distributed Computing · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem8-dc-may-2025.pdf",
+     "size": "185 KB"
+    },
+    {
+     "id": "cs_s8_dc_dec24",
+     "title": "Distributed Computing · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem8-dc-dec-2024.pdf",
+     "size": "184 KB"
+    },
+    {
+     "id": "cs_s8_dc_dec23",
+     "title": "Distributed Computing · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem8-dc-dec-2023.pdf",
+     "size": "183 KB"
+    },
+    {
+     "id": "cs_s8_dc_may23",
+     "title": "Distributed Computing · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem8-dc-may-2023.pdf",
+     "size": "185 KB"
+    }
+   ]
+  },
+  {
+   "id": "cs_sem8_dl",
+   "level": "degree",
+   "branch": "cs",
+   "semester": 8,
+   "title": "Deep Learning",
+   "papers": [
+    {
+     "id": "cs_s8_dl_may25",
+     "title": "Deep Learning · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem8-dl-may-2025.pdf",
+     "size": "190 KB"
+    }
+   ]
+  },
+  {
+   "id": "cs_sem8_df",
+   "level": "degree",
+   "branch": "cs",
+   "semester": 8,
+   "title": "Digital Forensic",
+   "papers": [
+    {
+     "id": "cs_s8_df_dec25",
+     "title": "Digital Forensic · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem8-df-dec-2025.pdf",
+     "size": "183 KB"
+    },
+    {
+     "id": "cs_s8_df_dec23",
+     "title": "Digital Forensic · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem8-df-dec-2023.pdf",
+     "size": "183 KB"
+    }
+   ]
+  },
+  {
+   "id": "cs_sem8_ads",
+   "level": "degree",
+   "branch": "cs",
+   "semester": 8,
+   "title": "Applied Data Science",
+   "papers": [
+    {
+     "id": "cs_s8_ads_may24",
+     "title": "Applied Data Science · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem8-ads-may-2024.pdf",
+     "size": "192 KB"
+    }
+   ]
+  },
+  {
+   "id": "cs_sem8_hpc",
+   "level": "degree",
+   "branch": "cs",
+   "semester": 8,
+   "title": "High Performance Computing",
+   "papers": [
+    {
+     "id": "cs_s8_hpc_dec25",
+     "title": "High Performance Computing · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem8-hpc-dec-2025.pdf",
+     "size": "188 KB"
+    }
+   ]
+  },
+  {
+   "id": "cs_sem8_sma",
+   "level": "degree",
+   "branch": "cs",
+   "semester": 8,
+   "title": "Social Media Analytics",
+   "papers": [
+    {
+     "id": "cs_s8_sma_dec25",
+     "title": "Social Media Analytics · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem8-sma-dec-2025.pdf",
+     "size": "184 KB"
+    },
+    {
+     "id": "cs_s8_sma_may25",
+     "title": "Social Media Analytics · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem8-sma-may-2025.pdf",
+     "size": "186 KB"
+    },
+    {
+     "id": "cs_s8_sma_may24",
+     "title": "Social Media Analytics · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem8-sma-may-2024.pdf",
+     "size": "192 KB"
+    },
+    {
+     "id": "cs_s8_sma_dec23",
+     "title": "Social Media Analytics · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem8-sma-dec-2023.pdf",
+     "size": "183 KB"
+    }
+   ]
+  },
+  {
+   "id": "cs_sem8_pm",
+   "level": "degree",
+   "branch": "cs",
+   "semester": 8,
+   "title": "Project Management",
+   "papers": [
+    {
+     "id": "cs_s8_pm_may25",
+     "title": "Project Management · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem8-pm-may-2025.pdf",
+     "size": "196 KB"
+    },
+    {
+     "id": "cs_s8_pm_dec23",
+     "title": "Project Management · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem8-pm-dec-2023.pdf",
+     "size": "198 KB"
+    },
+    {
+     "id": "cs_s8_pm_may23",
+     "title": "Project Management · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem8-pm-may-2023.pdf",
+     "size": "196 KB"
+    }
+   ]
+  },
+  {
+   "id": "cs_sem8_fm",
+   "level": "degree",
+   "branch": "cs",
+   "semester": 8,
+   "title": "Finance Management",
+   "papers": [
+    {
+     "id": "cs_s8_fm_dec23",
+     "title": "Finance Management · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem8-fm-dec-2023.pdf",
+     "size": "183 KB"
+    },
+    {
+     "id": "cs_s8_fm_may23",
+     "title": "Finance Management · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem8-fm-may-2023.pdf",
+     "size": "189 KB"
+    }
+   ]
+  },
+  {
+   "id": "cs_sem8_edm",
+   "level": "degree",
+   "branch": "cs",
+   "semester": 8,
+   "title": "Entrepreneurship Development & Management",
+   "papers": [
+    {
+     "id": "cs_s8_edm_dec23",
+     "title": "Entrepreneurship Development & Management · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem8-edm-dec-2023.pdf",
+     "size": "186 KB"
+    },
+    {
+     "id": "cs_s8_edm_may23",
+     "title": "Entrepreneurship Development & Management · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem8-edm-may-2023.pdf",
+     "size": "187 KB"
+    }
+   ]
+  },
+  {
+   "id": "cs_sem8_evm",
+   "level": "degree",
+   "branch": "cs",
+   "semester": 8,
+   "title": "Environmental Management",
+   "papers": [
+    {
+     "id": "cs_s8_evm_may24",
+     "title": "Environmental Management · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem8-evm-may-2024.pdf",
+     "size": "186 KB"
+    },
+    {
+     "id": "cs_s8_evm_dec23",
+     "title": "Environmental Management · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem8-evm-dec-2023.pdf",
+     "size": "186 KB"
+    },
+    {
+     "id": "cs_s8_evm_may23",
+     "title": "Environmental Management · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem8-evm-may-2023.pdf",
+     "size": "184 KB"
+    }
+   ]
+  },
+  {
+   "id": "cs_sem8_dbm",
+   "level": "degree",
+   "branch": "cs",
+   "semester": 8,
+   "title": "Digital Business Management",
+   "papers": [
+    {
+     "id": "cs_s8_dbm_dec23",
+     "title": "Digital Business Management · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem8-dbm-dec-2023.pdf",
+     "size": "184 KB"
+    },
+    {
+     "id": "cs_s8_dbm_may23",
+     "title": "Digital Business Management · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem8-dbm-may-2023.pdf",
+     "size": "185 KB"
+    }
+   ]
+  },
+  {
+   "id": "cs_sem8_pec",
+   "level": "degree",
+   "branch": "cs",
+   "semester": 8,
+   "title": "Professional Ethics & CSR",
+   "papers": [
+    {
+     "id": "cs_s8_pec_dec23",
+     "title": "Professional Ethics & CSR · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem8-pec-dec-2023.pdf",
+     "size": "185 KB"
+    }
+   ]
+  },
+  {
+   "id": "cs_sem8_rm",
+   "level": "degree",
+   "branch": "cs",
+   "semester": 8,
+   "title": "Research Methodology",
+   "papers": [
+    {
+     "id": "cs_s8_rm_dec23",
+     "title": "Research Methodology · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "cs-sem8-rm-dec-2023.pdf",
+     "size": "184 KB"
     }
    ]
   },
