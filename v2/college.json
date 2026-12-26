@@ -1,5 +1,5 @@
 {
- "revision": 2,
+ "revision": 3,
  "subjects": [
   {
    "id": "cs_sem3_ds",
@@ -1774,6 +1774,3042 @@
      "scheme": "K-Scheme",
      "file": "k312315-summer-2026.pdf",
      "size": "189 KB"
+    },
+    {
+     "id": "k312315_w25",
+     "title": "Elements of Electrical Engineering · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k312315-winter-2025.pdf",
+     "size": "189 KB"
+    },
+    {
+     "id": "k312315_s25",
+     "title": "Elements of Electrical Engineering · Summer 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k312315-summer-2025.pdf",
+     "size": "191 KB"
+    },
+    {
+     "id": "k312315_w24",
+     "title": "Elements of Electrical Engineering · Winter 2024",
+     "year": 2024,
+     "scheme": "K-Scheme",
+     "file": "k312315-winter-2024.pdf",
+     "size": "207 KB"
+    },
+    {
+     "id": "k312315_s24",
+     "title": "Elements of Electrical Engineering · Summer 2024",
+     "year": 2024,
+     "scheme": "K-Scheme",
+     "file": "k312315-summer-2024.pdf",
+     "size": "190 KB"
+    }
+   ]
+  },
+  {
+   "id": "k312338",
+   "level": "diploma",
+   "branches": [
+    "ce"
+   ],
+   "semester": 2,
+   "title": "Building Material and Construction",
+   "papers": [
+    {
+     "id": "k312338_s26",
+     "title": "Building Material and Construction · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k312338-summer-2026.pdf",
+     "size": "186 KB"
+    },
+    {
+     "id": "k312338_w25",
+     "title": "Building Material and Construction · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k312338-winter-2025.pdf",
+     "size": "184 KB"
+    },
+    {
+     "id": "k312338_s25",
+     "title": "Building Material and Construction · Summer 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k312338-summer-2025.pdf",
+     "size": "186 KB"
+    },
+    {
+     "id": "k312338_w24",
+     "title": "Building Material and Construction · Winter 2024",
+     "year": 2024,
+     "scheme": "K-Scheme",
+     "file": "k312338-winter-2024.pdf",
+     "size": "187 KB"
+    },
+    {
+     "id": "k312338_s24",
+     "title": "Building Material and Construction · Summer 2024",
+     "year": 2024,
+     "scheme": "K-Scheme",
+     "file": "k312338-summer-2024.pdf",
+     "size": "186 KB"
+    }
+   ]
+  },
+  {
+   "id": "k312339",
+   "level": "diploma",
+   "branches": [
+    "ce"
+   ],
+   "semester": 2,
+   "title": "Surveying",
+   "papers": [
+    {
+     "id": "k312339_s26",
+     "title": "Surveying · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k312339-summer-2026.pdf",
+     "size": "200 KB"
+    },
+    {
+     "id": "k312339_w25",
+     "title": "Surveying · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k312339-winter-2025.pdf",
+     "size": "206 KB"
+    },
+    {
+     "id": "k312339_s25",
+     "title": "Surveying · Summer 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k312339-summer-2025.pdf",
+     "size": "198 KB"
+    },
+    {
+     "id": "k312339_w24",
+     "title": "Surveying · Winter 2024",
+     "year": 2024,
+     "scheme": "K-Scheme",
+     "file": "k312339-winter-2024.pdf",
+     "size": "193 KB"
+    },
+    {
+     "id": "k312339_s24",
+     "title": "Surveying · Summer 2024",
+     "year": 2024,
+     "scheme": "K-Scheme",
+     "file": "k312339-summer-2024.pdf",
+     "size": "218 KB"
+    }
+   ]
+  },
+  {
+   "id": "k313301",
+   "level": "diploma",
+   "branches": [
+    "cs",
+    "it"
+   ],
+   "semester": 3,
+   "title": "Data Structure using C",
+   "papers": [
+    {
+     "id": "k313301_s26",
+     "title": "Data Structure using C · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k313301-summer-2026.pdf",
+     "size": "188 KB"
+    },
+    {
+     "id": "k313301_w25",
+     "title": "Data Structure using C · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k313301-winter-2025.pdf",
+     "size": "196 KB"
+    },
+    {
+     "id": "k313301_s25",
+     "title": "Data Structure using C · Summer 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k313301-summer-2025.pdf",
+     "size": "210 KB"
+    },
+    {
+     "id": "k313301_w24",
+     "title": "Data Structure using C · Winter 2024",
+     "year": 2024,
+     "scheme": "K-Scheme",
+     "file": "k313301-winter-2024.pdf",
+     "size": "194 KB"
+    }
+   ]
+  },
+  {
+   "id": "k313302",
+   "level": "diploma",
+   "branches": [
+    "cs",
+    "it",
+    "aiml"
+   ],
+   "semester": 3,
+   "title": "Database Management System",
+   "papers": [
+    {
+     "id": "k313302_s26",
+     "title": "Database Management System · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k313302-summer-2026.pdf",
+     "size": "191 KB"
+    },
+    {
+     "id": "k313302_w25",
+     "title": "Database Management System · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k313302-winter-2025.pdf",
+     "size": "192 KB"
+    },
+    {
+     "id": "k313302_s25",
+     "title": "Database Management System · Summer 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k313302-summer-2025.pdf",
+     "size": "190 KB"
+    },
+    {
+     "id": "k313302_w24",
+     "title": "Database Management System · Winter 2024",
+     "year": 2024,
+     "scheme": "K-Scheme",
+     "file": "k313302-winter-2024.pdf",
+     "size": "191 KB"
+    }
+   ]
+  },
+  {
+   "id": "k313303",
+   "level": "diploma",
+   "branches": [
+    "cs",
+    "aiml",
+    "ec"
+   ],
+   "semester": 3,
+   "title": "Digital Techniques",
+   "papers": [
+    {
+     "id": "k313303_s26",
+     "title": "Digital Techniques · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k313303-summer-2026.pdf",
+     "size": "192 KB"
+    },
+    {
+     "id": "k313303_w25",
+     "title": "Digital Techniques · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k313303-winter-2025.pdf",
+     "size": "200 KB"
+    },
+    {
+     "id": "k313303_s25",
+     "title": "Digital Techniques · Summer 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k313303-summer-2025.pdf",
+     "size": "192 KB"
+    },
+    {
+     "id": "k313303_w24",
+     "title": "Digital Techniques · Winter 2024",
+     "year": 2024,
+     "scheme": "K-Scheme",
+     "file": "k313303-winter-2024.pdf",
+     "size": "192 KB"
+    }
+   ]
+  },
+  {
+   "id": "k313304",
+   "level": "diploma",
+   "branches": [
+    "cs",
+    "it"
+   ],
+   "semester": 3,
+   "title": "Object Oriented Programming using C++",
+   "papers": [
+    {
+     "id": "k313304_s26",
+     "title": "Object Oriented Programming using C++ · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k313304-summer-2026.pdf",
+     "size": "248 KB"
+    },
+    {
+     "id": "k313304_w25",
+     "title": "Object Oriented Programming using C++ · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k313304-winter-2025.pdf",
+     "size": "183 KB"
+    },
+    {
+     "id": "k313304_s25",
+     "title": "Object Oriented Programming using C++ · Summer 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k313304-summer-2025.pdf",
+     "size": "330 KB"
+    },
+    {
+     "id": "k313304_w24",
+     "title": "Object Oriented Programming using C++ · Winter 2024",
+     "year": 2024,
+     "scheme": "K-Scheme",
+     "file": "k313304-winter-2024.pdf",
+     "size": "229 KB"
+    }
+   ]
+  },
+  {
+   "id": "k313305",
+   "level": "diploma",
+   "branches": [
+    "it"
+   ],
+   "semester": 3,
+   "title": "Digital Techniques and Microprocessors",
+   "papers": [
+    {
+     "id": "k313305_s26",
+     "title": "Digital Techniques and Microprocessors · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k313305-summer-2026.pdf",
+     "size": "191 KB"
+    },
+    {
+     "id": "k313305_w25",
+     "title": "Digital Techniques and Microprocessors · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k313305-winter-2025.pdf",
+     "size": "194 KB"
+    },
+    {
+     "id": "k313305_s25",
+     "title": "Digital Techniques and Microprocessors · Summer 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k313305-summer-2025.pdf",
+     "size": "203 KB"
+    },
+    {
+     "id": "k313305_w24",
+     "title": "Digital Techniques and Microprocessors · Winter 2024",
+     "year": 2024,
+     "scheme": "K-Scheme",
+     "file": "k313305-winter-2024.pdf",
+     "size": "192 KB"
+    }
+   ]
+  },
+  {
+   "id": "k313306",
+   "level": "diploma",
+   "branches": [
+    "aiml"
+   ],
+   "semester": 3,
+   "title": "Data Structure using Python",
+   "papers": [
+    {
+     "id": "k313306_s26",
+     "title": "Data Structure using Python · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k313306-summer-2026.pdf",
+     "size": "192 KB"
+    },
+    {
+     "id": "k313306_w25",
+     "title": "Data Structure using Python · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k313306-winter-2025.pdf",
+     "size": "190 KB"
+    },
+    {
+     "id": "k313306_s25",
+     "title": "Data Structure using Python · Summer 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k313306-summer-2025.pdf",
+     "size": "188 KB"
+    },
+    {
+     "id": "k313306_w24",
+     "title": "Data Structure using Python · Winter 2024",
+     "year": 2024,
+     "scheme": "K-Scheme",
+     "file": "k313306-winter-2024.pdf",
+     "size": "190 KB"
+    }
+   ]
+  },
+  {
+   "id": "k313307",
+   "level": "diploma",
+   "branches": [
+    "aiml"
+   ],
+   "semester": 3,
+   "title": "Statistical Modelling for Machine Learning",
+   "papers": [
+    {
+     "id": "k313307_s26",
+     "title": "Statistical Modelling for Machine Learning · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k313307-summer-2026.pdf",
+     "size": "217 KB"
+    },
+    {
+     "id": "k313307_w25",
+     "title": "Statistical Modelling for Machine Learning · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k313307-winter-2025.pdf",
+     "size": "243 KB"
+    },
+    {
+     "id": "k313307_s25",
+     "title": "Statistical Modelling for Machine Learning · Summer 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k313307-summer-2025.pdf",
+     "size": "219 KB"
+    },
+    {
+     "id": "k313307_w24",
+     "title": "Statistical Modelling for Machine Learning · Winter 2024",
+     "year": 2024,
+     "scheme": "K-Scheme",
+     "file": "k313307-winter-2024.pdf",
+     "size": "225 KB"
+    }
+   ]
+  },
+  {
+   "id": "k313308",
+   "level": "diploma",
+   "branches": [
+    "me",
+    "ce",
+    "ae"
+   ],
+   "semester": 3,
+   "title": "Strength of Materials",
+   "papers": [
+    {
+     "id": "k313308_s26",
+     "title": "Strength of Materials · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k313308-summer-2026.pdf",
+     "size": "283 KB"
+    },
+    {
+     "id": "k313308_w25",
+     "title": "Strength of Materials · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k313308-winter-2025.pdf",
+     "size": "191 KB"
+    },
+    {
+     "id": "k313308_s25",
+     "title": "Strength of Materials · Summer 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k313308-summer-2025.pdf",
+     "size": "282 KB"
+    },
+    {
+     "id": "k313308_w24",
+     "title": "Strength of Materials · Winter 2024",
+     "year": 2024,
+     "scheme": "K-Scheme",
+     "file": "k313308-winter-2024.pdf",
+     "size": "280 KB"
+    }
+   ]
+  },
+  {
+   "id": "k313309",
+   "level": "diploma",
+   "branches": [
+    "me"
+   ],
+   "semester": 3,
+   "title": "Fluid Mechanics and Machinery",
+   "papers": [
+    {
+     "id": "k313309_s26",
+     "title": "Fluid Mechanics and Machinery · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k313309-summer-2026.pdf",
+     "size": "193 KB"
+    },
+    {
+     "id": "k313309_w25",
+     "title": "Fluid Mechanics and Machinery · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k313309-winter-2025.pdf",
+     "size": "191 KB"
+    },
+    {
+     "id": "k313309_s25",
+     "title": "Fluid Mechanics and Machinery · Summer 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k313309-summer-2025.pdf",
+     "size": "193 KB"
+    },
+    {
+     "id": "k313309_w24",
+     "title": "Fluid Mechanics and Machinery · Winter 2024",
+     "year": 2024,
+     "scheme": "K-Scheme",
+     "file": "k313309-winter-2024.pdf",
+     "size": "299 KB"
+    }
+   ]
+  },
+  {
+   "id": "k313310",
+   "level": "diploma",
+   "branches": [
+    "me"
+   ],
+   "semester": 3,
+   "title": "Thermal Engineering",
+   "papers": [
+    {
+     "id": "k313310_s26",
+     "title": "Thermal Engineering · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k313310-summer-2026.pdf",
+     "size": "190 KB"
+    },
+    {
+     "id": "k313310_w25",
+     "title": "Thermal Engineering · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k313310-winter-2025.pdf",
+     "size": "189 KB"
+    },
+    {
+     "id": "k313310_s25",
+     "title": "Thermal Engineering · Summer 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k313310-summer-2025.pdf",
+     "size": "196 KB"
+    },
+    {
+     "id": "k313310_w24",
+     "title": "Thermal Engineering · Winter 2024",
+     "year": 2024,
+     "scheme": "K-Scheme",
+     "file": "k313310-winter-2024.pdf",
+     "size": "190 KB"
+    }
+   ]
+  },
+  {
+   "id": "k313311",
+   "level": "diploma",
+   "branches": [
+    "me"
+   ],
+   "semester": 3,
+   "title": "Production Drawing",
+   "papers": [
+    {
+     "id": "k313311_s26",
+     "title": "Production Drawing · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k313311-summer-2026.pdf",
+     "size": "1190 KB"
+    },
+    {
+     "id": "k313311_w25",
+     "title": "Production Drawing · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k313311-winter-2025.pdf",
+     "size": "1462 KB"
+    },
+    {
+     "id": "k313311_s25",
+     "title": "Production Drawing · Summer 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k313311-summer-2025.pdf",
+     "size": "1900 KB"
+    },
+    {
+     "id": "k313311_w24",
+     "title": "Production Drawing · Winter 2024",
+     "year": 2024,
+     "scheme": "K-Scheme",
+     "file": "k313311-winter-2024.pdf",
+     "size": "1379 KB"
+    }
+   ]
+  },
+  {
+   "id": "k313312",
+   "level": "diploma",
+   "branches": [
+    "ae"
+   ],
+   "semester": 3,
+   "title": "Fundamentals of Automobile Engines",
+   "papers": [
+    {
+     "id": "k313312_s26",
+     "title": "Fundamentals of Automobile Engines · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k313312-summer-2026.pdf",
+     "size": "285 KB"
+    },
+    {
+     "id": "k313312_w25",
+     "title": "Fundamentals of Automobile Engines · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k313312-winter-2025.pdf",
+     "size": "186 KB"
+    },
+    {
+     "id": "k313312_s25",
+     "title": "Fundamentals of Automobile Engines · Summer 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k313312-summer-2025.pdf",
+     "size": "188 KB"
+    },
+    {
+     "id": "k313312_w24",
+     "title": "Fundamentals of Automobile Engines · Winter 2024",
+     "year": 2024,
+     "scheme": "K-Scheme",
+     "file": "k313312-winter-2024.pdf",
+     "size": "186 KB"
+    }
+   ]
+  },
+  {
+   "id": "k313313",
+   "level": "diploma",
+   "branches": [
+    "me",
+    "ae"
+   ],
+   "semester": 3,
+   "title": "Theory of Machines",
+   "papers": [
+    {
+     "id": "k313313_s26",
+     "title": "Theory of Machines · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k313313-summer-2026.pdf",
+     "size": "294 KB"
+    },
+    {
+     "id": "k313313_w25",
+     "title": "Theory of Machines · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k313313-winter-2025.pdf",
+     "size": "286 KB"
+    },
+    {
+     "id": "k313313_s25",
+     "title": "Theory of Machines · Summer 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k313313-summer-2025.pdf",
+     "size": "213 KB"
+    },
+    {
+     "id": "k313313_w24",
+     "title": "Theory of Machines · Winter 2024",
+     "year": 2024,
+     "scheme": "K-Scheme",
+     "file": "k313313-winter-2024.pdf",
+     "size": "238 KB"
+    }
+   ]
+  },
+  {
+   "id": "k313314",
+   "level": "diploma",
+   "branches": [
+    "ae"
+   ],
+   "semester": 3,
+   "title": "Automobile Transmission Systems",
+   "papers": [
+    {
+     "id": "k313314_s26",
+     "title": "Automobile Transmission Systems · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k313314-summer-2026.pdf",
+     "size": "187 KB"
+    },
+    {
+     "id": "k313314_w25",
+     "title": "Automobile Transmission Systems · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k313314-winter-2025.pdf",
+     "size": "186 KB"
+    },
+    {
+     "id": "k313314_s25",
+     "title": "Automobile Transmission Systems · Summer 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k313314-summer-2025.pdf",
+     "size": "185 KB"
+    },
+    {
+     "id": "k313314_w24",
+     "title": "Automobile Transmission Systems · Winter 2024",
+     "year": 2024,
+     "scheme": "K-Scheme",
+     "file": "k313314-winter-2024.pdf",
+     "size": "186 KB"
+    }
+   ]
+  },
+  {
+   "id": "k313316",
+   "level": "diploma",
+   "branches": [
+    "me"
+   ],
+   "semester": 3,
+   "title": "Metrology and Measurement",
+   "papers": [
+    {
+     "id": "k313316_s26",
+     "title": "Metrology and Measurement · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k313316-summer-2026.pdf",
+     "size": "189 KB"
+    },
+    {
+     "id": "k313316_w25",
+     "title": "Metrology and Measurement · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k313316-winter-2025.pdf",
+     "size": "186 KB"
+    },
+    {
+     "id": "k313316_s25",
+     "title": "Metrology and Measurement · Summer 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k313316-summer-2025.pdf",
+     "size": "192 KB"
+    },
+    {
+     "id": "k313316_w24",
+     "title": "Metrology and Measurement · Winter 2024",
+     "year": 2024,
+     "scheme": "K-Scheme",
+     "file": "k313316-winter-2024.pdf",
+     "size": "192 KB"
+    }
+   ]
+  },
+  {
+   "id": "k313321",
+   "level": "diploma",
+   "branches": [
+    "ce"
+   ],
+   "semester": 3,
+   "title": "Advanced Surveying",
+   "papers": [
+    {
+     "id": "k313321_s26",
+     "title": "Advanced Surveying · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k313321-summer-2026.pdf",
+     "size": "193 KB"
+    },
+    {
+     "id": "k313321_w25",
+     "title": "Advanced Surveying · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k313321-winter-2025.pdf",
+     "size": "190 KB"
+    },
+    {
+     "id": "k313321_s25",
+     "title": "Advanced Surveying · Summer 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k313321-summer-2025.pdf",
+     "size": "194 KB"
+    },
+    {
+     "id": "k313321_w24",
+     "title": "Advanced Surveying · Winter 2024",
+     "year": 2024,
+     "scheme": "K-Scheme",
+     "file": "k313321-winter-2024.pdf",
+     "size": "194 KB"
+    }
+   ]
+  },
+  {
+   "id": "k313322",
+   "level": "diploma",
+   "branches": [
+    "ce"
+   ],
+   "semester": 3,
+   "title": "Concrete Technology",
+   "papers": [
+    {
+     "id": "k313322_s26",
+     "title": "Concrete Technology · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k313322-summer-2026.pdf",
+     "size": "191 KB"
+    },
+    {
+     "id": "k313322_w25",
+     "title": "Concrete Technology · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k313322-winter-2025.pdf",
+     "size": "190 KB"
+    },
+    {
+     "id": "k313322_s25",
+     "title": "Concrete Technology · Summer 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k313322-summer-2025.pdf",
+     "size": "192 KB"
+    },
+    {
+     "id": "k313322_w24",
+     "title": "Concrete Technology · Winter 2024",
+     "year": 2024,
+     "scheme": "K-Scheme",
+     "file": "k313322-winter-2024.pdf",
+     "size": "193 KB"
+    }
+   ]
+  },
+  {
+   "id": "k313323",
+   "level": "diploma",
+   "branches": [
+    "ce"
+   ],
+   "semester": 3,
+   "title": "Highway Engineering",
+   "papers": [
+    {
+     "id": "k313323_s26",
+     "title": "Highway Engineering · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k313323-summer-2026.pdf",
+     "size": "189 KB"
+    },
+    {
+     "id": "k313323_w25",
+     "title": "Highway Engineering · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k313323-winter-2025.pdf",
+     "size": "186 KB"
+    },
+    {
+     "id": "k313323_s25",
+     "title": "Highway Engineering · Summer 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k313323-summer-2025.pdf",
+     "size": "186 KB"
+    },
+    {
+     "id": "k313323_w24",
+     "title": "Highway Engineering · Winter 2024",
+     "year": 2024,
+     "scheme": "K-Scheme",
+     "file": "k313323-winter-2024.pdf",
+     "size": "190 KB"
+    }
+   ]
+  },
+  {
+   "id": "k313324",
+   "level": "diploma",
+   "branches": [
+    "ec"
+   ],
+   "semester": 3,
+   "title": "Analog Electronics",
+   "papers": [
+    {
+     "id": "k313324_s26",
+     "title": "Analog Electronics · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k313324-summer-2026.pdf",
+     "size": "188 KB"
+    },
+    {
+     "id": "k313324_w25",
+     "title": "Analog Electronics · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k313324-winter-2025.pdf",
+     "size": "188 KB"
+    },
+    {
+     "id": "k313324_s25",
+     "title": "Analog Electronics · Summer 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k313324-summer-2025.pdf",
+     "size": "245 KB"
+    },
+    {
+     "id": "k313324_w24",
+     "title": "Analog Electronics · Winter 2024",
+     "year": 2024,
+     "scheme": "K-Scheme",
+     "file": "k313324-winter-2024.pdf",
+     "size": "193 KB"
+    }
+   ]
+  },
+  {
+   "id": "k313325",
+   "level": "diploma",
+   "branches": [
+    "ec"
+   ],
+   "semester": 3,
+   "title": "Circuits & Networks",
+   "papers": [
+    {
+     "id": "k313325_s26",
+     "title": "Circuits & Networks · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k313325-summer-2026.pdf",
+     "size": "448 KB"
+    },
+    {
+     "id": "k313325_w25",
+     "title": "Circuits & Networks · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k313325-winter-2025.pdf",
+     "size": "414 KB"
+    },
+    {
+     "id": "k313325_s25",
+     "title": "Circuits & Networks · Summer 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k313325-summer-2025.pdf",
+     "size": "378 KB"
+    },
+    {
+     "id": "k313325_w24",
+     "title": "Circuits & Networks · Winter 2024",
+     "year": 2024,
+     "scheme": "K-Scheme",
+     "file": "k313325-winter-2024.pdf",
+     "size": "438 KB"
+    }
+   ]
+  },
+  {
+   "id": "k313326",
+   "level": "diploma",
+   "branches": [
+    "ec"
+   ],
+   "semester": 3,
+   "title": "Principles of Electronic Communication",
+   "papers": [
+    {
+     "id": "k313326_s26",
+     "title": "Principles of Electronic Communication · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k313326-summer-2026.pdf",
+     "size": "194 KB"
+    },
+    {
+     "id": "k313326_w25",
+     "title": "Principles of Electronic Communication · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k313326-winter-2025.pdf",
+     "size": "292 KB"
+    },
+    {
+     "id": "k313326_s25",
+     "title": "Principles of Electronic Communication · Summer 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k313326-summer-2025.pdf",
+     "size": "191 KB"
+    },
+    {
+     "id": "k313326_w24",
+     "title": "Principles of Electronic Communication · Winter 2024",
+     "year": 2024,
+     "scheme": "K-Scheme",
+     "file": "k313326-winter-2024.pdf",
+     "size": "233 KB"
+    }
+   ]
+  },
+  {
+   "id": "k313332",
+   "level": "diploma",
+   "branches": [
+    "ee"
+   ],
+   "semester": 3,
+   "title": "Electrical Circuits and Network",
+   "papers": [
+    {
+     "id": "k313332_s26",
+     "title": "Electrical Circuits and Network · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k313332-summer-2026.pdf",
+     "size": "361 KB"
+    },
+    {
+     "id": "k313332_w25",
+     "title": "Electrical Circuits and Network · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k313332-winter-2025.pdf",
+     "size": "318 KB"
+    },
+    {
+     "id": "k313332_s25",
+     "title": "Electrical Circuits and Network · Summer 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k313332-summer-2025.pdf",
+     "size": "288 KB"
+    },
+    {
+     "id": "k313332_w24",
+     "title": "Electrical Circuits and Network · Winter 2024",
+     "year": 2024,
+     "scheme": "K-Scheme",
+     "file": "k313332-winter-2024.pdf",
+     "size": "471 KB"
+    }
+   ]
+  },
+  {
+   "id": "k313333",
+   "level": "diploma",
+   "branches": [
+    "ee"
+   ],
+   "semester": 3,
+   "title": "Electrical Power Generation, Transmission and Distribution",
+   "papers": [
+    {
+     "id": "k313333_s26",
+     "title": "Electrical Power Generation, Transmission and Distribution · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k313333-summer-2026.pdf",
+     "size": "231 KB"
+    },
+    {
+     "id": "k313333_w25",
+     "title": "Electrical Power Generation, Transmission and Distribution · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k313333-winter-2025.pdf",
+     "size": "191 KB"
+    },
+    {
+     "id": "k313333_s25",
+     "title": "Electrical Power Generation, Transmission and Distribution · Summer 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k313333-summer-2025.pdf",
+     "size": "190 KB"
+    },
+    {
+     "id": "k313333_w24",
+     "title": "Electrical Power Generation, Transmission and Distribution · Winter 2024",
+     "year": 2024,
+     "scheme": "K-Scheme",
+     "file": "k313333-winter-2024.pdf",
+     "size": "294 KB"
+    }
+   ]
+  },
+  {
+   "id": "k313334",
+   "level": "diploma",
+   "branches": [
+    "ee"
+   ],
+   "semester": 3,
+   "title": "Electrical and Electronic Measurement",
+   "papers": [
+    {
+     "id": "k313334_s26",
+     "title": "Electrical and Electronic Measurement · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k313334-summer-2026.pdf",
+     "size": "187 KB"
+    },
+    {
+     "id": "k313334_w25",
+     "title": "Electrical and Electronic Measurement · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k313334-winter-2025.pdf",
+     "size": "187 KB"
+    },
+    {
+     "id": "k313334_s25",
+     "title": "Electrical and Electronic Measurement · Summer 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k313334-summer-2025.pdf",
+     "size": "187 KB"
+    },
+    {
+     "id": "k313334_w24",
+     "title": "Electrical and Electronic Measurement · Winter 2024",
+     "year": 2024,
+     "scheme": "K-Scheme",
+     "file": "k313334-winter-2024.pdf",
+     "size": "186 KB"
+    }
+   ]
+  },
+  {
+   "id": "k313335",
+   "level": "diploma",
+   "branches": [
+    "ee"
+   ],
+   "semester": 3,
+   "title": "Fundamentals of Power Electronics",
+   "papers": [
+    {
+     "id": "k313335_s26",
+     "title": "Fundamentals of Power Electronics · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k313335-summer-2026.pdf",
+     "size": "186 KB"
+    },
+    {
+     "id": "k313335_w25",
+     "title": "Fundamentals of Power Electronics · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k313335-winter-2025.pdf",
+     "size": "190 KB"
+    },
+    {
+     "id": "k313335_s25",
+     "title": "Fundamentals of Power Electronics · Summer 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k313335-summer-2025.pdf",
+     "size": "188 KB"
+    },
+    {
+     "id": "k313335_w24",
+     "title": "Fundamentals of Power Electronics · Winter 2024",
+     "year": 2024,
+     "scheme": "K-Scheme",
+     "file": "k313335-winter-2024.pdf",
+     "size": "188 KB"
+    }
+   ]
+  },
+  {
+   "id": "k314303",
+   "level": "diploma",
+   "branches": [
+    "ce"
+   ],
+   "semester": 4,
+   "title": "Hydraulics",
+   "papers": [
+    {
+     "id": "k314303_s26",
+     "title": "Hydraulics · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k314303-summer-2026.pdf",
+     "size": "190 KB"
+    },
+    {
+     "id": "k314303_w25",
+     "title": "Hydraulics · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k314303-winter-2025.pdf",
+     "size": "191 KB"
+    },
+    {
+     "id": "k314303_s25",
+     "title": "Hydraulics · Summer 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k314303-summer-2025.pdf",
+     "size": "191 KB"
+    }
+   ]
+  },
+  {
+   "id": "k314312",
+   "level": "diploma",
+   "branches": [
+    "ce"
+   ],
+   "semester": 4,
+   "title": "Railway, Bridge and Tunnel Engineering",
+   "papers": [
+    {
+     "id": "k314312_s26",
+     "title": "Railway, Bridge and Tunnel Engineering · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k314312-summer-2026.pdf",
+     "size": "185 KB"
+    },
+    {
+     "id": "k314312_w25",
+     "title": "Railway, Bridge and Tunnel Engineering · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k314312-winter-2025.pdf",
+     "size": "185 KB"
+    },
+    {
+     "id": "k314312_s25",
+     "title": "Railway, Bridge and Tunnel Engineering · Summer 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k314312-summer-2025.pdf",
+     "size": "186 KB"
+    }
+   ]
+  },
+  {
+   "id": "k314313",
+   "level": "diploma",
+   "branches": [
+    "ce"
+   ],
+   "semester": 4,
+   "title": "Estimating, Costing and Valuation",
+   "papers": [
+    {
+     "id": "k314313_s26",
+     "title": "Estimating, Costing and Valuation · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k314313-summer-2026.pdf",
+     "size": "391 KB"
+    },
+    {
+     "id": "k314313_w25",
+     "title": "Estimating, Costing and Valuation · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k314313-winter-2025.pdf",
+     "size": "406 KB"
+    },
+    {
+     "id": "k314313_s25",
+     "title": "Estimating, Costing and Valuation · Summer 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k314313-summer-2025.pdf",
+     "size": "401 KB"
+    }
+   ]
+  },
+  {
+   "id": "k314314",
+   "level": "diploma",
+   "branches": [
+    "ce"
+   ],
+   "semester": 4,
+   "title": "Water and Wastewater Engineering",
+   "papers": [
+    {
+     "id": "k314314_s26",
+     "title": "Water and Wastewater Engineering · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k314314-summer-2026.pdf",
+     "size": "190 KB"
+    },
+    {
+     "id": "k314314_w25",
+     "title": "Water and Wastewater Engineering · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k314314-winter-2025.pdf",
+     "size": "189 KB"
+    },
+    {
+     "id": "k314314_s25",
+     "title": "Water and Wastewater Engineering · Summer 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k314314-summer-2025.pdf",
+     "size": "192 KB"
+    }
+   ]
+  },
+  {
+   "id": "k314315",
+   "level": "diploma",
+   "branches": [
+    "ce"
+   ],
+   "semester": 4,
+   "title": "Geotechnical Engineering",
+   "papers": [
+    {
+     "id": "k314315_s26",
+     "title": "Geotechnical Engineering · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k314315-summer-2026.pdf",
+     "size": "194 KB"
+    },
+    {
+     "id": "k314315_w25",
+     "title": "Geotechnical Engineering · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k314315-winter-2025.pdf",
+     "size": "192 KB"
+    },
+    {
+     "id": "k314315_s25",
+     "title": "Geotechnical Engineering · Summer 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k314315-summer-2025.pdf",
+     "size": "192 KB"
+    }
+   ]
+  },
+  {
+   "id": "k314317",
+   "level": "diploma",
+   "branches": [
+    "cs",
+    "it",
+    "aiml"
+   ],
+   "semester": 4,
+   "title": "Java Programming",
+   "papers": [
+    {
+     "id": "k314317_s26",
+     "title": "Java Programming · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k314317-summer-2026.pdf",
+     "size": "183 KB"
+    },
+    {
+     "id": "k314317_w25",
+     "title": "Java Programming · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k314317-winter-2025.pdf",
+     "size": "188 KB"
+    },
+    {
+     "id": "k314317_s25",
+     "title": "Java Programming · Summer 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k314317-summer-2025.pdf",
+     "size": "194 KB"
+    }
+   ]
+  },
+  {
+   "id": "k314318",
+   "level": "diploma",
+   "branches": [
+    "cs",
+    "it",
+    "aiml"
+   ],
+   "semester": 4,
+   "title": "Data Communication and Computer Network",
+   "papers": [
+    {
+     "id": "k314318_s26",
+     "title": "Data Communication and Computer Network · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k314318-summer-2026.pdf",
+     "size": "189 KB"
+    },
+    {
+     "id": "k314318_w25",
+     "title": "Data Communication and Computer Network · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k314318-winter-2025.pdf",
+     "size": "188 KB"
+    },
+    {
+     "id": "k314318_s25",
+     "title": "Data Communication and Computer Network · Summer 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k314318-summer-2025.pdf",
+     "size": "189 KB"
+    }
+   ]
+  },
+  {
+   "id": "k314319",
+   "level": "diploma",
+   "branches": [
+    "it"
+   ],
+   "semester": 4,
+   "title": "Information Security",
+   "papers": [
+    {
+     "id": "k314319_s26",
+     "title": "Information Security · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k314319-summer-2026.pdf",
+     "size": "188 KB"
+    },
+    {
+     "id": "k314319_w25",
+     "title": "Information Security · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k314319-winter-2025.pdf",
+     "size": "188 KB"
+    },
+    {
+     "id": "k314319_s25",
+     "title": "Information Security · Summer 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k314319-summer-2025.pdf",
+     "size": "188 KB"
+    }
+   ]
+  },
+  {
+   "id": "k314320",
+   "level": "diploma",
+   "branches": [
+    "aiml"
+   ],
+   "semester": 4,
+   "title": "Mathematics for Machine Learning",
+   "papers": [
+    {
+     "id": "k314320_s26",
+     "title": "Mathematics for Machine Learning · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k314320-summer-2026.pdf",
+     "size": "212 KB"
+    },
+    {
+     "id": "k314320_w25",
+     "title": "Mathematics for Machine Learning · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k314320-winter-2025.pdf",
+     "size": "217 KB"
+    },
+    {
+     "id": "k314320_s25",
+     "title": "Mathematics for Machine Learning · Summer 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k314320-summer-2025.pdf",
+     "size": "215 KB"
+    }
+   ]
+  },
+  {
+   "id": "k314321",
+   "level": "diploma",
+   "branches": [
+    "cs",
+    "aiml"
+   ],
+   "semester": 4,
+   "title": "Microprocessor Programming",
+   "papers": [
+    {
+     "id": "k314321_s26",
+     "title": "Microprocessor Programming · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k314321-summer-2026.pdf",
+     "size": "191 KB"
+    },
+    {
+     "id": "k314321_w25",
+     "title": "Microprocessor Programming · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k314321-winter-2025.pdf",
+     "size": "190 KB"
+    },
+    {
+     "id": "k314321_s25",
+     "title": "Microprocessor Programming · Summer 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k314321-summer-2025.pdf",
+     "size": "191 KB"
+    }
+   ]
+  },
+  {
+   "id": "k314322",
+   "level": "diploma",
+   "branches": [
+    "ee"
+   ],
+   "semester": 4,
+   "title": "D.C. Machines and Transformers",
+   "papers": [
+    {
+     "id": "k314322_s26",
+     "title": "D.C. Machines and Transformers · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k314322-summer-2026.pdf",
+     "size": "189 KB"
+    },
+    {
+     "id": "k314322_w25",
+     "title": "D.C. Machines and Transformers · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k314322-winter-2025.pdf",
+     "size": "192 KB"
+    },
+    {
+     "id": "k314322_s25",
+     "title": "D.C. Machines and Transformers · Summer 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k314322-summer-2025.pdf",
+     "size": "192 KB"
+    }
+   ]
+  },
+  {
+   "id": "k314323",
+   "level": "diploma",
+   "branches": [
+    "ee"
+   ],
+   "semester": 4,
+   "title": "Utilization of Electrical Energy",
+   "papers": [
+    {
+     "id": "k314323_s26",
+     "title": "Utilization of Electrical Energy · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k314323-summer-2026.pdf",
+     "size": "189 KB"
+    },
+    {
+     "id": "k314323_w25",
+     "title": "Utilization of Electrical Energy · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k314323-winter-2025.pdf",
+     "size": "191 KB"
+    },
+    {
+     "id": "k314323_s25",
+     "title": "Utilization of Electrical Energy · Summer 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k314323-summer-2025.pdf",
+     "size": "190 KB"
+    }
+   ]
+  },
+  {
+   "id": "k314324",
+   "level": "diploma",
+   "branches": [
+    "ee"
+   ],
+   "semester": 4,
+   "title": "Digital Electronics and Microcontroller Applications",
+   "papers": [
+    {
+     "id": "k314324_s26",
+     "title": "Digital Electronics and Microcontroller Applications · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k314324-summer-2026.pdf",
+     "size": "192 KB"
+    },
+    {
+     "id": "k314324_w25",
+     "title": "Digital Electronics and Microcontroller Applications · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k314324-winter-2025.pdf",
+     "size": "192 KB"
+    },
+    {
+     "id": "k314324_s25",
+     "title": "Digital Electronics and Microcontroller Applications · Summer 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k314324-summer-2025.pdf",
+     "size": "194 KB"
+    }
+   ]
+  },
+  {
+   "id": "k314325",
+   "level": "diploma",
+   "branches": [
+    "ee"
+   ],
+   "semester": 4,
+   "title": "Electrical Estimating and Contracting",
+   "papers": [
+    {
+     "id": "k314325_s26",
+     "title": "Electrical Estimating and Contracting · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k314325-summer-2026.pdf",
+     "size": "205 KB"
+    },
+    {
+     "id": "k314325_w25",
+     "title": "Electrical Estimating and Contracting · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k314325-winter-2025.pdf",
+     "size": "268 KB"
+    },
+    {
+     "id": "k314325_s25",
+     "title": "Electrical Estimating and Contracting · Summer 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k314325-summer-2025.pdf",
+     "size": "191 KB"
+    }
+   ]
+  },
+  {
+   "id": "k314326",
+   "level": "diploma",
+   "branches": [
+    "ec"
+   ],
+   "semester": 4,
+   "title": "Digital Communication Systems",
+   "papers": [
+    {
+     "id": "k314326_s26",
+     "title": "Digital Communication Systems · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k314326-summer-2026.pdf",
+     "size": "191 KB"
+    },
+    {
+     "id": "k314326_w25",
+     "title": "Digital Communication Systems · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k314326-winter-2025.pdf",
+     "size": "238 KB"
+    },
+    {
+     "id": "k314326_s25",
+     "title": "Digital Communication Systems · Summer 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k314326-summer-2025.pdf",
+     "size": "252 KB"
+    }
+   ]
+  },
+  {
+   "id": "k314327",
+   "level": "diploma",
+   "branches": [
+    "ec"
+   ],
+   "semester": 4,
+   "title": "Consumer Electronic Systems",
+   "papers": [
+    {
+     "id": "k314327_s26",
+     "title": "Consumer Electronic Systems · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k314327-summer-2026.pdf",
+     "size": "329 KB"
+    },
+    {
+     "id": "k314327_w25",
+     "title": "Consumer Electronic Systems · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k314327-winter-2025.pdf",
+     "size": "186 KB"
+    },
+    {
+     "id": "k314327_s25",
+     "title": "Consumer Electronic Systems · Summer 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k314327-summer-2025.pdf",
+     "size": "392 KB"
+    }
+   ]
+  },
+  {
+   "id": "k314328",
+   "level": "diploma",
+   "branches": [
+    "ec"
+   ],
+   "semester": 4,
+   "title": "Microcontroller & Applications",
+   "papers": [
+    {
+     "id": "k314328_s26",
+     "title": "Microcontroller & Applications · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k314328-summer-2026.pdf",
+     "size": "192 KB"
+    },
+    {
+     "id": "k314328_w25",
+     "title": "Microcontroller & Applications · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k314328-winter-2025.pdf",
+     "size": "193 KB"
+    },
+    {
+     "id": "k314328_s25",
+     "title": "Microcontroller & Applications · Summer 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k314328-summer-2025.pdf",
+     "size": "192 KB"
+    }
+   ]
+  },
+  {
+   "id": "k314340",
+   "level": "diploma",
+   "branches": [
+    "me"
+   ],
+   "semester": 4,
+   "title": "Production Processes",
+   "papers": [
+    {
+     "id": "k314340_s26",
+     "title": "Production Processes · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k314340-summer-2026.pdf",
+     "size": "185 KB"
+    },
+    {
+     "id": "k314340_w25",
+     "title": "Production Processes · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k314340-winter-2025.pdf",
+     "size": "183 KB"
+    },
+    {
+     "id": "k314340_s25",
+     "title": "Production Processes · Summer 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k314340-summer-2025.pdf",
+     "size": "218 KB"
+    }
+   ]
+  },
+  {
+   "id": "k314341",
+   "level": "diploma",
+   "branches": [
+    "ae"
+   ],
+   "semester": 4,
+   "title": "Advanced Engine Technologies",
+   "papers": [
+    {
+     "id": "k314341_s26",
+     "title": "Advanced Engine Technologies · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k314341-summer-2026.pdf",
+     "size": "189 KB"
+    },
+    {
+     "id": "k314341_w25",
+     "title": "Advanced Engine Technologies · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k314341-winter-2025.pdf",
+     "size": "190 KB"
+    },
+    {
+     "id": "k314341_s25",
+     "title": "Advanced Engine Technologies · Summer 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k314341-summer-2025.pdf",
+     "size": "189 KB"
+    }
+   ]
+  },
+  {
+   "id": "k314342",
+   "level": "diploma",
+   "branches": [
+    "ae"
+   ],
+   "semester": 4,
+   "title": "Automobile Manufacturing Processes",
+   "papers": [
+    {
+     "id": "k314342_s26",
+     "title": "Automobile Manufacturing Processes · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k314342-summer-2026.pdf",
+     "size": "283 KB"
+    },
+    {
+     "id": "k314342_w25",
+     "title": "Automobile Manufacturing Processes · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k314342-winter-2025.pdf",
+     "size": "258 KB"
+    },
+    {
+     "id": "k314342_s25",
+     "title": "Automobile Manufacturing Processes · Summer 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k314342-summer-2025.pdf",
+     "size": "345 KB"
+    }
+   ]
+  },
+  {
+   "id": "k314343",
+   "level": "diploma",
+   "branches": [
+    "ae"
+   ],
+   "semester": 4,
+   "title": "Automobile Systems",
+   "papers": [
+    {
+     "id": "k314343_s26",
+     "title": "Automobile Systems · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k314343-summer-2026.pdf",
+     "size": "186 KB"
+    },
+    {
+     "id": "k314343_w25",
+     "title": "Automobile Systems · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k314343-winter-2025.pdf",
+     "size": "185 KB"
+    },
+    {
+     "id": "k314343_s25",
+     "title": "Automobile Systems · Summer 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k314343-summer-2025.pdf",
+     "size": "185 KB"
+    }
+   ]
+  },
+  {
+   "id": "k314344",
+   "level": "diploma",
+   "branches": [
+    "ae"
+   ],
+   "semester": 4,
+   "title": "Two and Three Wheeler Technologies",
+   "papers": [
+    {
+     "id": "k314344_s26",
+     "title": "Two and Three Wheeler Technologies · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k314344-summer-2026.pdf",
+     "size": "185 KB"
+    },
+    {
+     "id": "k314344_w25",
+     "title": "Two and Three Wheeler Technologies · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k314344-winter-2025.pdf",
+     "size": "185 KB"
+    },
+    {
+     "id": "k314344_s25",
+     "title": "Two and Three Wheeler Technologies · Summer 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k314344-summer-2025.pdf",
+     "size": "185 KB"
+    }
+   ]
+  },
+  {
+   "id": "k314363",
+   "level": "diploma",
+   "branches": [
+    "ec"
+   ],
+   "semester": 4,
+   "title": "Basic Power Electronics",
+   "papers": [
+    {
+     "id": "k314363_s26",
+     "title": "Basic Power Electronics · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k314363-summer-2026.pdf",
+     "size": "187 KB"
+    },
+    {
+     "id": "k314363_w25",
+     "title": "Basic Power Electronics · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k314363-winter-2025.pdf",
+     "size": "190 KB"
+    },
+    {
+     "id": "k314363_s25",
+     "title": "Basic Power Electronics · Summer 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k314363-summer-2025.pdf",
+     "size": "189 KB"
+    }
+   ]
+  },
+  {
+   "id": "k315313",
+   "level": "diploma",
+   "branches": [
+    "ce"
+   ],
+   "semester": 5,
+   "title": "Theory of Structure",
+   "papers": [
+    {
+     "id": "k315313_s26",
+     "title": "Theory of Structure · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k315313-summer-2026.pdf",
+     "size": "299 KB"
+    },
+    {
+     "id": "k315313_w25",
+     "title": "Theory of Structure · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k315313-winter-2025.pdf",
+     "size": "417 KB"
+    }
+   ]
+  },
+  {
+   "id": "k315314",
+   "level": "diploma",
+   "branches": [
+    "ce"
+   ],
+   "semester": 5,
+   "title": "Water Resource Engineering",
+   "papers": [
+    {
+     "id": "k315314_s26",
+     "title": "Water Resource Engineering · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k315314-summer-2026.pdf",
+     "size": "195 KB"
+    },
+    {
+     "id": "k315314_w25",
+     "title": "Water Resource Engineering · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k315314-winter-2025.pdf",
+     "size": "197 KB"
+    }
+   ]
+  },
+  {
+   "id": "k315316",
+   "level": "diploma",
+   "branches": [
+    "ce"
+   ],
+   "semester": 5,
+   "title": "Energy Conservation & Green Building",
+   "papers": [
+    {
+     "id": "k315316_s26",
+     "title": "Energy Conservation & Green Building · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k315316-summer-2026.pdf",
+     "size": "187 KB"
+    },
+    {
+     "id": "k315316_w25",
+     "title": "Energy Conservation & Green Building · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k315316-winter-2025.pdf",
+     "size": "187 KB"
+    }
+   ]
+  },
+  {
+   "id": "k315319",
+   "level": "diploma",
+   "branches": [
+    "cs",
+    "it",
+    "aiml"
+   ],
+   "semester": 5,
+   "title": "Operating System",
+   "papers": [
+    {
+     "id": "k315319_s26",
+     "title": "Operating System · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k315319-summer-2026.pdf",
+     "size": "191 KB"
+    },
+    {
+     "id": "k315319_w25",
+     "title": "Operating System · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k315319-winter-2025.pdf",
+     "size": "192 KB"
+    }
+   ]
+  },
+  {
+   "id": "k315321",
+   "level": "diploma",
+   "branches": [
+    "cs",
+    "it"
+   ],
+   "semester": 5,
+   "title": "Advance Computer Network",
+   "papers": [
+    {
+     "id": "k315321_s26",
+     "title": "Advance Computer Network · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k315321-summer-2026.pdf",
+     "size": "188 KB"
+    },
+    {
+     "id": "k315321_w25",
+     "title": "Advance Computer Network · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k315321-winter-2025.pdf",
+     "size": "188 KB"
+    }
+   ]
+  },
+  {
+   "id": "k315323",
+   "level": "diploma",
+   "branches": [
+    "cs"
+   ],
+   "semester": 5,
+   "title": "Software Engineering",
+   "papers": [
+    {
+     "id": "k315323_s26",
+     "title": "Software Engineering · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k315323-summer-2026.pdf",
+     "size": "186 KB"
+    },
+    {
+     "id": "k315323_w25",
+     "title": "Software Engineering · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k315323-winter-2025.pdf",
+     "size": "193 KB"
+    }
+   ]
+  },
+  {
+   "id": "k315324",
+   "level": "diploma",
+   "branches": [
+    "aiml"
+   ],
+   "semester": 5,
+   "title": "Advance Database Management",
+   "papers": [
+    {
+     "id": "k315324_s26",
+     "title": "Advance Database Management · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k315324-summer-2026.pdf",
+     "size": "188 KB"
+    },
+    {
+     "id": "k315324_w25",
+     "title": "Advance Database Management · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k315324-winter-2025.pdf",
+     "size": "188 KB"
+    }
+   ]
+  },
+  {
+   "id": "k315330",
+   "level": "diploma",
+   "branches": [
+    "aiml"
+   ],
+   "semester": 5,
+   "title": "AI & ML Algorithm",
+   "papers": [
+    {
+     "id": "k315330_s26",
+     "title": "AI & ML Algorithm · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k315330-summer-2026.pdf",
+     "size": "186 KB"
+    },
+    {
+     "id": "k315330_w25",
+     "title": "AI & ML Algorithm · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k315330-winter-2025.pdf",
+     "size": "184 KB"
+    }
+   ]
+  },
+  {
+   "id": "k315332",
+   "level": "diploma",
+   "branches": [
+    "it"
+   ],
+   "semester": 5,
+   "title": "Software Engineering and Testing",
+   "papers": [
+    {
+     "id": "k315332_s26",
+     "title": "Software Engineering and Testing · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k315332-summer-2026.pdf",
+     "size": "189 KB"
+    },
+    {
+     "id": "k315332_w25",
+     "title": "Software Engineering and Testing · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k315332-winter-2025.pdf",
+     "size": "188 KB"
+    }
+   ]
+  },
+  {
+   "id": "k315333",
+   "level": "diploma",
+   "branches": [
+    "ee"
+   ],
+   "semester": 5,
+   "title": "A.C. Machines Performance",
+   "papers": [
+    {
+     "id": "k315333_s26",
+     "title": "A.C. Machines Performance · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k315333-summer-2026.pdf",
+     "size": "192 KB"
+    },
+    {
+     "id": "k315333_w25",
+     "title": "A.C. Machines Performance · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k315333-winter-2025.pdf",
+     "size": "191 KB"
+    }
+   ]
+  },
+  {
+   "id": "k315334",
+   "level": "diploma",
+   "branches": [
+    "ee"
+   ],
+   "semester": 5,
+   "title": "Switchgear and Protection",
+   "papers": [
+    {
+     "id": "k315334_s26",
+     "title": "Switchgear and Protection · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k315334-summer-2026.pdf",
+     "size": "190 KB"
+    },
+    {
+     "id": "k315334_w25",
+     "title": "Switchgear and Protection · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k315334-winter-2025.pdf",
+     "size": "189 KB"
+    }
+   ]
+  },
+  {
+   "id": "k315335",
+   "level": "diploma",
+   "branches": [
+    "ee"
+   ],
+   "semester": 5,
+   "title": "Electric Vehicle Technology",
+   "papers": [
+    {
+     "id": "k315335_s26",
+     "title": "Electric Vehicle Technology · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k315335-summer-2026.pdf",
+     "size": "189 KB"
+    },
+    {
+     "id": "k315335_w25",
+     "title": "Electric Vehicle Technology · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k315335-winter-2025.pdf",
+     "size": "189 KB"
+    }
+   ]
+  },
+  {
+   "id": "k315338",
+   "level": "diploma",
+   "branches": [
+    "ec"
+   ],
+   "semester": 5,
+   "title": "Embedded System",
+   "papers": [
+    {
+     "id": "k315338_s26",
+     "title": "Embedded System · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k315338-summer-2026.pdf",
+     "size": "188 KB"
+    },
+    {
+     "id": "k315338_w25",
+     "title": "Embedded System · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k315338-winter-2025.pdf",
+     "size": "188 KB"
+    }
+   ]
+  },
+  {
+   "id": "k315339",
+   "level": "diploma",
+   "branches": [
+    "ec"
+   ],
+   "semester": 5,
+   "title": "Mobile & Wireless Communication",
+   "papers": [
+    {
+     "id": "k315339_s26",
+     "title": "Mobile & Wireless Communication · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k315339-summer-2026.pdf",
+     "size": "191 KB"
+    },
+    {
+     "id": "k315339_w25",
+     "title": "Mobile & Wireless Communication · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k315339-winter-2025.pdf",
+     "size": "325 KB"
+    }
+   ]
+  },
+  {
+   "id": "k315340",
+   "level": "diploma",
+   "branches": [
+    "ec"
+   ],
+   "semester": 5,
+   "title": "Advance Power Electronics",
+   "papers": [
+    {
+     "id": "k315340_s26",
+     "title": "Advance Power Electronics · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k315340-summer-2026.pdf",
+     "size": "190 KB"
+    },
+    {
+     "id": "k315340_w25",
+     "title": "Advance Power Electronics · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k315340-winter-2025.pdf",
+     "size": "189 KB"
+    }
+   ]
+  },
+  {
+   "id": "k315367",
+   "level": "diploma",
+   "branches": [
+    "me"
+   ],
+   "semester": 5,
+   "title": "Product Design and Development",
+   "papers": [
+    {
+     "id": "k315367_s26",
+     "title": "Product Design and Development · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k315367-summer-2026.pdf",
+     "size": "189 KB"
+    },
+    {
+     "id": "k315367_w25",
+     "title": "Product Design and Development · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k315367-winter-2025.pdf",
+     "size": "189 KB"
+    }
+   ]
+  },
+  {
+   "id": "k315371",
+   "level": "diploma",
+   "branches": [
+    "me"
+   ],
+   "semester": 5,
+   "title": "Power Engineering",
+   "papers": [
+    {
+     "id": "k315371_s26",
+     "title": "Power Engineering · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k315371-summer-2026.pdf",
+     "size": "192 KB"
+    },
+    {
+     "id": "k315371_w25",
+     "title": "Power Engineering · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k315371-winter-2025.pdf",
+     "size": "197 KB"
+    }
+   ]
+  },
+  {
+   "id": "k315372",
+   "level": "diploma",
+   "branches": [
+    "me"
+   ],
+   "semester": 5,
+   "title": "Automobile Engineering",
+   "papers": [
+    {
+     "id": "k315372_s26",
+     "title": "Automobile Engineering · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k315372-summer-2026.pdf",
+     "size": "184 KB"
+    },
+    {
+     "id": "k315372_w25",
+     "title": "Automobile Engineering · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k315372-winter-2025.pdf",
+     "size": "185 KB"
+    }
+   ]
+  },
+  {
+   "id": "k315375",
+   "level": "diploma",
+   "branches": [
+    "ae"
+   ],
+   "semester": 5,
+   "title": "Transport Management and Motor Vehicle Act",
+   "papers": [
+    {
+     "id": "k315375_s26",
+     "title": "Transport Management and Motor Vehicle Act · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k315375-summer-2026.pdf",
+     "size": "190 KB"
+    },
+    {
+     "id": "k315375_w25",
+     "title": "Transport Management and Motor Vehicle Act · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k315375-winter-2025.pdf",
+     "size": "190 KB"
+    }
+   ]
+  },
+  {
+   "id": "k315376",
+   "level": "diploma",
+   "branches": [
+    "ae"
+   ],
+   "semester": 5,
+   "title": "Advances in Automotive Technologies",
+   "papers": [
+    {
+     "id": "k315376_s26",
+     "title": "Advances in Automotive Technologies · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k315376-summer-2026.pdf",
+     "size": "187 KB"
+    },
+    {
+     "id": "k315376_w25",
+     "title": "Advances in Automotive Technologies · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k315376-winter-2025.pdf",
+     "size": "188 KB"
+    }
+   ]
+  },
+  {
+   "id": "k315377",
+   "level": "diploma",
+   "branches": [
+    "ae"
+   ],
+   "semester": 5,
+   "title": "Automobile Body Engineering and Safety",
+   "papers": [
+    {
+     "id": "k315377_s26",
+     "title": "Automobile Body Engineering and Safety · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k315377-summer-2026.pdf",
+     "size": "186 KB"
+    },
+    {
+     "id": "k315377_w25",
+     "title": "Automobile Body Engineering and Safety · Winter 2025",
+     "year": 2025,
+     "scheme": "K-Scheme",
+     "file": "k315377-winter-2025.pdf",
+     "size": "185 KB"
+    }
+   ]
+  },
+  {
+   "id": "k316307",
+   "level": "diploma",
+   "branches": [
+    "ce"
+   ],
+   "semester": 6,
+   "title": "Contracts and Billing",
+   "papers": [
+    {
+     "id": "k316307_s26",
+     "title": "Contracts and Billing · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k316307-summer-2026.pdf",
+     "size": "191 KB"
+    }
+   ]
+  },
+  {
+   "id": "k316308",
+   "level": "diploma",
+   "branches": [
+    "ce"
+   ],
+   "semester": 6,
+   "title": "Design of RCC and Steel Structures",
+   "papers": [
+    {
+     "id": "k316308_s26",
+     "title": "Design of RCC and Steel Structures · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k316308-summer-2026.pdf",
+     "size": "193 KB"
+    }
+   ]
+  },
+  {
+   "id": "k316309",
+   "level": "diploma",
+   "branches": [
+    "ce"
+   ],
+   "semester": 6,
+   "title": "Maintenance and Repairs of Structures",
+   "papers": [
+    {
+     "id": "k316309_s26",
+     "title": "Maintenance and Repairs of Structures · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k316309-summer-2026.pdf",
+     "size": "187 KB"
+    }
+   ]
+  },
+  {
+   "id": "k316310",
+   "level": "diploma",
+   "branches": [
+    "ce"
+   ],
+   "semester": 6,
+   "title": "Building Services",
+   "papers": [
+    {
+     "id": "k316310_s26",
+     "title": "Building Services · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k316310-summer-2026.pdf",
+     "size": "186 KB"
+    }
+   ]
+  },
+  {
+   "id": "k316314",
+   "level": "diploma",
+   "branches": [
+    "cs"
+   ],
+   "semester": 6,
+   "title": "Software Testing",
+   "papers": [
+    {
+     "id": "k316314_s26",
+     "title": "Software Testing · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k316314-summer-2026.pdf",
+     "size": "184 KB"
+    }
+   ]
+  },
+  {
+   "id": "k316315",
+   "level": "diploma",
+   "branches": [
+    "cs",
+    "it"
+   ],
+   "semester": 6,
+   "title": "Digital Forensic and Hacking Techniques",
+   "papers": [
+    {
+     "id": "k316315_s26",
+     "title": "Digital Forensic and Hacking Techniques · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k316315-summer-2026.pdf",
+     "size": "185 KB"
+    }
+   ]
+  },
+  {
+   "id": "k316318",
+   "level": "diploma",
+   "branches": [
+    "aiml"
+   ],
+   "semester": 6,
+   "title": "Big Data Analytics",
+   "papers": [
+    {
+     "id": "k316318_s26",
+     "title": "Big Data Analytics · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k316318-summer-2026.pdf",
+     "size": "185 KB"
+    }
+   ]
+  },
+  {
+   "id": "k316319",
+   "level": "diploma",
+   "branches": [
+    "aiml"
+   ],
+   "semester": 6,
+   "title": "Principles of Image Processing",
+   "papers": [
+    {
+     "id": "k316319_s26",
+     "title": "Principles of Image Processing · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k316319-summer-2026.pdf",
+     "size": "188 KB"
+    }
+   ]
+  },
+  {
+   "id": "k316320",
+   "level": "diploma",
+   "branches": [
+    "aiml"
+   ],
+   "semester": 6,
+   "title": "Advanced Algorithm in AI & ML",
+   "papers": [
+    {
+     "id": "k316320_s26",
+     "title": "Advanced Algorithm in AI & ML · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k316320-summer-2026.pdf",
+     "size": "187 KB"
+    }
+   ]
+  },
+  {
+   "id": "k316325",
+   "level": "diploma",
+   "branches": [
+    "it"
+   ],
+   "semester": 6,
+   "title": "Wireless and Mobile Network",
+   "papers": [
+    {
+     "id": "k316325_s26",
+     "title": "Wireless and Mobile Network · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k316325-summer-2026.pdf",
+     "size": "187 KB"
+    }
+   ]
+  },
+  {
+   "id": "k316327",
+   "level": "diploma",
+   "branches": [
+    "ee"
+   ],
+   "semester": 6,
+   "title": "Energy Conservation and Audit",
+   "papers": [
+    {
+     "id": "k316327_s26",
+     "title": "Energy Conservation and Audit · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k316327-summer-2026.pdf",
+     "size": "187 KB"
+    }
+   ]
+  },
+  {
+   "id": "k316328",
+   "level": "diploma",
+   "branches": [
+    "ee"
+   ],
+   "semester": 6,
+   "title": "Maintenance of Electrical Equipments",
+   "papers": [
+    {
+     "id": "k316328_s26",
+     "title": "Maintenance of Electrical Equipments · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k316328-summer-2026.pdf",
+     "size": "188 KB"
+    }
+   ]
+  },
+  {
+   "id": "k316329",
+   "level": "diploma",
+   "branches": [
+    "ee"
+   ],
+   "semester": 6,
+   "title": "Industrial Automation",
+   "papers": [
+    {
+     "id": "k316329_s26",
+     "title": "Industrial Automation · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k316329-summer-2026.pdf",
+     "size": "186 KB"
+    }
+   ]
+  },
+  {
+   "id": "k316332",
+   "level": "diploma",
+   "branches": [
+    "ec"
+   ],
+   "semester": 6,
+   "title": "Optical Network and Satellite Communication",
+   "papers": [
+    {
+     "id": "k316332_s26",
+     "title": "Optical Network and Satellite Communication · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k316332-summer-2026.pdf",
+     "size": "351 KB"
+    }
+   ]
+  },
+  {
+   "id": "k316334",
+   "level": "diploma",
+   "branches": [
+    "ec"
+   ],
+   "semester": 6,
+   "title": "Automation & PLC",
+   "papers": [
+    {
+     "id": "k316334_s26",
+     "title": "Automation & PLC · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k316334-summer-2026.pdf",
+     "size": "254 KB"
+    }
+   ]
+  },
+  {
+   "id": "k316338",
+   "level": "diploma",
+   "branches": [
+    "ec"
+   ],
+   "semester": 6,
+   "title": "Computer Network & Data Communication",
+   "papers": [
+    {
+     "id": "k316338_s26",
+     "title": "Computer Network & Data Communication · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k316338-summer-2026.pdf",
+     "size": "192 KB"
+    }
+   ]
+  },
+  {
+   "id": "k316346",
+   "level": "diploma",
+   "branches": [
+    "ae"
+   ],
+   "semester": 6,
+   "title": "Automobile Component Design",
+   "papers": [
+    {
+     "id": "k316346_s26",
+     "title": "Automobile Component Design · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k316346-summer-2026.pdf",
+     "size": "190 KB"
+    }
+   ]
+  },
+  {
+   "id": "k316347",
+   "level": "diploma",
+   "branches": [
+    "ae"
+   ],
+   "semester": 6,
+   "title": "Automobile Hydraulic and Pneumatic Control Systems",
+   "papers": [
+    {
+     "id": "k316347_s26",
+     "title": "Automobile Hydraulic and Pneumatic Control Systems · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k316347-summer-2026.pdf",
+     "size": "323 KB"
+    }
+   ]
+  },
+  {
+   "id": "k316348",
+   "level": "diploma",
+   "branches": [
+    "ae"
+   ],
+   "semester": 6,
+   "title": "Alternative Fuels for Automobiles",
+   "papers": [
+    {
+     "id": "k316348_s26",
+     "title": "Alternative Fuels for Automobiles · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k316348-summer-2026.pdf",
+     "size": "185 KB"
+    }
+   ]
+  },
+  {
+   "id": "k316357",
+   "level": "diploma",
+   "branches": [
+    "me"
+   ],
+   "semester": 6,
+   "title": "Design of Machine Elements",
+   "papers": [
+    {
+     "id": "k316357_s26",
+     "title": "Design of Machine Elements · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k316357-summer-2026.pdf",
+     "size": "397 KB"
+    }
+   ]
+  },
+  {
+   "id": "k316359",
+   "level": "diploma",
+   "branches": [
+    "me"
+   ],
+   "semester": 6,
+   "title": "Computer Integrated Manufacturing Systems",
+   "papers": [
+    {
+     "id": "k316359_s26",
+     "title": "Computer Integrated Manufacturing Systems · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k316359-summer-2026.pdf",
+     "size": "188 KB"
+    }
+   ]
+  },
+  {
+   "id": "k316362",
+   "level": "diploma",
+   "branches": [
+    "me"
+   ],
+   "semester": 6,
+   "title": "Industrial Engineering and Quality Control",
+   "papers": [
+    {
+     "id": "k316362_s26",
+     "title": "Industrial Engineering and Quality Control · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k316362-summer-2026.pdf",
+     "size": "201 KB"
+    }
+   ]
+  },
+  {
+   "id": "k316363",
+   "level": "diploma",
+   "branches": [
+    "me"
+   ],
+   "semester": 6,
+   "title": "Industrial Hydraulics and Pneumatics",
+   "papers": [
+    {
+     "id": "k316363_s26",
+     "title": "Industrial Hydraulics and Pneumatics · Summer 2026",
+     "year": 2026,
+     "scheme": "K-Scheme",
+     "file": "k316363-summer-2026.pdf",
+     "size": "185 KB"
     }
    ]
   }
