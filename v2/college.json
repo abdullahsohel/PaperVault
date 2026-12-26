@@ -1,5 +1,5 @@
 {
- "revision": 6,
+ "revision": 7,
  "subjects": [
   {
    "id": "aiml_sem5_stat",
@@ -2113,6 +2113,1036 @@
      "scheme": "REV-2019 'C'",
      "file": "cs-sem8-sma-dec-2023.pdf",
      "size": "183 KB"
+    }
+   ]
+  },
+  {
+   "id": "ec_sem3_edc",
+   "level": "degree",
+   "branch": "ec",
+   "semester": 3,
+   "title": "Electronic Devices & Circuits",
+   "papers": [
+    {
+     "id": "ec_s3_edc_dec25",
+     "title": "Electronic Devices & Circuits · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem3-edc-dec-2025.pdf",
+     "size": "537 KB"
+    },
+    {
+     "id": "ec_s3_edc_may25",
+     "title": "Electronic Devices & Circuits · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem3-edc-may-2025.pdf",
+     "size": "444 KB"
+    },
+    {
+     "id": "ec_s3_edc_dec24",
+     "title": "Electronic Devices & Circuits · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem3-edc-dec-2024.pdf",
+     "size": "568 KB"
+    },
+    {
+     "id": "ec_s3_edc_may24",
+     "title": "Electronic Devices & Circuits · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem3-edc-may-2024.pdf",
+     "size": "565 KB"
+    },
+    {
+     "id": "ec_s3_edc_dec23",
+     "title": "Electronic Devices & Circuits · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem3-edc-dec-2023.pdf",
+     "size": "736 KB"
+    },
+    {
+     "id": "ec_s3_edc_may23",
+     "title": "Electronic Devices & Circuits · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem3-edc-may-2023.pdf",
+     "size": "559 KB"
+    },
+    {
+     "id": "ec_s3_edc_dec22",
+     "title": "Electronic Devices & Circuits · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem3-edc-dec-2022.pdf",
+     "size": "697 KB"
+    },
+    {
+     "id": "ec_s3_edc_may22",
+     "title": "Electronic Devices & Circuits · May 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem3-edc-may-2022.pdf",
+     "size": "675 KB"
+    }
+   ]
+  },
+  {
+   "id": "ec_sem3_dsd",
+   "level": "degree",
+   "branch": "ec",
+   "semester": 3,
+   "title": "Digital System Design",
+   "papers": [
+    {
+     "id": "ec_s3_dsd_may26",
+     "title": "Digital System Design · May 2026",
+     "year": 2026,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem3-dsd-may-2026.pdf",
+     "size": "189 KB"
+    },
+    {
+     "id": "ec_s3_dsd_dec25",
+     "title": "Digital System Design · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem3-dsd-dec-2025.pdf",
+     "size": "191 KB"
+    },
+    {
+     "id": "ec_s3_dsd_may25",
+     "title": "Digital System Design · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem3-dsd-may-2025.pdf",
+     "size": "191 KB"
+    },
+    {
+     "id": "ec_s3_dsd_dec24",
+     "title": "Digital System Design · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem3-dsd-dec-2024.pdf",
+     "size": "190 KB"
+    },
+    {
+     "id": "ec_s3_dsd_may24",
+     "title": "Digital System Design · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem3-dsd-may-2024.pdf",
+     "size": "190 KB"
+    },
+    {
+     "id": "ec_s3_dsd_dec23",
+     "title": "Digital System Design · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem3-dsd-dec-2023.pdf",
+     "size": "189 KB"
+    },
+    {
+     "id": "ec_s3_dsd_may23",
+     "title": "Digital System Design · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem3-dsd-may-2023.pdf",
+     "size": "192 KB"
+    },
+    {
+     "id": "ec_s3_dsd_dec22",
+     "title": "Digital System Design · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem3-dsd-dec-2022.pdf",
+     "size": "191 KB"
+    },
+    {
+     "id": "ec_s3_dsd_may22",
+     "title": "Digital System Design · May 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem3-dsd-may-2022.pdf",
+     "size": "222 KB"
+    }
+   ]
+  },
+  {
+   "id": "ec_sem3_nt",
+   "level": "degree",
+   "branch": "ec",
+   "semester": 3,
+   "title": "Network Theory",
+   "papers": [
+    {
+     "id": "ec_s3_nt_may26",
+     "title": "Network Theory · May 2026",
+     "year": 2026,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem3-nt-may-2026.pdf",
+     "size": "568 KB"
+    },
+    {
+     "id": "ec_s3_nt_dec25",
+     "title": "Network Theory · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem3-nt-dec-2025.pdf",
+     "size": "546 KB"
+    },
+    {
+     "id": "ec_s3_nt_may25",
+     "title": "Network Theory · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem3-nt-may-2025.pdf",
+     "size": "376 KB"
+    },
+    {
+     "id": "ec_s3_nt_dec24",
+     "title": "Network Theory · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem3-nt-dec-2024.pdf",
+     "size": "519 KB"
+    },
+    {
+     "id": "ec_s3_nt_dec23",
+     "title": "Network Theory · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem3-nt-dec-2023.pdf",
+     "size": "762 KB"
+    },
+    {
+     "id": "ec_s3_nt_may23",
+     "title": "Network Theory · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem3-nt-may-2023.pdf",
+     "size": "770 KB"
+    },
+    {
+     "id": "ec_s3_nt_dec22",
+     "title": "Network Theory · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem3-nt-dec-2022.pdf",
+     "size": "607 KB"
+    }
+   ]
+  },
+  {
+   "id": "ec_sem3_eics",
+   "level": "degree",
+   "branch": "ec",
+   "semester": 3,
+   "title": "Electronic Instrumentation & Control Systems",
+   "papers": [
+    {
+     "id": "ec_s3_eics_may26",
+     "title": "Electronic Instrumentation & Control Systems · May 2026",
+     "year": 2026,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem3-eics-may-2026.pdf",
+     "size": "189 KB"
+    },
+    {
+     "id": "ec_s3_eics_dec25",
+     "title": "Electronic Instrumentation & Control Systems · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem3-eics-dec-2025.pdf",
+     "size": "299 KB"
+    },
+    {
+     "id": "ec_s3_eics_dec24",
+     "title": "Electronic Instrumentation & Control Systems · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem3-eics-dec-2024.pdf",
+     "size": "188 KB"
+    },
+    {
+     "id": "ec_s3_eics_may24",
+     "title": "Electronic Instrumentation & Control Systems · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem3-eics-may-2024.pdf",
+     "size": "190 KB"
+    },
+    {
+     "id": "ec_s3_eics_dec23",
+     "title": "Electronic Instrumentation & Control Systems · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem3-eics-dec-2023.pdf",
+     "size": "464 KB"
+    },
+    {
+     "id": "ec_s3_eics_may23",
+     "title": "Electronic Instrumentation & Control Systems · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem3-eics-may-2023.pdf",
+     "size": "253 KB"
+    },
+    {
+     "id": "ec_s3_eics_dec22",
+     "title": "Electronic Instrumentation & Control Systems · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem3-eics-dec-2022.pdf",
+     "size": "292 KB"
+    },
+    {
+     "id": "ec_s3_eics_may22",
+     "title": "Electronic Instrumentation & Control Systems · May 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem3-eics-may-2022.pdf",
+     "size": "251 KB"
+    }
+   ]
+  },
+  {
+   "id": "ec_sem4_mc",
+   "level": "degree",
+   "branch": "ec",
+   "semester": 4,
+   "title": "Microcontrollers",
+   "papers": [
+    {
+     "id": "ec_s4_mc_dec25",
+     "title": "Microcontrollers · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem4-mc-dec-2025.pdf",
+     "size": "185 KB"
+    },
+    {
+     "id": "ec_s4_mc_may25",
+     "title": "Microcontrollers · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem4-mc-may-2025.pdf",
+     "size": "188 KB"
+    },
+    {
+     "id": "ec_s4_mc_dec24",
+     "title": "Microcontrollers · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem4-mc-dec-2024.pdf",
+     "size": "188 KB"
+    },
+    {
+     "id": "ec_s4_mc_may24",
+     "title": "Microcontrollers · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem4-mc-may-2024.pdf",
+     "size": "186 KB"
+    },
+    {
+     "id": "ec_s4_mc_dec23",
+     "title": "Microcontrollers · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem4-mc-dec-2023.pdf",
+     "size": "188 KB"
+    },
+    {
+     "id": "ec_s4_mc_may23",
+     "title": "Microcontrollers · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem4-mc-may-2023.pdf",
+     "size": "190 KB"
+    },
+    {
+     "id": "ec_s4_mc_dec22",
+     "title": "Microcontrollers · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem4-mc-dec-2022.pdf",
+     "size": "186 KB"
+    },
+    {
+     "id": "ec_s4_mc_may22",
+     "title": "Microcontrollers · May 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem4-mc-may-2022.pdf",
+     "size": "192 KB"
+    }
+   ]
+  },
+  {
+   "id": "ec_sem4_lic",
+   "level": "degree",
+   "branch": "ec",
+   "semester": 4,
+   "title": "Linear Integrated Circuits",
+   "papers": [
+    {
+     "id": "ec_s4_lic_dec25",
+     "title": "Linear Integrated Circuits · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem4-lic-dec-2025.pdf",
+     "size": "188 KB"
+    },
+    {
+     "id": "ec_s4_lic_may25",
+     "title": "Linear Integrated Circuits · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem4-lic-may-2025.pdf",
+     "size": "189 KB"
+    },
+    {
+     "id": "ec_s4_lic_dec24",
+     "title": "Linear Integrated Circuits · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem4-lic-dec-2024.pdf",
+     "size": "189 KB"
+    },
+    {
+     "id": "ec_s4_lic_may24",
+     "title": "Linear Integrated Circuits · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem4-lic-may-2024.pdf",
+     "size": "192 KB"
+    },
+    {
+     "id": "ec_s4_lic_dec23",
+     "title": "Linear Integrated Circuits · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem4-lic-dec-2023.pdf",
+     "size": "190 KB"
+    },
+    {
+     "id": "ec_s4_lic_dec22",
+     "title": "Linear Integrated Circuits · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem4-lic-dec-2022.pdf",
+     "size": "189 KB"
+    },
+    {
+     "id": "ec_s4_lic_may22",
+     "title": "Linear Integrated Circuits · May 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem4-lic-may-2022.pdf",
+     "size": "293 KB"
+    }
+   ]
+  },
+  {
+   "id": "ec_sem4_ss",
+   "level": "degree",
+   "branch": "ec",
+   "semester": 4,
+   "title": "Signals & Systems",
+   "papers": [
+    {
+     "id": "ec_s4_ss_dec25",
+     "title": "Signals & Systems · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem4-ss-dec-2025.pdf",
+     "size": "279 KB"
+    },
+    {
+     "id": "ec_s4_ss_may25",
+     "title": "Signals & Systems · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem4-ss-may-2025.pdf",
+     "size": "200 KB"
+    },
+    {
+     "id": "ec_s4_ss_dec24",
+     "title": "Signals & Systems · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem4-ss-dec-2024.pdf",
+     "size": "225 KB"
+    },
+    {
+     "id": "ec_s4_ss_may24",
+     "title": "Signals & Systems · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem4-ss-may-2024.pdf",
+     "size": "189 KB"
+    },
+    {
+     "id": "ec_s4_ss_dec23",
+     "title": "Signals & Systems · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem4-ss-dec-2023.pdf",
+     "size": "203 KB"
+    },
+    {
+     "id": "ec_s4_ss_may23",
+     "title": "Signals & Systems · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem4-ss-may-2023.pdf",
+     "size": "191 KB"
+    },
+    {
+     "id": "ec_s4_ss_dec22",
+     "title": "Signals & Systems · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem4-ss-dec-2022.pdf",
+     "size": "243 KB"
+    },
+    {
+     "id": "ec_s4_ss_may22",
+     "title": "Signals & Systems · May 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem4-ss-may-2022.pdf",
+     "size": "217 KB"
+    }
+   ]
+  },
+  {
+   "id": "ec_sem4_pce",
+   "level": "degree",
+   "branch": "ec",
+   "semester": 4,
+   "title": "Principles of Communication Engineering",
+   "papers": [
+    {
+     "id": "ec_s4_pce_dec25",
+     "title": "Principles of Communication Engineering · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem4-pce-dec-2025.pdf",
+     "size": "188 KB"
+    },
+    {
+     "id": "ec_s4_pce_may25",
+     "title": "Principles of Communication Engineering · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem4-pce-may-2025.pdf",
+     "size": "185 KB"
+    },
+    {
+     "id": "ec_s4_pce_dec24",
+     "title": "Principles of Communication Engineering · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem4-pce-dec-2024.pdf",
+     "size": "214 KB"
+    },
+    {
+     "id": "ec_s4_pce_may24",
+     "title": "Principles of Communication Engineering · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem4-pce-may-2024.pdf",
+     "size": "223 KB"
+    },
+    {
+     "id": "ec_s4_pce_dec23",
+     "title": "Principles of Communication Engineering · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem4-pce-dec-2023.pdf",
+     "size": "185 KB"
+    },
+    {
+     "id": "ec_s4_pce_may23",
+     "title": "Principles of Communication Engineering · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem4-pce-may-2023.pdf",
+     "size": "187 KB"
+    },
+    {
+     "id": "ec_s4_pce_dec22",
+     "title": "Principles of Communication Engineering · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem4-pce-dec-2022.pdf",
+     "size": "185 KB"
+    },
+    {
+     "id": "ec_s4_pce_may22",
+     "title": "Principles of Communication Engineering · May 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem4-pce-may-2022.pdf",
+     "size": "192 KB"
+    }
+   ]
+  },
+  {
+   "id": "ec_sem5_dc",
+   "level": "degree",
+   "branch": "ec",
+   "semester": 5,
+   "title": "Digital Communication",
+   "papers": [
+    {
+     "id": "ec_s5_dc_may26",
+     "title": "Digital Communication · May 2026",
+     "year": 2026,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem5-dc-may-2026.pdf",
+     "size": "188 KB"
+    },
+    {
+     "id": "ec_s5_dc_dec25",
+     "title": "Digital Communication · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem5-dc-dec-2025.pdf",
+     "size": "191 KB"
+    },
+    {
+     "id": "ec_s5_dc_may25",
+     "title": "Digital Communication · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem5-dc-may-2025.pdf",
+     "size": "187 KB"
+    },
+    {
+     "id": "ec_s5_dc_dec24",
+     "title": "Digital Communication · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem5-dc-dec-2024.pdf",
+     "size": "191 KB"
+    },
+    {
+     "id": "ec_s5_dc_may24",
+     "title": "Digital Communication · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem5-dc-may-2024.pdf",
+     "size": "191 KB"
+    },
+    {
+     "id": "ec_s5_dc_dec23",
+     "title": "Digital Communication · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem5-dc-dec-2023.pdf",
+     "size": "194 KB"
+    },
+    {
+     "id": "ec_s5_dc_may23",
+     "title": "Digital Communication · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem5-dc-may-2023.pdf",
+     "size": "187 KB"
+    },
+    {
+     "id": "ec_s5_dc_dec22",
+     "title": "Digital Communication · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem5-dc-dec-2022.pdf",
+     "size": "190 KB"
+    },
+    {
+     "id": "ec_s5_dc_may22",
+     "title": "Digital Communication · May 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem5-dc-may-2022.pdf",
+     "size": "197 KB"
+    }
+   ]
+  },
+  {
+   "id": "ec_sem5_dtsp",
+   "level": "degree",
+   "branch": "ec",
+   "semester": 5,
+   "title": "Discrete Time Signal Processing",
+   "papers": [
+    {
+     "id": "ec_s5_dtsp_may26",
+     "title": "Discrete Time Signal Processing · May 2026",
+     "year": 2026,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem5-dtsp-may-2026.pdf",
+     "size": "191 KB"
+    },
+    {
+     "id": "ec_s5_dtsp_dec25",
+     "title": "Discrete Time Signal Processing · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem5-dtsp-dec-2025.pdf",
+     "size": "195 KB"
+    },
+    {
+     "id": "ec_s5_dtsp_may25",
+     "title": "Discrete Time Signal Processing · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem5-dtsp-may-2025.pdf",
+     "size": "208 KB"
+    },
+    {
+     "id": "ec_s5_dtsp_dec24",
+     "title": "Discrete Time Signal Processing · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem5-dtsp-dec-2024.pdf",
+     "size": "227 KB"
+    },
+    {
+     "id": "ec_s5_dtsp_may24",
+     "title": "Discrete Time Signal Processing · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem5-dtsp-may-2024.pdf",
+     "size": "195 KB"
+    },
+    {
+     "id": "ec_s5_dtsp_dec23",
+     "title": "Discrete Time Signal Processing · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem5-dtsp-dec-2023.pdf",
+     "size": "203 KB"
+    },
+    {
+     "id": "ec_s5_dtsp_may23",
+     "title": "Discrete Time Signal Processing · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem5-dtsp-may-2023.pdf",
+     "size": "230 KB"
+    },
+    {
+     "id": "ec_s5_dtsp_dec22",
+     "title": "Discrete Time Signal Processing · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem5-dtsp-dec-2022.pdf",
+     "size": "193 KB"
+    }
+   ]
+  },
+  {
+   "id": "ec_sem5_dvlsi",
+   "level": "degree",
+   "branch": "ec",
+   "semester": 5,
+   "title": "Digital VLSI",
+   "papers": [
+    {
+     "id": "ec_s5_dvlsi_may26",
+     "title": "Digital VLSI · May 2026",
+     "year": 2026,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem5-dvlsi-may-2026.pdf",
+     "size": "190 KB"
+    },
+    {
+     "id": "ec_s5_dvlsi_dec25",
+     "title": "Digital VLSI · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem5-dvlsi-dec-2025.pdf",
+     "size": "201 KB"
+    },
+    {
+     "id": "ec_s5_dvlsi_may25",
+     "title": "Digital VLSI · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem5-dvlsi-may-2025.pdf",
+     "size": "202 KB"
+    },
+    {
+     "id": "ec_s5_dvlsi_dec24",
+     "title": "Digital VLSI · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem5-dvlsi-dec-2024.pdf",
+     "size": "205 KB"
+    },
+    {
+     "id": "ec_s5_dvlsi_may24",
+     "title": "Digital VLSI · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem5-dvlsi-may-2024.pdf",
+     "size": "206 KB"
+    },
+    {
+     "id": "ec_s5_dvlsi_dec23",
+     "title": "Digital VLSI · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem5-dvlsi-dec-2023.pdf",
+     "size": "195 KB"
+    },
+    {
+     "id": "ec_s5_dvlsi_may23",
+     "title": "Digital VLSI · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem5-dvlsi-may-2023.pdf",
+     "size": "200 KB"
+    },
+    {
+     "id": "ec_s5_dvlsi_dec22",
+     "title": "Digital VLSI · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem5-dvlsi-dec-2022.pdf",
+     "size": "206 KB"
+    }
+   ]
+  },
+  {
+   "id": "ec_sem5_rsa",
+   "level": "degree",
+   "branch": "ec",
+   "semester": 5,
+   "title": "Random Signal Analysis",
+   "papers": [
+    {
+     "id": "ec_s5_rsa_may26",
+     "title": "Random Signal Analysis · May 2026",
+     "year": 2026,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem5-rsa-may-2026.pdf",
+     "size": "196 KB"
+    },
+    {
+     "id": "ec_s5_rsa_dec25",
+     "title": "Random Signal Analysis · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem5-rsa-dec-2025.pdf",
+     "size": "201 KB"
+    },
+    {
+     "id": "ec_s5_rsa_may25",
+     "title": "Random Signal Analysis · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem5-rsa-may-2025.pdf",
+     "size": "201 KB"
+    },
+    {
+     "id": "ec_s5_rsa_dec24",
+     "title": "Random Signal Analysis · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem5-rsa-dec-2024.pdf",
+     "size": "192 KB"
+    },
+    {
+     "id": "ec_s5_rsa_may24",
+     "title": "Random Signal Analysis · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem5-rsa-may-2024.pdf",
+     "size": "200 KB"
+    },
+    {
+     "id": "ec_s5_rsa_dec23",
+     "title": "Random Signal Analysis · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem5-rsa-dec-2023.pdf",
+     "size": "192 KB"
+    },
+    {
+     "id": "ec_s5_rsa_may23",
+     "title": "Random Signal Analysis · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem5-rsa-may-2023.pdf",
+     "size": "193 KB"
+    },
+    {
+     "id": "ec_s5_rsa_dec22",
+     "title": "Random Signal Analysis · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem5-rsa-dec-2022.pdf",
+     "size": "217 KB"
+    }
+   ]
+  },
+  {
+   "id": "ec_sem5_dcc",
+   "level": "degree",
+   "branch": "ec",
+   "semester": 5,
+   "title": "Data Compression & Cryptography",
+   "papers": [
+    {
+     "id": "ec_s5_dcc_may26",
+     "title": "Data Compression & Cryptography · May 2026",
+     "year": 2026,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem5-dcc-may-2026.pdf",
+     "size": "188 KB"
+    },
+    {
+     "id": "ec_s5_dcc_dec25",
+     "title": "Data Compression & Cryptography · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem5-dcc-dec-2025.pdf",
+     "size": "190 KB"
+    },
+    {
+     "id": "ec_s5_dcc_may25",
+     "title": "Data Compression & Cryptography · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem5-dcc-may-2025.pdf",
+     "size": "191 KB"
+    },
+    {
+     "id": "ec_s5_dcc_dec24",
+     "title": "Data Compression & Cryptography · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem5-dcc-dec-2024.pdf",
+     "size": "190 KB"
+    },
+    {
+     "id": "ec_s5_dcc_may24",
+     "title": "Data Compression & Cryptography · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem5-dcc-may-2024.pdf",
+     "size": "192 KB"
+    },
+    {
+     "id": "ec_s5_dcc_may23",
+     "title": "Data Compression & Cryptography · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem5-dcc-may-2023.pdf",
+     "size": "189 KB"
+    },
+    {
+     "id": "ec_s5_dcc_dec22",
+     "title": "Data Compression & Cryptography · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem5-dcc-dec-2022.pdf",
+     "size": "188 KB"
+    },
+    {
+     "id": "ec_s5_dcc_may22",
+     "title": "Data Compression & Cryptography · May 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem5-dcc-may-2022.pdf",
+     "size": "197 KB"
+    }
+   ]
+  },
+  {
+   "id": "ec_sem5_itis",
+   "level": "degree",
+   "branch": "ec",
+   "semester": 5,
+   "title": "IT Infrastructure & Security",
+   "papers": [
+    {
+     "id": "ec_s5_itis_may26",
+     "title": "IT Infrastructure & Security · May 2026",
+     "year": 2026,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem5-itis-may-2026.pdf",
+     "size": "183 KB"
+    },
+    {
+     "id": "ec_s5_itis_dec25",
+     "title": "IT Infrastructure & Security · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem5-itis-dec-2025.pdf",
+     "size": "186 KB"
+    },
+    {
+     "id": "ec_s5_itis_may25",
+     "title": "IT Infrastructure & Security · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem5-itis-may-2025.pdf",
+     "size": "184 KB"
+    },
+    {
+     "id": "ec_s5_itis_dec24",
+     "title": "IT Infrastructure & Security · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem5-itis-dec-2024.pdf",
+     "size": "187 KB"
+    },
+    {
+     "id": "ec_s5_itis_may24",
+     "title": "IT Infrastructure & Security · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem5-itis-may-2024.pdf",
+     "size": "185 KB"
+    },
+    {
+     "id": "ec_s5_itis_dec23",
+     "title": "IT Infrastructure & Security · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem5-itis-dec-2023.pdf",
+     "size": "185 KB"
+    },
+    {
+     "id": "ec_s5_itis_may23",
+     "title": "IT Infrastructure & Security · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem5-itis-may-2023.pdf",
+     "size": "184 KB"
+    },
+    {
+     "id": "ec_s5_itis_dec22",
+     "title": "IT Infrastructure & Security · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem5-itis-dec-2022.pdf",
+     "size": "187 KB"
+    },
+    {
+     "id": "ec_s5_itis_may22",
+     "title": "IT Infrastructure & Security · May 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem5-itis-may-2022.pdf",
+     "size": "191 KB"
     }
    ]
   },
@@ -4556,6 +5586,90 @@
    ]
   },
   {
+   "id": "ec_sem3_em3",
+   "level": "degree",
+   "branches": [
+    "ec",
+    "ee"
+   ],
+   "semester": 3,
+   "title": "Engineering Mathematics 3",
+   "papers": [
+    {
+     "id": "ec_s3_em3_may26",
+     "title": "Engineering Mathematics 3 · May 2026",
+     "year": 2026,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem3-em3-may-2026.pdf",
+     "size": "234 KB"
+    },
+    {
+     "id": "ec_s3_em3_dec25",
+     "title": "Engineering Mathematics 3 · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem3-em3-dec-2025.pdf",
+     "size": "239 KB"
+    },
+    {
+     "id": "ec_s3_em3_may25",
+     "title": "Engineering Mathematics 3 · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem3-em3-may-2025.pdf",
+     "size": "234 KB"
+    },
+    {
+     "id": "ec_s3_em3_dec24",
+     "title": "Engineering Mathematics 3 · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem3-em3-dec-2024.pdf",
+     "size": "238 KB"
+    },
+    {
+     "id": "ec_s3_em3_may24",
+     "title": "Engineering Mathematics 3 · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem3-em3-may-2024.pdf",
+     "size": "232 KB"
+    },
+    {
+     "id": "ec_s3_em3_dec23",
+     "title": "Engineering Mathematics 3 · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem3-em3-dec-2023.pdf",
+     "size": "242 KB"
+    },
+    {
+     "id": "ec_s3_em3_may23",
+     "title": "Engineering Mathematics 3 · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem3-em3-may-2023.pdf",
+     "size": "246 KB"
+    },
+    {
+     "id": "ec_s3_em3_dec22",
+     "title": "Engineering Mathematics 3 · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem3-em3-dec-2022.pdf",
+     "size": "236 KB"
+    },
+    {
+     "id": "ec_s3_em3_may22",
+     "title": "Engineering Mathematics 3 · May 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem3-em3-may-2022.pdf",
+     "size": "265 KB"
+    }
+   ]
+  },
+  {
    "id": "cs_sem4_em4",
    "level": "degree",
    "semester": 4,
@@ -4629,6 +5743,73 @@
    "branches": [
     "cs",
     "it"
+   ]
+  },
+  {
+   "id": "ec_sem4_em4",
+   "level": "degree",
+   "branches": [
+    "ec"
+   ],
+   "semester": 4,
+   "title": "Engineering Mathematics 4",
+   "papers": [
+    {
+     "id": "ec_s4_em4_dec25",
+     "title": "Engineering Mathematics 4 · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem4-em4-dec-2025.pdf",
+     "size": "229 KB"
+    },
+    {
+     "id": "ec_s4_em4_may25",
+     "title": "Engineering Mathematics 4 · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem4-em4-may-2025.pdf",
+     "size": "206 KB"
+    },
+    {
+     "id": "ec_s4_em4_dec24",
+     "title": "Engineering Mathematics 4 · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem4-em4-dec-2024.pdf",
+     "size": "228 KB"
+    },
+    {
+     "id": "ec_s4_em4_may24",
+     "title": "Engineering Mathematics 4 · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem4-em4-may-2024.pdf",
+     "size": "229 KB"
+    },
+    {
+     "id": "ec_s4_em4_dec23",
+     "title": "Engineering Mathematics 4 · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem4-em4-dec-2023.pdf",
+     "size": "228 KB"
+    },
+    {
+     "id": "ec_s4_em4_may23",
+     "title": "Engineering Mathematics 4 · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem4-em4-may-2023.pdf",
+     "size": "208 KB"
+    },
+    {
+     "id": "ec_s4_em4_may22",
+     "title": "Engineering Mathematics 4 · May 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "extc-sem4-em4-may-2022.pdf",
+     "size": "263 KB"
+    }
    ]
   },
   {
