@@ -1,5 +1,5 @@
 {
- "revision": 8,
+ "revision": 9,
  "subjects": [
   {
    "id": "aiml_sem5_stat",
@@ -4335,6 +4335,598 @@
    ]
   },
   {
+   "id": "ee_sem3_ae",
+   "level": "degree",
+   "branch": "ee",
+   "semester": 3,
+   "title": "Analog Electronics",
+   "papers": [
+    {
+     "id": "ee_s3_ae_may26",
+     "title": "Analog Electronics · May 2026",
+     "year": 2026,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem3-ae-may-2026.pdf",
+     "size": "250 KB"
+    },
+    {
+     "id": "ee_s3_ae_dec25",
+     "title": "Analog Electronics · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem3-ae-dec-2025.pdf",
+     "size": "184 KB"
+    },
+    {
+     "id": "ee_s3_ae_may25",
+     "title": "Analog Electronics · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem3-ae-may-2025.pdf",
+     "size": "297 KB"
+    },
+    {
+     "id": "ee_s3_ae_dec24",
+     "title": "Analog Electronics · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem3-ae-dec-2024.pdf",
+     "size": "254 KB"
+    },
+    {
+     "id": "ee_s3_ae_may24",
+     "title": "Analog Electronics · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem3-ae-may-2024.pdf",
+     "size": "235 KB"
+    },
+    {
+     "id": "ee_s3_ae_dec23",
+     "title": "Analog Electronics · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem3-ae-dec-2023.pdf",
+     "size": "189 KB"
+    },
+    {
+     "id": "ee_s3_ae_may23",
+     "title": "Analog Electronics · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem3-ae-may-2023.pdf",
+     "size": "228 KB"
+    },
+    {
+     "id": "ee_s3_ae_dec22",
+     "title": "Analog Electronics · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem3-ae-dec-2022.pdf",
+     "size": "341 KB"
+    },
+    {
+     "id": "ee_s3_ae_may22",
+     "title": "Analog Electronics · May 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem3-ae-may-2022.pdf",
+     "size": "194 KB"
+    }
+   ]
+  },
+  {
+   "id": "ee_sem3_eca",
+   "level": "degree",
+   "branch": "ee",
+   "semester": 3,
+   "title": "Electrical Circuit Analysis",
+   "papers": [
+    {
+     "id": "ee_s3_eca_may26",
+     "title": "Electrical Circuit Analysis · May 2026",
+     "year": 2026,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem3-eca-may-2026.pdf",
+     "size": "542 KB"
+    },
+    {
+     "id": "ee_s3_eca_dec25",
+     "title": "Electrical Circuit Analysis · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem3-eca-dec-2025.pdf",
+     "size": "467 KB"
+    },
+    {
+     "id": "ee_s3_eca_may25",
+     "title": "Electrical Circuit Analysis · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem3-eca-may-2025.pdf",
+     "size": "493 KB"
+    },
+    {
+     "id": "ee_s3_eca_dec24",
+     "title": "Electrical Circuit Analysis · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem3-eca-dec-2024.pdf",
+     "size": "642 KB"
+    },
+    {
+     "id": "ee_s3_eca_may24",
+     "title": "Electrical Circuit Analysis · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem3-eca-may-2024.pdf",
+     "size": "540 KB"
+    },
+    {
+     "id": "ee_s3_eca_dec23",
+     "title": "Electrical Circuit Analysis · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem3-eca-dec-2023.pdf",
+     "size": "465 KB"
+    },
+    {
+     "id": "ee_s3_eca_may23",
+     "title": "Electrical Circuit Analysis · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem3-eca-may-2023.pdf",
+     "size": "418 KB"
+    },
+    {
+     "id": "ee_s3_eca_dec22",
+     "title": "Electrical Circuit Analysis · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem3-eca-dec-2022.pdf",
+     "size": "703 KB"
+    }
+   ]
+  },
+  {
+   "id": "ee_sem3_femm",
+   "level": "degree",
+   "branch": "ee",
+   "semester": 3,
+   "title": "Fundamentals of Electrical Machines & Measurements",
+   "papers": [
+    {
+     "id": "ee_s3_femm_may26",
+     "title": "Fundamentals of Electrical Machines & Measurements · May 2026",
+     "year": 2026,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem3-femm-may-2026.pdf",
+     "size": "185 KB"
+    },
+    {
+     "id": "ee_s3_femm_dec25",
+     "title": "Fundamentals of Electrical Machines & Measurements · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem3-femm-dec-2025.pdf",
+     "size": "187 KB"
+    },
+    {
+     "id": "ee_s3_femm_may25",
+     "title": "Fundamentals of Electrical Machines & Measurements · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem3-femm-may-2025.pdf",
+     "size": "187 KB"
+    },
+    {
+     "id": "ee_s3_femm_dec24",
+     "title": "Fundamentals of Electrical Machines & Measurements · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem3-femm-dec-2024.pdf",
+     "size": "187 KB"
+    },
+    {
+     "id": "ee_s3_femm_may24",
+     "title": "Fundamentals of Electrical Machines & Measurements · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem3-femm-may-2024.pdf",
+     "size": "184 KB"
+    },
+    {
+     "id": "ee_s3_femm_dec23",
+     "title": "Fundamentals of Electrical Machines & Measurements · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem3-femm-dec-2023.pdf",
+     "size": "184 KB"
+    },
+    {
+     "id": "ee_s3_femm_may23",
+     "title": "Fundamentals of Electrical Machines & Measurements · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem3-femm-may-2023.pdf",
+     "size": "185 KB"
+    },
+    {
+     "id": "ee_s3_femm_dec22",
+     "title": "Fundamentals of Electrical Machines & Measurements · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem3-femm-dec-2022.pdf",
+     "size": "311 KB"
+    }
+   ]
+  },
+  {
+   "id": "ee_sem3_eps1",
+   "level": "degree",
+   "branch": "ee",
+   "semester": 3,
+   "title": "Electrical Power System 1",
+   "papers": [
+    {
+     "id": "ee_s3_eps1_may26",
+     "title": "Electrical Power System 1 · May 2026",
+     "year": 2026,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem3-eps1-may-2026.pdf",
+     "size": "189 KB"
+    },
+    {
+     "id": "ee_s3_eps1_dec25",
+     "title": "Electrical Power System 1 · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem3-eps1-dec-2025.pdf",
+     "size": "190 KB"
+    },
+    {
+     "id": "ee_s3_eps1_may25",
+     "title": "Electrical Power System 1 · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem3-eps1-may-2025.pdf",
+     "size": "248 KB"
+    },
+    {
+     "id": "ee_s3_eps1_dec24",
+     "title": "Electrical Power System 1 · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem3-eps1-dec-2024.pdf",
+     "size": "264 KB"
+    },
+    {
+     "id": "ee_s3_eps1_may24",
+     "title": "Electrical Power System 1 · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem3-eps1-may-2024.pdf",
+     "size": "183 KB"
+    },
+    {
+     "id": "ee_s3_eps1_dec23",
+     "title": "Electrical Power System 1 · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem3-eps1-dec-2023.pdf",
+     "size": "251 KB"
+    },
+    {
+     "id": "ee_s3_eps1_may23",
+     "title": "Electrical Power System 1 · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem3-eps1-may-2023.pdf",
+     "size": "182 KB"
+    },
+    {
+     "id": "ee_s3_eps1_dec22",
+     "title": "Electrical Power System 1 · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem3-eps1-dec-2022.pdf",
+     "size": "187 KB"
+    }
+   ]
+  },
+  {
+   "id": "ee_sem4_eam1",
+   "level": "degree",
+   "branch": "ee",
+   "semester": 4,
+   "title": "Electrical AC Machines 1",
+   "papers": [
+    {
+     "id": "ee_s4_eam1_dec25",
+     "title": "Electrical AC Machines 1 · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem4-eam1-dec-2025.pdf",
+     "size": "187 KB"
+    },
+    {
+     "id": "ee_s4_eam1_may25",
+     "title": "Electrical AC Machines 1 · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem4-eam1-may-2025.pdf",
+     "size": "189 KB"
+    },
+    {
+     "id": "ee_s4_eam1_dec24",
+     "title": "Electrical AC Machines 1 · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem4-eam1-dec-2024.pdf",
+     "size": "190 KB"
+    },
+    {
+     "id": "ee_s4_eam1_may24",
+     "title": "Electrical AC Machines 1 · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem4-eam1-may-2024.pdf",
+     "size": "186 KB"
+    },
+    {
+     "id": "ee_s4_eam1_dec23",
+     "title": "Electrical AC Machines 1 · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem4-eam1-dec-2023.pdf",
+     "size": "181 KB"
+    },
+    {
+     "id": "ee_s4_eam1_may23",
+     "title": "Electrical AC Machines 1 · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem4-eam1-may-2023.pdf",
+     "size": "190 KB"
+    },
+    {
+     "id": "ee_s4_eam1_dec22",
+     "title": "Electrical AC Machines 1 · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem4-eam1-dec-2022.pdf",
+     "size": "191 KB"
+    },
+    {
+     "id": "ee_s4_eam1_may22",
+     "title": "Electrical AC Machines 1 · May 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem4-eam1-may-2022.pdf",
+     "size": "188 KB"
+    }
+   ]
+  },
+  {
+   "id": "ee_sem4_de",
+   "level": "degree",
+   "branch": "ee",
+   "semester": 4,
+   "title": "Digital Electronics",
+   "papers": [
+    {
+     "id": "ee_s4_de_dec25",
+     "title": "Digital Electronics · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem4-de-dec-2025.pdf",
+     "size": "189 KB"
+    },
+    {
+     "id": "ee_s4_de_may25",
+     "title": "Digital Electronics · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem4-de-may-2025.pdf",
+     "size": "189 KB"
+    },
+    {
+     "id": "ee_s4_de_dec24",
+     "title": "Digital Electronics · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem4-de-dec-2024.pdf",
+     "size": "187 KB"
+    },
+    {
+     "id": "ee_s4_de_may24",
+     "title": "Digital Electronics · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem4-de-may-2024.pdf",
+     "size": "188 KB"
+    },
+    {
+     "id": "ee_s4_de_dec23",
+     "title": "Digital Electronics · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem4-de-dec-2023.pdf",
+     "size": "190 KB"
+    },
+    {
+     "id": "ee_s4_de_may23",
+     "title": "Digital Electronics · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem4-de-may-2023.pdf",
+     "size": "188 KB"
+    },
+    {
+     "id": "ee_s4_de_dec22",
+     "title": "Digital Electronics · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem4-de-dec-2022.pdf",
+     "size": "189 KB"
+    },
+    {
+     "id": "ee_s4_de_may22",
+     "title": "Digital Electronics · May 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem4-de-may-2022.pdf",
+     "size": "226 KB"
+    }
+   ]
+  },
+  {
+   "id": "ee_sem4_pedc",
+   "level": "degree",
+   "branch": "ee",
+   "semester": 4,
+   "title": "Power Electronic Devices & Circuits",
+   "papers": [
+    {
+     "id": "ee_s4_pedc_dec25",
+     "title": "Power Electronic Devices & Circuits · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem4-pedc-dec-2025.pdf",
+     "size": "186 KB"
+    },
+    {
+     "id": "ee_s4_pedc_may25",
+     "title": "Power Electronic Devices & Circuits · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem4-pedc-may-2025.pdf",
+     "size": "186 KB"
+    },
+    {
+     "id": "ee_s4_pedc_dec24",
+     "title": "Power Electronic Devices & Circuits · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem4-pedc-dec-2024.pdf",
+     "size": "186 KB"
+    },
+    {
+     "id": "ee_s4_pedc_may24",
+     "title": "Power Electronic Devices & Circuits · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem4-pedc-may-2024.pdf",
+     "size": "187 KB"
+    },
+    {
+     "id": "ee_s4_pedc_dec23",
+     "title": "Power Electronic Devices & Circuits · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem4-pedc-dec-2023.pdf",
+     "size": "186 KB"
+    },
+    {
+     "id": "ee_s4_pedc_may23",
+     "title": "Power Electronic Devices & Circuits · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem4-pedc-may-2023.pdf",
+     "size": "190 KB"
+    },
+    {
+     "id": "ee_s4_pedc_dec22",
+     "title": "Power Electronic Devices & Circuits · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem4-pedc-dec-2022.pdf",
+     "size": "186 KB"
+    },
+    {
+     "id": "ee_s4_pedc_may22",
+     "title": "Power Electronic Devices & Circuits · May 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem4-pedc-may-2022.pdf",
+     "size": "192 KB"
+    }
+   ]
+  },
+  {
+   "id": "ee_sem4_ehev",
+   "level": "degree",
+   "branch": "ee",
+   "semester": 4,
+   "title": "Electric & Hybrid Electric Vehicle",
+   "papers": [
+    {
+     "id": "ee_s4_ehev_dec25",
+     "title": "Electric & Hybrid Electric Vehicle · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem4-ehev-dec-2025.pdf",
+     "size": "184 KB"
+    },
+    {
+     "id": "ee_s4_ehev_may25",
+     "title": "Electric & Hybrid Electric Vehicle · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem4-ehev-may-2025.pdf",
+     "size": "186 KB"
+    },
+    {
+     "id": "ee_s4_ehev_dec24",
+     "title": "Electric & Hybrid Electric Vehicle · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem4-ehev-dec-2024.pdf",
+     "size": "184 KB"
+    },
+    {
+     "id": "ee_s4_ehev_may24",
+     "title": "Electric & Hybrid Electric Vehicle · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem4-ehev-may-2024.pdf",
+     "size": "184 KB"
+    },
+    {
+     "id": "ee_s4_ehev_dec23",
+     "title": "Electric & Hybrid Electric Vehicle · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem4-ehev-dec-2023.pdf",
+     "size": "184 KB"
+    },
+    {
+     "id": "ee_s4_ehev_may23",
+     "title": "Electric & Hybrid Electric Vehicle · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem4-ehev-may-2023.pdf",
+     "size": "186 KB"
+    },
+    {
+     "id": "ee_s4_ehev_dec22",
+     "title": "Electric & Hybrid Electric Vehicle · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem4-ehev-dec-2022.pdf",
+     "size": "184 KB"
+    },
+    {
+     "id": "ee_s4_ehev_may22",
+     "title": "Electric & Hybrid Electric Vehicle · May 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem4-ehev-may-2022.pdf",
+     "size": "195 KB"
+    }
+   ]
+  },
+  {
    "id": "it_sem3_pcpf",
    "level": "degree",
    "branch": "it",
@@ -6730,8 +7322,16 @@
      "size": "246 KB"
     },
     {
+     "id": "ee_s3_em3_dec22",
+     "title": "Engineering Mathematics 3 · Dec 2022 (Electrical)",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem3-em3-dec-2022.pdf",
+     "size": "223 KB"
+    },
+    {
      "id": "ec_s3_em3_dec22",
-     "title": "Engineering Mathematics 3 · Dec 2022",
+     "title": "Engineering Mathematics 3 · Dec 2022 (E&TC)",
      "year": 2022,
      "scheme": "REV-2019 'C'",
      "file": "extc-sem3-em3-dec-2022.pdf",
@@ -6887,6 +7487,81 @@
      "scheme": "REV-2019 'C'",
      "file": "extc-sem4-em4-may-2022.pdf",
      "size": "263 KB"
+    }
+   ]
+  },
+  {
+   "id": "ee_sem4_em4",
+   "level": "degree",
+   "branches": [
+    "ee"
+   ],
+   "semester": 4,
+   "title": "Engineering Mathematics 4",
+   "papers": [
+    {
+     "id": "ee_s4_em4_dec25",
+     "title": "Engineering Mathematics 4 · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem4-em4-dec-2025.pdf",
+     "size": "230 KB"
+    },
+    {
+     "id": "ee_s4_em4_may25",
+     "title": "Engineering Mathematics 4 · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem4-em4-may-2025.pdf",
+     "size": "208 KB"
+    },
+    {
+     "id": "ee_s4_em4_dec24",
+     "title": "Engineering Mathematics 4 · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem4-em4-dec-2024.pdf",
+     "size": "208 KB"
+    },
+    {
+     "id": "ee_s4_em4_may24",
+     "title": "Engineering Mathematics 4 · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem4-em4-may-2024.pdf",
+     "size": "229 KB"
+    },
+    {
+     "id": "ee_s4_em4_dec23",
+     "title": "Engineering Mathematics 4 · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem4-em4-dec-2023.pdf",
+     "size": "231 KB"
+    },
+    {
+     "id": "ee_s4_em4_may23",
+     "title": "Engineering Mathematics 4 · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem4-em4-may-2023.pdf",
+     "size": "231 KB"
+    },
+    {
+     "id": "ee_s4_em4_dec22",
+     "title": "Engineering Mathematics 4 · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem4-em4-dec-2022.pdf",
+     "size": "216 KB"
+    },
+    {
+     "id": "ee_s4_em4_may22",
+     "title": "Engineering Mathematics 4 · May 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem4-em4-may-2022.pdf",
+     "size": "240 KB"
     }
    ]
   },
