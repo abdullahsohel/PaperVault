@@ -1,5 +1,5 @@
 {
- "revision": 9,
+ "revision": 10,
  "subjects": [
   {
    "id": "aiml_sem5_stat",
@@ -4927,6 +4927,1546 @@
    ]
   },
   {
+   "id": "ee_sem5_cs",
+   "level": "degree",
+   "branch": "ee",
+   "semester": 5,
+   "title": "Control System",
+   "papers": [
+    {
+     "id": "ee_s5_cs_may26",
+     "title": "Control System · May 2026",
+     "year": 2026,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem5-cs-may-2026.pdf",
+     "size": "263 KB"
+    },
+    {
+     "id": "ee_s5_cs_may25",
+     "title": "Control System · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem5-cs-may-2025.pdf",
+     "size": "238 KB"
+    },
+    {
+     "id": "ee_s5_cs_dec24",
+     "title": "Control System · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem5-cs-dec-2024.pdf",
+     "size": "232 KB"
+    },
+    {
+     "id": "ee_s5_cs_may24",
+     "title": "Control System · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem5-cs-may-2024.pdf",
+     "size": "271 KB"
+    },
+    {
+     "id": "ee_s5_cs_dec23",
+     "title": "Control System · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem5-cs-dec-2023.pdf",
+     "size": "257 KB"
+    },
+    {
+     "id": "ee_s5_cs_may23",
+     "title": "Control System · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem5-cs-may-2023.pdf",
+     "size": "494 KB"
+    },
+    {
+     "id": "ee_s5_cs_dec22",
+     "title": "Control System · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem5-cs-dec-2022.pdf",
+     "size": "593 KB"
+    }
+   ]
+  },
+  {
+   "id": "ee_sem5_eam2",
+   "level": "degree",
+   "branch": "ee",
+   "semester": 5,
+   "title": "Electrical AC Machines II",
+   "papers": [
+    {
+     "id": "ee_s5_eam2_may26",
+     "title": "Electrical AC Machines II · May 2026",
+     "year": 2026,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem5-eam2-may-2026.pdf",
+     "size": "190 KB"
+    },
+    {
+     "id": "ee_s5_eam2_dec25",
+     "title": "Electrical AC Machines II · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem5-eam2-dec-2025.pdf",
+     "size": "187 KB"
+    },
+    {
+     "id": "ee_s5_eam2_may25",
+     "title": "Electrical AC Machines II · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem5-eam2-may-2025.pdf",
+     "size": "187 KB"
+    },
+    {
+     "id": "ee_s5_eam2_dec24",
+     "title": "Electrical AC Machines II · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem5-eam2-dec-2024.pdf",
+     "size": "188 KB"
+    },
+    {
+     "id": "ee_s5_eam2_may24",
+     "title": "Electrical AC Machines II · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem5-eam2-may-2024.pdf",
+     "size": "187 KB"
+    },
+    {
+     "id": "ee_s5_eam2_dec23",
+     "title": "Electrical AC Machines II · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem5-eam2-dec-2023.pdf",
+     "size": "188 KB"
+    },
+    {
+     "id": "ee_s5_eam2_may23",
+     "title": "Electrical AC Machines II · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem5-eam2-may-2023.pdf",
+     "size": "189 KB"
+    },
+    {
+     "id": "ee_s5_eam2_dec22",
+     "title": "Electrical AC Machines II · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem5-eam2-dec-2022.pdf",
+     "size": "195 KB"
+    },
+    {
+     "id": "ee_s5_eam2_may22",
+     "title": "Electrical AC Machines II · May 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem5-eam2-may-2022.pdf",
+     "size": "192 KB"
+    }
+   ]
+  },
+  {
+   "id": "ee_sem5_eps2",
+   "level": "degree",
+   "branch": "ee",
+   "semester": 5,
+   "title": "Electric Power Systems II",
+   "papers": [
+    {
+     "id": "ee_s5_eps2_may26",
+     "title": "Electric Power Systems II · May 2026",
+     "year": 2026,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem5-eps2-may-2026.pdf",
+     "size": "208 KB"
+    },
+    {
+     "id": "ee_s5_eps2_dec25",
+     "title": "Electric Power Systems II · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem5-eps2-dec-2025.pdf",
+     "size": "186 KB"
+    },
+    {
+     "id": "ee_s5_eps2_may25",
+     "title": "Electric Power Systems II · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem5-eps2-may-2025.pdf",
+     "size": "186 KB"
+    },
+    {
+     "id": "ee_s5_eps2_dec24",
+     "title": "Electric Power Systems II · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem5-eps2-dec-2024.pdf",
+     "size": "219 KB"
+    },
+    {
+     "id": "ee_s5_eps2_may24",
+     "title": "Electric Power Systems II · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem5-eps2-may-2024.pdf",
+     "size": "186 KB"
+    },
+    {
+     "id": "ee_s5_eps2_dec23",
+     "title": "Electric Power Systems II · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem5-eps2-dec-2023.pdf",
+     "size": "188 KB"
+    },
+    {
+     "id": "ee_s5_eps2_may23",
+     "title": "Electric Power Systems II · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem5-eps2-may-2023.pdf",
+     "size": "214 KB"
+    },
+    {
+     "id": "ee_s5_eps2_dec22",
+     "title": "Electric Power Systems II · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem5-eps2-dec-2022.pdf",
+     "size": "222 KB"
+    },
+    {
+     "id": "ee_s5_eps2_may22",
+     "title": "Electric Power Systems II · May 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem5-eps2-may-2022.pdf",
+     "size": "189 KB"
+    }
+   ]
+  },
+  {
+   "id": "ee_sem5_emfw",
+   "level": "degree",
+   "branch": "ee",
+   "semester": 5,
+   "title": "Electromagnetic Field & Wave",
+   "papers": [
+    {
+     "id": "ee_s5_emfw_may26",
+     "title": "Electromagnetic Field & Wave · May 2026",
+     "year": 2026,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem5-emfw-may-2026.pdf",
+     "size": "191 KB"
+    },
+    {
+     "id": "ee_s5_emfw_dec25",
+     "title": "Electromagnetic Field & Wave · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem5-emfw-dec-2025.pdf",
+     "size": "195 KB"
+    },
+    {
+     "id": "ee_s5_emfw_may25",
+     "title": "Electromagnetic Field & Wave · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem5-emfw-may-2025.pdf",
+     "size": "213 KB"
+    },
+    {
+     "id": "ee_s5_emfw_dec24",
+     "title": "Electromagnetic Field & Wave · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem5-emfw-dec-2024.pdf",
+     "size": "194 KB"
+    },
+    {
+     "id": "ee_s5_emfw_may24",
+     "title": "Electromagnetic Field & Wave · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem5-emfw-may-2024.pdf",
+     "size": "192 KB"
+    },
+    {
+     "id": "ee_s5_emfw_dec23",
+     "title": "Electromagnetic Field & Wave · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem5-emfw-dec-2023.pdf",
+     "size": "191 KB"
+    },
+    {
+     "id": "ee_s5_emfw_may23",
+     "title": "Electromagnetic Field & Wave · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem5-emfw-may-2023.pdf",
+     "size": "193 KB"
+    },
+    {
+     "id": "ee_s5_emfw_dec22",
+     "title": "Electromagnetic Field & Wave · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem5-emfw-dec-2022.pdf",
+     "size": "191 KB"
+    }
+   ]
+  },
+  {
+   "id": "ee_sem5_res",
+   "level": "degree",
+   "branch": "ee",
+   "semester": 5,
+   "title": "Renewable Energy Sources",
+   "papers": [
+    {
+     "id": "ee_s5_res_may26",
+     "title": "Renewable Energy Sources · May 2026",
+     "year": 2026,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem5-res-may-2026.pdf",
+     "size": "187 KB"
+    },
+    {
+     "id": "ee_s5_res_dec25",
+     "title": "Renewable Energy Sources · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem5-res-dec-2025.pdf",
+     "size": "188 KB"
+    },
+    {
+     "id": "ee_s5_res_may25",
+     "title": "Renewable Energy Sources · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem5-res-may-2025.pdf",
+     "size": "185 KB"
+    },
+    {
+     "id": "ee_s5_res_dec24",
+     "title": "Renewable Energy Sources · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem5-res-dec-2024.pdf",
+     "size": "186 KB"
+    },
+    {
+     "id": "ee_s5_res_dec23",
+     "title": "Renewable Energy Sources · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem5-res-dec-2023.pdf",
+     "size": "184 KB"
+    },
+    {
+     "id": "ee_s5_res_may23",
+     "title": "Renewable Energy Sources · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem5-res-may-2023.pdf",
+     "size": "182 KB"
+    },
+    {
+     "id": "ee_s5_res_dec22",
+     "title": "Renewable Energy Sources · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem5-res-dec-2022.pdf",
+     "size": "184 KB"
+    },
+    {
+     "id": "ee_s5_res_may22",
+     "title": "Renewable Energy Sources · May 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem5-res-may-2022.pdf",
+     "size": "193 KB"
+    }
+   ]
+  },
+  {
+   "id": "ee_sem5_ape",
+   "level": "degree",
+   "branch": "ee",
+   "semester": 5,
+   "title": "Advanced Power Electronics",
+   "papers": [
+    {
+     "id": "ee_s5_ape_may22",
+     "title": "Advanced Power Electronics · May 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem5-ape-may-2022.pdf",
+     "size": "211 KB"
+    }
+   ]
+  },
+  {
+   "id": "ee_sem5_adc",
+   "level": "degree",
+   "branch": "ee",
+   "semester": 5,
+   "title": "Analog & Digital Communication",
+   "papers": [
+    {
+     "id": "ee_s5_adc_may22",
+     "title": "Analog & Digital Communication · May 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem5-adc-may-2022.pdf",
+     "size": "196 KB"
+    }
+   ]
+  },
+  {
+   "id": "ee_sem6_csd",
+   "level": "degree",
+   "branch": "ee",
+   "semester": 6,
+   "title": "Control System Design",
+   "papers": [
+    {
+     "id": "ee_s6_csd_dec25",
+     "title": "Control System Design · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem6-csd-dec-2025.pdf",
+     "size": "337 KB"
+    },
+    {
+     "id": "ee_s6_csd_may25",
+     "title": "Control System Design · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem6-csd-may-2025.pdf",
+     "size": "277 KB"
+    },
+    {
+     "id": "ee_s6_csd_dec24",
+     "title": "Control System Design · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem6-csd-dec-2024.pdf",
+     "size": "195 KB"
+    },
+    {
+     "id": "ee_s6_csd_may24",
+     "title": "Control System Design · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem6-csd-may-2024.pdf",
+     "size": "246 KB"
+    },
+    {
+     "id": "ee_s6_csd_dec23",
+     "title": "Control System Design · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem6-csd-dec-2023.pdf",
+     "size": "193 KB"
+    },
+    {
+     "id": "ee_s6_csd_may23",
+     "title": "Control System Design · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem6-csd-may-2023.pdf",
+     "size": "193 KB"
+    },
+    {
+     "id": "ee_s6_csd_dec22",
+     "title": "Control System Design · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem6-csd-dec-2022.pdf",
+     "size": "193 KB"
+    },
+    {
+     "id": "ee_s6_csd_may22",
+     "title": "Control System Design · May 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem6-csd-may-2022.pdf",
+     "size": "215 KB"
+    }
+   ]
+  },
+  {
+   "id": "ee_sem6_ss",
+   "level": "degree",
+   "branch": "ee",
+   "semester": 6,
+   "title": "Signals & Systems",
+   "papers": [
+    {
+     "id": "ee_s6_ss_dec25",
+     "title": "Signals & Systems · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem6-ss-dec-2025.pdf",
+     "size": "190 KB"
+    },
+    {
+     "id": "ee_s6_ss_may25",
+     "title": "Signals & Systems · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem6-ss-may-2025.pdf",
+     "size": "204 KB"
+    },
+    {
+     "id": "ee_s6_ss_dec24",
+     "title": "Signals & Systems · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem6-ss-dec-2024.pdf",
+     "size": "194 KB"
+    },
+    {
+     "id": "ee_s6_ss_may24",
+     "title": "Signals & Systems · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem6-ss-may-2024.pdf",
+     "size": "193 KB"
+    },
+    {
+     "id": "ee_s6_ss_dec23",
+     "title": "Signals & Systems · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem6-ss-dec-2023.pdf",
+     "size": "348 KB"
+    },
+    {
+     "id": "ee_s6_ss_may23",
+     "title": "Signals & Systems · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem6-ss-may-2023.pdf",
+     "size": "242 KB"
+    },
+    {
+     "id": "ee_s6_ss_dec22",
+     "title": "Signals & Systems · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem6-ss-dec-2022.pdf",
+     "size": "200 KB"
+    },
+    {
+     "id": "ee_s6_ss_may22",
+     "title": "Signals & Systems · May 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem6-ss-may-2022.pdf",
+     "size": "206 KB"
+    }
+   ]
+  },
+  {
+   "id": "ee_sem6_psps",
+   "level": "degree",
+   "branch": "ee",
+   "semester": 6,
+   "title": "Power System Protection & Switchgear",
+   "papers": [
+    {
+     "id": "ee_s6_psps_dec25",
+     "title": "Power System Protection & Switchgear · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem6-psps-dec-2025.pdf",
+     "size": "185 KB"
+    },
+    {
+     "id": "ee_s6_psps_may25",
+     "title": "Power System Protection & Switchgear · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem6-psps-may-2025.pdf",
+     "size": "184 KB"
+    },
+    {
+     "id": "ee_s6_psps_dec24",
+     "title": "Power System Protection & Switchgear · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem6-psps-dec-2024.pdf",
+     "size": "183 KB"
+    },
+    {
+     "id": "ee_s6_psps_may24",
+     "title": "Power System Protection & Switchgear · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem6-psps-may-2024.pdf",
+     "size": "185 KB"
+    },
+    {
+     "id": "ee_s6_psps_dec23",
+     "title": "Power System Protection & Switchgear · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem6-psps-dec-2023.pdf",
+     "size": "184 KB"
+    },
+    {
+     "id": "ee_s6_psps_may23",
+     "title": "Power System Protection & Switchgear · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem6-psps-may-2023.pdf",
+     "size": "183 KB"
+    },
+    {
+     "id": "ee_s6_psps_dec22",
+     "title": "Power System Protection & Switchgear · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem6-psps-dec-2022.pdf",
+     "size": "183 KB"
+    },
+    {
+     "id": "ee_s6_psps_may22",
+     "title": "Power System Protection & Switchgear · May 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem6-psps-may-2022.pdf",
+     "size": "190 KB"
+    }
+   ]
+  },
+  {
+   "id": "ee_sem6_mca",
+   "level": "degree",
+   "branch": "ee",
+   "semester": 6,
+   "title": "Microcontroller Applications",
+   "papers": [
+    {
+     "id": "ee_s6_mca_dec25",
+     "title": "Microcontroller Applications · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem6-mca-dec-2025.pdf",
+     "size": "189 KB"
+    },
+    {
+     "id": "ee_s6_mca_may25",
+     "title": "Microcontroller Applications · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem6-mca-may-2025.pdf",
+     "size": "189 KB"
+    },
+    {
+     "id": "ee_s6_mca_dec24",
+     "title": "Microcontroller Applications · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem6-mca-dec-2024.pdf",
+     "size": "188 KB"
+    },
+    {
+     "id": "ee_s6_mca_may24",
+     "title": "Microcontroller Applications · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem6-mca-may-2024.pdf",
+     "size": "188 KB"
+    },
+    {
+     "id": "ee_s6_mca_may23",
+     "title": "Microcontroller Applications · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem6-mca-may-2023.pdf",
+     "size": "188 KB"
+    },
+    {
+     "id": "ee_s6_mca_dec22",
+     "title": "Microcontroller Applications · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem6-mca-dec-2022.pdf",
+     "size": "187 KB"
+    },
+    {
+     "id": "ee_s6_mca_may22",
+     "title": "Microcontroller Applications · May 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem6-mca-may-2022.pdf",
+     "size": "191 KB"
+    }
+   ]
+  },
+  {
+   "id": "ee_sem6_et",
+   "level": "degree",
+   "branch": "ee",
+   "semester": 6,
+   "title": "Electric Traction",
+   "papers": [
+    {
+     "id": "ee_s6_et_dec23",
+     "title": "Electric Traction · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem6-et-dec-2023.pdf",
+     "size": "184 KB"
+    },
+    {
+     "id": "ee_s6_et_dec22",
+     "title": "Electric Traction · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem6-et-dec-2022.pdf",
+     "size": "186 KB"
+    },
+    {
+     "id": "ee_s6_et_may22",
+     "title": "Electric Traction · May 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem6-et-may-2022.pdf",
+     "size": "190 KB"
+    }
+   ]
+  },
+  {
+   "id": "ee_sem6_hve",
+   "level": "degree",
+   "branch": "ee",
+   "semester": 6,
+   "title": "High Voltage Engineering",
+   "papers": [
+    {
+     "id": "ee_s6_hve_may24",
+     "title": "High Voltage Engineering · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem6-hve-may-2024.pdf",
+     "size": "183 KB"
+    },
+    {
+     "id": "ee_s6_hve_dec23",
+     "title": "High Voltage Engineering · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem6-hve-dec-2023.pdf",
+     "size": "183 KB"
+    },
+    {
+     "id": "ee_s6_hve_dec22",
+     "title": "High Voltage Engineering · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem6-hve-dec-2022.pdf",
+     "size": "183 KB"
+    },
+    {
+     "id": "ee_s6_hve_may22",
+     "title": "High Voltage Engineering · May 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem6-hve-may-2022.pdf",
+     "size": "194 KB"
+    }
+   ]
+  },
+  {
+   "id": "ee_sem6_es",
+   "level": "degree",
+   "branch": "ee",
+   "semester": 6,
+   "title": "Energy Storage",
+   "papers": [
+    {
+     "id": "ee_s6_es_dec25",
+     "title": "Energy Storage · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem6-es-dec-2025.pdf",
+     "size": "183 KB"
+    },
+    {
+     "id": "ee_s6_es_may25",
+     "title": "Energy Storage · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem6-es-may-2025.pdf",
+     "size": "184 KB"
+    },
+    {
+     "id": "ee_s6_es_dec24",
+     "title": "Energy Storage · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem6-es-dec-2024.pdf",
+     "size": "182 KB"
+    },
+    {
+     "id": "ee_s6_es_may24",
+     "title": "Energy Storage · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem6-es-may-2024.pdf",
+     "size": "181 KB"
+    },
+    {
+     "id": "ee_s6_es_dec23",
+     "title": "Energy Storage · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem6-es-dec-2023.pdf",
+     "size": "184 KB"
+    },
+    {
+     "id": "ee_s6_es_may23",
+     "title": "Energy Storage · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem6-es-may-2023.pdf",
+     "size": "181 KB"
+    },
+    {
+     "id": "ee_s6_es_dec22",
+     "title": "Energy Storage · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem6-es-dec-2022.pdf",
+     "size": "181 KB"
+    },
+    {
+     "id": "ee_s6_es_may22",
+     "title": "Energy Storage · May 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem6-es-may-2022.pdf",
+     "size": "193 KB"
+    }
+   ]
+  },
+  {
+   "id": "ee_sem6_sem",
+   "level": "degree",
+   "branch": "ee",
+   "semester": 6,
+   "title": "Special Electrical Machine",
+   "papers": [
+    {
+     "id": "ee_s6_sem_dec25",
+     "title": "Special Electrical Machine · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem6-sem-dec-2025.pdf",
+     "size": "181 KB"
+    },
+    {
+     "id": "ee_s6_sem_may25",
+     "title": "Special Electrical Machine · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem6-sem-may-2025.pdf",
+     "size": "182 KB"
+    },
+    {
+     "id": "ee_s6_sem_dec24",
+     "title": "Special Electrical Machine · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem6-sem-dec-2024.pdf",
+     "size": "182 KB"
+    },
+    {
+     "id": "ee_s6_sem_may24",
+     "title": "Special Electrical Machine · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem6-sem-may-2024.pdf",
+     "size": "182 KB"
+    },
+    {
+     "id": "ee_s6_sem_dec23",
+     "title": "Special Electrical Machine · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem6-sem-dec-2023.pdf",
+     "size": "181 KB"
+    },
+    {
+     "id": "ee_s6_sem_may23",
+     "title": "Special Electrical Machine · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem6-sem-may-2023.pdf",
+     "size": "181 KB"
+    },
+    {
+     "id": "ee_s6_sem_dec22",
+     "title": "Special Electrical Machine · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem6-sem-dec-2022.pdf",
+     "size": "182 KB"
+    },
+    {
+     "id": "ee_s6_sem_may22",
+     "title": "Special Electrical Machine · May 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem6-sem-may-2022.pdf",
+     "size": "188 KB"
+    }
+   ]
+  },
+  {
+   "id": "ee_sem7_eps3",
+   "level": "degree",
+   "branch": "ee",
+   "semester": 7,
+   "title": "Electrical Power System 3",
+   "papers": [
+    {
+     "id": "ee_s7_eps3_may26",
+     "title": "Electrical Power System 3 · May 2026",
+     "year": 2026,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem7-eps3-may-2026.pdf",
+     "size": "251 KB"
+    },
+    {
+     "id": "ee_s7_eps3_dec25",
+     "title": "Electrical Power System 3 · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem7-eps3-dec-2025.pdf",
+     "size": "242 KB"
+    },
+    {
+     "id": "ee_s7_eps3_may25",
+     "title": "Electrical Power System 3 · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem7-eps3-may-2025.pdf",
+     "size": "217 KB"
+    },
+    {
+     "id": "ee_s7_eps3_dec24",
+     "title": "Electrical Power System 3 · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem7-eps3-dec-2024.pdf",
+     "size": "219 KB"
+    },
+    {
+     "id": "ee_s7_eps3_may24",
+     "title": "Electrical Power System 3 · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem7-eps3-may-2024.pdf",
+     "size": "217 KB"
+    },
+    {
+     "id": "ee_s7_eps3_dec23",
+     "title": "Electrical Power System 3 · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem7-eps3-dec-2023.pdf",
+     "size": "233 KB"
+    },
+    {
+     "id": "ee_s7_eps3_may23",
+     "title": "Electrical Power System 3 · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem7-eps3-may-2023.pdf",
+     "size": "242 KB"
+    },
+    {
+     "id": "ee_s7_eps3_dec22",
+     "title": "Electrical Power System 3 · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem7-eps3-dec-2022.pdf",
+     "size": "216 KB"
+    }
+   ]
+  },
+  {
+   "id": "ee_sem7_edc",
+   "level": "degree",
+   "branch": "ee",
+   "semester": 7,
+   "title": "Electrical Drives & Control",
+   "papers": [
+    {
+     "id": "ee_s7_edc_may26",
+     "title": "Electrical Drives & Control · May 2026",
+     "year": 2026,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem7-edc-may-2026.pdf",
+     "size": "189 KB"
+    },
+    {
+     "id": "ee_s7_edc_dec25",
+     "title": "Electrical Drives & Control · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem7-edc-dec-2025.pdf",
+     "size": "191 KB"
+    },
+    {
+     "id": "ee_s7_edc_may25",
+     "title": "Electrical Drives & Control · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem7-edc-may-2025.pdf",
+     "size": "191 KB"
+    },
+    {
+     "id": "ee_s7_edc_dec24",
+     "title": "Electrical Drives & Control · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem7-edc-dec-2024.pdf",
+     "size": "190 KB"
+    },
+    {
+     "id": "ee_s7_edc_may24",
+     "title": "Electrical Drives & Control · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem7-edc-may-2024.pdf",
+     "size": "186 KB"
+    },
+    {
+     "id": "ee_s7_edc_dec23",
+     "title": "Electrical Drives & Control · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem7-edc-dec-2023.pdf",
+     "size": "189 KB"
+    },
+    {
+     "id": "ee_s7_edc_may23",
+     "title": "Electrical Drives & Control · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem7-edc-may-2023.pdf",
+     "size": "188 KB"
+    }
+   ]
+  },
+  {
+   "id": "ee_sem7_hvdc",
+   "level": "degree",
+   "branch": "ee",
+   "semester": 7,
+   "title": "HVDC Transmission Systems",
+   "papers": [
+    {
+     "id": "ee_s7_hvdc_may26",
+     "title": "HVDC Transmission Systems · May 2026",
+     "year": 2026,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem7-hvdc-may-2026.pdf",
+     "size": "186 KB"
+    },
+    {
+     "id": "ee_s7_hvdc_dec25",
+     "title": "HVDC Transmission Systems · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem7-hvdc-dec-2025.pdf",
+     "size": "189 KB"
+    },
+    {
+     "id": "ee_s7_hvdc_may25",
+     "title": "HVDC Transmission Systems · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem7-hvdc-may-2025.pdf",
+     "size": "185 KB"
+    },
+    {
+     "id": "ee_s7_hvdc_dec24",
+     "title": "HVDC Transmission Systems · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem7-hvdc-dec-2024.pdf",
+     "size": "184 KB"
+    },
+    {
+     "id": "ee_s7_hvdc_may24",
+     "title": "HVDC Transmission Systems · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem7-hvdc-may-2024.pdf",
+     "size": "186 KB"
+    },
+    {
+     "id": "ee_s7_hvdc_dec23",
+     "title": "HVDC Transmission Systems · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem7-hvdc-dec-2023.pdf",
+     "size": "185 KB"
+    },
+    {
+     "id": "ee_s7_hvdc_may23",
+     "title": "HVDC Transmission Systems · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem7-hvdc-may-2023.pdf",
+     "size": "187 KB"
+    },
+    {
+     "id": "ee_s7_hvdc_dec22",
+     "title": "HVDC Transmission Systems · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem7-hvdc-dec-2022.pdf",
+     "size": "184 KB"
+    }
+   ]
+  },
+  {
+   "id": "ee_sem7_emd",
+   "level": "degree",
+   "branch": "ee",
+   "semester": 7,
+   "title": "Electrical Machine Design",
+   "papers": [
+    {
+     "id": "ee_s7_emd_dec24",
+     "title": "Electrical Machine Design · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem7-emd-dec-2024.pdf",
+     "size": "188 KB"
+    },
+    {
+     "id": "ee_s7_emd_may24",
+     "title": "Electrical Machine Design · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem7-emd-may-2024.pdf",
+     "size": "189 KB"
+    },
+    {
+     "id": "ee_s7_emd_dec23",
+     "title": "Electrical Machine Design · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem7-emd-dec-2023.pdf",
+     "size": "190 KB"
+    },
+    {
+     "id": "ee_s7_emd_may23",
+     "title": "Electrical Machine Design · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem7-emd-may-2023.pdf",
+     "size": "188 KB"
+    },
+    {
+     "id": "ee_s7_emd_dec22",
+     "title": "Electrical Machine Design · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem7-emd-dec-2022.pdf",
+     "size": "188 KB"
+    }
+   ]
+  },
+  {
+   "id": "ee_sem7_psdc",
+   "level": "degree",
+   "branch": "ee",
+   "semester": 7,
+   "title": "Power System Dynamics & Control",
+   "papers": [
+    {
+     "id": "ee_s7_psdc_dec23",
+     "title": "Power System Dynamics & Control · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem7-psdc-dec-2023.pdf",
+     "size": "182 KB"
+    }
+   ]
+  },
+  {
+   "id": "ee_sem7_mgsg",
+   "level": "degree",
+   "branch": "ee",
+   "semester": 7,
+   "title": "Microgrid & Smart-grid",
+   "papers": [
+    {
+     "id": "ee_s7_mgsg_may26",
+     "title": "Microgrid & Smart-grid · May 2026",
+     "year": 2026,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem7-mgsg-may-2026.pdf",
+     "size": "184 KB"
+    },
+    {
+     "id": "ee_s7_mgsg_dec25",
+     "title": "Microgrid & Smart-grid · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem7-mgsg-dec-2025.pdf",
+     "size": "185 KB"
+    },
+    {
+     "id": "ee_s7_mgsg_may25",
+     "title": "Microgrid & Smart-grid · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem7-mgsg-may-2025.pdf",
+     "size": "185 KB"
+    },
+    {
+     "id": "ee_s7_mgsg_dec24",
+     "title": "Microgrid & Smart-grid · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem7-mgsg-dec-2024.pdf",
+     "size": "181 KB"
+    },
+    {
+     "id": "ee_s7_mgsg_dec23",
+     "title": "Microgrid & Smart-grid · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem7-mgsg-dec-2023.pdf",
+     "size": "182 KB"
+    },
+    {
+     "id": "ee_s7_mgsg_may23",
+     "title": "Microgrid & Smart-grid · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem7-mgsg-may-2023.pdf",
+     "size": "183 KB"
+    },
+    {
+     "id": "ee_s7_mgsg_dec22",
+     "title": "Microgrid & Smart-grid · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem7-mgsg-dec-2022.pdf",
+     "size": "183 KB"
+    }
+   ]
+  },
+  {
+   "id": "ee_sem7_iot",
+   "level": "degree",
+   "branch": "ee",
+   "semester": 7,
+   "title": "Internet of Things",
+   "papers": [
+    {
+     "id": "ee_s7_iot_may26",
+     "title": "Internet of Things · May 2026",
+     "year": 2026,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem7-iot-may-2026.pdf",
+     "size": "185 KB"
+    },
+    {
+     "id": "ee_s7_iot_dec25",
+     "title": "Internet of Things · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem7-iot-dec-2025.pdf",
+     "size": "184 KB"
+    },
+    {
+     "id": "ee_s7_iot_may25",
+     "title": "Internet of Things · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem7-iot-may-2025.pdf",
+     "size": "186 KB"
+    },
+    {
+     "id": "ee_s7_iot_dec24",
+     "title": "Internet of Things · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem7-iot-dec-2024.pdf",
+     "size": "185 KB"
+    },
+    {
+     "id": "ee_s7_iot_may24",
+     "title": "Internet of Things · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem7-iot-may-2024.pdf",
+     "size": "185 KB"
+    },
+    {
+     "id": "ee_s7_iot_dec23",
+     "title": "Internet of Things · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem7-iot-dec-2023.pdf",
+     "size": "186 KB"
+    },
+    {
+     "id": "ee_s7_iot_may23",
+     "title": "Internet of Things · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem7-iot-may-2023.pdf",
+     "size": "185 KB"
+    },
+    {
+     "id": "ee_s7_iot_dec22",
+     "title": "Internet of Things · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem7-iot-dec-2022.pdf",
+     "size": "183 KB"
+    }
+   ]
+  },
+  {
+   "id": "ee_sem7_aiml",
+   "level": "degree",
+   "branch": "ee",
+   "semester": 7,
+   "title": "Artificial Intelligence & Machine Learning",
+   "papers": [
+    {
+     "id": "ee_s7_aiml_may24",
+     "title": "Artificial Intelligence & Machine Learning · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem7-aiml-may-2024.pdf",
+     "size": "338 KB"
+    },
+    {
+     "id": "ee_s7_aiml_dec23",
+     "title": "Artificial Intelligence & Machine Learning · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem7-aiml-dec-2023.pdf",
+     "size": "349 KB"
+    },
+    {
+     "id": "ee_s7_aiml_dec22",
+     "title": "Artificial Intelligence & Machine Learning · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem7-aiml-dec-2022.pdf",
+     "size": "334 KB"
+    }
+   ]
+  },
+  {
+   "id": "ee_sem8_esdma",
+   "level": "degree",
+   "branch": "ee",
+   "semester": 8,
+   "title": "Electrical System Design, Management & Auditing",
+   "papers": [
+    {
+     "id": "ee_s8_esdma_may25",
+     "title": "Electrical System Design, Management & Auditing · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem8-esdma-may-2025.pdf",
+     "size": "205 KB"
+    },
+    {
+     "id": "ee_s8_esdma_dec24",
+     "title": "Electrical System Design, Management & Auditing · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem8-esdma-dec-2024.pdf",
+     "size": "3051 KB"
+    },
+    {
+     "id": "ee_s8_esdma_may24",
+     "title": "Electrical System Design, Management & Auditing · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem8-esdma-may-2024.pdf",
+     "size": "3329 KB"
+    },
+    {
+     "id": "ee_s8_esdma_dec23",
+     "title": "Electrical System Design, Management & Auditing · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem8-esdma-dec-2023.pdf",
+     "size": "183 KB"
+    },
+    {
+     "id": "ee_s8_esdma_may23",
+     "title": "Electrical System Design, Management & Auditing · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem8-esdma-may-2023.pdf",
+     "size": "1122 KB"
+    }
+   ]
+  },
+  {
+   "id": "ee_sem8_pqf",
+   "level": "degree",
+   "branch": "ee",
+   "semester": 8,
+   "title": "Power Quality & FACTS",
+   "papers": [
+    {
+     "id": "ee_s8_pqf_dec25",
+     "title": "Power Quality & FACTS · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem8-pqf-dec-2025.pdf",
+     "size": "185 KB"
+    },
+    {
+     "id": "ee_s8_pqf_may25",
+     "title": "Power Quality & FACTS · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem8-pqf-may-2025.pdf",
+     "size": "183 KB"
+    },
+    {
+     "id": "ee_s8_pqf_dec24",
+     "title": "Power Quality & FACTS · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem8-pqf-dec-2024.pdf",
+     "size": "185 KB"
+    },
+    {
+     "id": "ee_s8_pqf_may24",
+     "title": "Power Quality & FACTS · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem8-pqf-may-2024.pdf",
+     "size": "184 KB"
+    },
+    {
+     "id": "ee_s8_pqf_dec23",
+     "title": "Power Quality & FACTS · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem8-pqf-dec-2023.pdf",
+     "size": "183 KB"
+    }
+   ]
+  },
+  {
+   "id": "ee_sem8_aed",
+   "level": "degree",
+   "branch": "ee",
+   "semester": 8,
+   "title": "Advanced Electric Drives",
+   "papers": [
+    {
+     "id": "ee_s8_aed_dec23",
+     "title": "Advanced Electric Drives · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem8-aed-dec-2023.pdf",
+     "size": "183 KB"
+    }
+   ]
+  },
+  {
+   "id": "ee_sem8_pspr",
+   "level": "degree",
+   "branch": "ee",
+   "semester": 8,
+   "title": "Power System Planning & Reliability",
+   "papers": [
+    {
+     "id": "ee_s8_pspr_may25",
+     "title": "Power System Planning & Reliability · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem8-pspr-may-2025.pdf",
+     "size": "191 KB"
+    },
+    {
+     "id": "ee_s8_pspr_dec24",
+     "title": "Power System Planning & Reliability · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem8-pspr-dec-2024.pdf",
+     "size": "194 KB"
+    },
+    {
+     "id": "ee_s8_pspr_may24",
+     "title": "Power System Planning & Reliability · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem8-pspr-may-2024.pdf",
+     "size": "188 KB"
+    },
+    {
+     "id": "ee_s8_pspr_dec23",
+     "title": "Power System Planning & Reliability · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem8-pspr-dec-2023.pdf",
+     "size": "195 KB"
+    },
+    {
+     "id": "ee_s8_pspr_may23",
+     "title": "Power System Planning & Reliability · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem8-pspr-may-2023.pdf",
+     "size": "194 KB"
+    }
+   ]
+  },
+  {
+   "id": "ee_sem8_evsd",
+   "level": "degree",
+   "branch": "ee",
+   "semester": 8,
+   "title": "Electric Vehicle System Design",
+   "papers": [
+    {
+     "id": "ee_s8_evsd_dec25",
+     "title": "Electric Vehicle System Design · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "ee-sem8-evsd-dec-2025.pdf",
+     "size": "183 KB"
+    }
+   ]
+  },
+  {
    "id": "it_sem3_pcpf",
    "level": "degree",
    "branch": "it",
@@ -7858,7 +9398,8 @@
     "cs",
     "it",
     "aiml",
-    "ec"
+    "ec",
+    "ee"
    ]
   },
   {
@@ -7905,11 +9446,53 @@
    "branches": [
     "cs",
     "it",
-    "aiml"
+    "aiml",
+    "ec",
+    "ee"
    ],
    "semester": 7,
    "title": "Energy Audit & Management",
    "papers": [
+    {
+     "id": "it_s7_eam_may26",
+     "title": "Energy Audit & Management · May 2026",
+     "year": 2026,
+     "scheme": "REV-2019 'C'",
+     "file": "it-sem7-eam-may-2026.pdf",
+     "size": "193 KB"
+    },
+    {
+     "id": "it_s7_eam_dec25",
+     "title": "Energy Audit & Management · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "it-sem7-eam-dec-2025.pdf",
+     "size": "199 KB"
+    },
+    {
+     "id": "it_s7_eam_may25",
+     "title": "Energy Audit & Management · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "it-sem7-eam-may-2025.pdf",
+     "size": "200 KB"
+    },
+    {
+     "id": "it_s7_eam_dec24",
+     "title": "Energy Audit & Management · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "it-sem7-eam-dec-2024.pdf",
+     "size": "194 KB"
+    },
+    {
+     "id": "it_s7_eam_may24",
+     "title": "Energy Audit & Management · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "it-sem7-eam-may-2024.pdf",
+     "size": "185 KB"
+    },
     {
      "id": "it_s7_eam_dec23",
      "title": "Energy Audit & Management · Dec 2023",
@@ -7917,6 +9500,22 @@
      "scheme": "REV-2019 'C'",
      "file": "it-sem7-eam-dec-2023.pdf",
      "size": "194 KB"
+    },
+    {
+     "id": "it_s7_eam_may23",
+     "title": "Energy Audit & Management · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "it-sem7-eam-may-2023.pdf",
+     "size": "183 KB"
+    },
+    {
+     "id": "it_s7_eam_dec22",
+     "title": "Energy Audit & Management · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "it-sem7-eam-dec-2022.pdf",
+     "size": "191 KB"
     }
    ]
   },
@@ -7991,7 +9590,8 @@
     "cs",
     "it",
     "aiml",
-    "ec"
+    "ec",
+    "ee"
    ]
   },
   {
@@ -8059,7 +9659,8 @@
     "cs",
     "it",
     "aiml",
-    "ec"
+    "ec",
+    "ee"
    ]
   },
   {
@@ -8113,7 +9714,8 @@
     "cs",
     "it",
     "aiml",
-    "ec"
+    "ec",
+    "ee"
    ]
   },
   {
@@ -8159,7 +9761,8 @@
     "cs",
     "it",
     "aiml",
-    "ec"
+    "ec",
+    "ee"
    ]
   },
   {
@@ -8189,7 +9792,8 @@
     "cs",
     "it",
     "aiml",
-    "ec"
+    "ec",
+    "ee"
    ]
   },
   {
@@ -8221,7 +9825,8 @@
     "cs",
     "it",
     "aiml",
-    "ec"
+    "ec",
+    "ee"
    ],
    "semester": 8,
    "title": "Human Resource Management",
@@ -8243,7 +9848,8 @@
     "cs",
     "it",
     "aiml",
-    "ec"
+    "ec",
+    "ee"
    ],
    "semester": 8,
    "title": "IPR & Patenting",
