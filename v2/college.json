@@ -1,5 +1,5 @@
 {
- "revision": 10,
+ "revision": 11,
  "subjects": [
   {
    "id": "aiml_sem5_stat",
@@ -8476,6 +8476,598 @@
    ]
   },
   {
+   "id": "me_sem3_mm",
+   "level": "degree",
+   "branch": "me",
+   "semester": 3,
+   "title": "Material Metallurgy",
+   "papers": [
+    {
+     "id": "me_s3_mm_may26",
+     "title": "Material Metallurgy · May 2026",
+     "year": 2026,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem3-mm-may-2026.pdf",
+     "size": "187 KB"
+    },
+    {
+     "id": "me_s3_mm_dec25",
+     "title": "Material Metallurgy · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem3-mm-dec-2025.pdf",
+     "size": "189 KB"
+    },
+    {
+     "id": "me_s3_mm_may25",
+     "title": "Material Metallurgy · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem3-mm-may-2025.pdf",
+     "size": "185 KB"
+    },
+    {
+     "id": "me_s3_mm_dec24",
+     "title": "Material Metallurgy · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem3-mm-dec-2024.pdf",
+     "size": "185 KB"
+    },
+    {
+     "id": "me_s3_mm_may24",
+     "title": "Material Metallurgy · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem3-mm-may-2024.pdf",
+     "size": "186 KB"
+    },
+    {
+     "id": "me_s3_mm_dec23",
+     "title": "Material Metallurgy · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem3-mm-dec-2023.pdf",
+     "size": "184 KB"
+    },
+    {
+     "id": "me_s3_mm_may23",
+     "title": "Material Metallurgy · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem3-mm-may-2023.pdf",
+     "size": "186 KB"
+    },
+    {
+     "id": "me_s3_mm_dec22",
+     "title": "Material Metallurgy · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem3-mm-dec-2022.pdf",
+     "size": "185 KB"
+    }
+   ]
+  },
+  {
+   "id": "me_sem3_pp",
+   "level": "degree",
+   "branch": "me",
+   "semester": 3,
+   "title": "Production Process",
+   "papers": [
+    {
+     "id": "me_s3_pp_may26",
+     "title": "Production Process · May 2026",
+     "year": 2026,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem3-pp-may-2026.pdf",
+     "size": "183 KB"
+    },
+    {
+     "id": "me_s3_pp_dec25",
+     "title": "Production Process · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem3-pp-dec-2025.pdf",
+     "size": "182 KB"
+    },
+    {
+     "id": "me_s3_pp_may25",
+     "title": "Production Process · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem3-pp-may-2025.pdf",
+     "size": "183 KB"
+    },
+    {
+     "id": "me_s3_pp_dec24",
+     "title": "Production Process · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem3-pp-dec-2024.pdf",
+     "size": "187 KB"
+    },
+    {
+     "id": "me_s3_pp_may24",
+     "title": "Production Process · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem3-pp-may-2024.pdf",
+     "size": "185 KB"
+    },
+    {
+     "id": "me_s3_pp_dec23",
+     "title": "Production Process · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem3-pp-dec-2023.pdf",
+     "size": "183 KB"
+    },
+    {
+     "id": "me_s3_pp_may23",
+     "title": "Production Process · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem3-pp-may-2023.pdf",
+     "size": "184 KB"
+    },
+    {
+     "id": "me_s3_pp_dec22",
+     "title": "Production Process · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem3-pp-dec-2022.pdf",
+     "size": "184 KB"
+    }
+   ]
+  },
+  {
+   "id": "me_sem3_som",
+   "level": "degree",
+   "branch": "me",
+   "semester": 3,
+   "title": "Strength of Materials",
+   "papers": [
+    {
+     "id": "me_s3_som_may26",
+     "title": "Strength of Materials · May 2026",
+     "year": 2026,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem3-som-may-2026.pdf",
+     "size": "489 KB"
+    },
+    {
+     "id": "me_s3_som_dec25",
+     "title": "Strength of Materials · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem3-som-dec-2025.pdf",
+     "size": "253 KB"
+    },
+    {
+     "id": "me_s3_som_may25",
+     "title": "Strength of Materials · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem3-som-may-2025.pdf",
+     "size": "312 KB"
+    },
+    {
+     "id": "me_s3_som_dec24",
+     "title": "Strength of Materials · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem3-som-dec-2024.pdf",
+     "size": "369 KB"
+    },
+    {
+     "id": "me_s3_som_may24",
+     "title": "Strength of Materials · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem3-som-may-2024.pdf",
+     "size": "611 KB"
+    },
+    {
+     "id": "me_s3_som_dec23",
+     "title": "Strength of Materials · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem3-som-dec-2023.pdf",
+     "size": "473 KB"
+    },
+    {
+     "id": "me_s3_som_may23",
+     "title": "Strength of Materials · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem3-som-may-2023.pdf",
+     "size": "436 KB"
+    },
+    {
+     "id": "me_s3_som_dec22",
+     "title": "Strength of Materials · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem3-som-dec-2022.pdf",
+     "size": "714 KB"
+    },
+    {
+     "id": "me_s3_som_may22",
+     "title": "Strength of Materials · May 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem3-som-may-2022.pdf",
+     "size": "249 KB"
+    }
+   ]
+  },
+  {
+   "id": "me_sem3_td",
+   "level": "degree",
+   "branch": "me",
+   "semester": 3,
+   "title": "Thermodynamics",
+   "papers": [
+    {
+     "id": "me_s3_td_may26",
+     "title": "Thermodynamics · May 2026",
+     "year": 2026,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem3-td-may-2026.pdf",
+     "size": "193 KB"
+    },
+    {
+     "id": "me_s3_td_dec25",
+     "title": "Thermodynamics · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem3-td-dec-2025.pdf",
+     "size": "191 KB"
+    },
+    {
+     "id": "me_s3_td_may25",
+     "title": "Thermodynamics · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem3-td-may-2025.pdf",
+     "size": "191 KB"
+    },
+    {
+     "id": "me_s3_td_dec24",
+     "title": "Thermodynamics · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem3-td-dec-2024.pdf",
+     "size": "192 KB"
+    },
+    {
+     "id": "me_s3_td_may24",
+     "title": "Thermodynamics · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem3-td-may-2024.pdf",
+     "size": "191 KB"
+    },
+    {
+     "id": "me_s3_td_dec23",
+     "title": "Thermodynamics · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem3-td-dec-2023.pdf",
+     "size": "190 KB"
+    },
+    {
+     "id": "me_s3_td_may23",
+     "title": "Thermodynamics · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem3-td-may-2023.pdf",
+     "size": "190 KB"
+    },
+    {
+     "id": "me_s3_td_dec22",
+     "title": "Thermodynamics · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem3-td-dec-2022.pdf",
+     "size": "192 KB"
+    }
+   ]
+  },
+  {
+   "id": "me_sem4_flm",
+   "level": "degree",
+   "branch": "me",
+   "semester": 4,
+   "title": "Fluid Mechanics",
+   "papers": [
+    {
+     "id": "me_s4_flm_dec25",
+     "title": "Fluid Mechanics · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem4-flm-dec-2025.pdf",
+     "size": "372 KB"
+    },
+    {
+     "id": "me_s4_flm_may25",
+     "title": "Fluid Mechanics · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem4-flm-may-2025.pdf",
+     "size": "207 KB"
+    },
+    {
+     "id": "me_s4_flm_dec24",
+     "title": "Fluid Mechanics · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem4-flm-dec-2024.pdf",
+     "size": "320 KB"
+    },
+    {
+     "id": "me_s4_flm_may24",
+     "title": "Fluid Mechanics · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem4-flm-may-2024.pdf",
+     "size": "197 KB"
+    },
+    {
+     "id": "me_s4_flm_dec23",
+     "title": "Fluid Mechanics · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem4-flm-dec-2023.pdf",
+     "size": "211 KB"
+    },
+    {
+     "id": "me_s4_flm_may23",
+     "title": "Fluid Mechanics · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem4-flm-may-2023.pdf",
+     "size": "217 KB"
+    },
+    {
+     "id": "me_s4_flm_dec22",
+     "title": "Fluid Mechanics · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem4-flm-dec-2022.pdf",
+     "size": "201 KB"
+    },
+    {
+     "id": "me_s4_flm_may22",
+     "title": "Fluid Mechanics · May 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem4-flm-may-2022.pdf",
+     "size": "329 KB"
+    }
+   ]
+  },
+  {
+   "id": "me_sem4_kom",
+   "level": "degree",
+   "branch": "me",
+   "semester": 4,
+   "title": "Kinematics of Machinery",
+   "papers": [
+    {
+     "id": "me_s4_kom_dec25",
+     "title": "Kinematics of Machinery · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem4-kom-dec-2025.pdf",
+     "size": "267 KB"
+    },
+    {
+     "id": "me_s4_kom_may25",
+     "title": "Kinematics of Machinery · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem4-kom-may-2025.pdf",
+     "size": "353 KB"
+    },
+    {
+     "id": "me_s4_kom_dec24",
+     "title": "Kinematics of Machinery · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem4-kom-dec-2024.pdf",
+     "size": "228 KB"
+    },
+    {
+     "id": "me_s4_kom_may24",
+     "title": "Kinematics of Machinery · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem4-kom-may-2024.pdf",
+     "size": "452 KB"
+    },
+    {
+     "id": "me_s4_kom_dec23",
+     "title": "Kinematics of Machinery · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem4-kom-dec-2023.pdf",
+     "size": "322 KB"
+    },
+    {
+     "id": "me_s4_kom_may23",
+     "title": "Kinematics of Machinery · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem4-kom-may-2023.pdf",
+     "size": "557 KB"
+    },
+    {
+     "id": "me_s4_kom_dec22",
+     "title": "Kinematics of Machinery · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem4-kom-dec-2022.pdf",
+     "size": "485 KB"
+    },
+    {
+     "id": "me_s4_kom_may22",
+     "title": "Kinematics of Machinery · May 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem4-kom-may-2022.pdf",
+     "size": "285 KB"
+    }
+   ]
+  },
+  {
+   "id": "me_sem4_cadcam",
+   "level": "degree",
+   "branch": "me",
+   "semester": 4,
+   "title": "CAD/CAM",
+   "papers": [
+    {
+     "id": "me_s4_cadcam_dec25",
+     "title": "CAD/CAM · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem4-cadcam-dec-2025.pdf",
+     "size": "362 KB"
+    },
+    {
+     "id": "me_s4_cadcam_may25",
+     "title": "CAD/CAM · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem4-cadcam-may-2025.pdf",
+     "size": "668 KB"
+    },
+    {
+     "id": "me_s4_cadcam_dec24",
+     "title": "CAD/CAM · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem4-cadcam-dec-2024.pdf",
+     "size": "511 KB"
+    },
+    {
+     "id": "me_s4_cadcam_may24",
+     "title": "CAD/CAM · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem4-cadcam-may-2024.pdf",
+     "size": "554 KB"
+    },
+    {
+     "id": "me_s4_cadcam_dec23",
+     "title": "CAD/CAM · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem4-cadcam-dec-2023.pdf",
+     "size": "586 KB"
+    },
+    {
+     "id": "me_s4_cadcam_may23",
+     "title": "CAD/CAM · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem4-cadcam-may-2023.pdf",
+     "size": "194 KB"
+    },
+    {
+     "id": "me_s4_cadcam_dec22",
+     "title": "CAD/CAM · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem4-cadcam-dec-2022.pdf",
+     "size": "283 KB"
+    },
+    {
+     "id": "me_s4_cadcam_may22",
+     "title": "CAD/CAM · May 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem4-cadcam-may-2022.pdf",
+     "size": "370 KB"
+    }
+   ]
+  },
+  {
+   "id": "me_sem4_ie",
+   "level": "degree",
+   "branch": "me",
+   "semester": 4,
+   "title": "Industrial Electronics",
+   "papers": [
+    {
+     "id": "me_s4_ie_dec25",
+     "title": "Industrial Electronics · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem4-ie-dec-2025.pdf",
+     "size": "185 KB"
+    },
+    {
+     "id": "me_s4_ie_may25",
+     "title": "Industrial Electronics · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem4-ie-may-2025.pdf",
+     "size": "187 KB"
+    },
+    {
+     "id": "me_s4_ie_dec24",
+     "title": "Industrial Electronics · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem4-ie-dec-2024.pdf",
+     "size": "185 KB"
+    },
+    {
+     "id": "me_s4_ie_may24",
+     "title": "Industrial Electronics · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem4-ie-may-2024.pdf",
+     "size": "185 KB"
+    },
+    {
+     "id": "me_s4_ie_dec23",
+     "title": "Industrial Electronics · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem4-ie-dec-2023.pdf",
+     "size": "183 KB"
+    },
+    {
+     "id": "me_s4_ie_may23",
+     "title": "Industrial Electronics · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem4-ie-may-2023.pdf",
+     "size": "186 KB"
+    },
+    {
+     "id": "me_s4_ie_dec22",
+     "title": "Industrial Electronics · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem4-ie-dec-2022.pdf",
+     "size": "184 KB"
+    },
+    {
+     "id": "me_s4_ie_may22",
+     "title": "Industrial Electronics · May 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem4-ie-may-2022.pdf",
+     "size": "194 KB"
+    }
+   ]
+  },
+  {
    "id": "cs_sem3_ds",
    "level": "degree",
    "semester": 3,
@@ -8888,6 +9480,89 @@
    ]
   },
   {
+   "id": "me_sem3_em3",
+   "level": "degree",
+   "branches": [
+    "me"
+   ],
+   "semester": 3,
+   "title": "Engineering Mathematics III",
+   "papers": [
+    {
+     "id": "me_s3_em3_may26",
+     "title": "Engineering Mathematics III · May 2026",
+     "year": 2026,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem3-em3-may-2026.pdf",
+     "size": "217 KB"
+    },
+    {
+     "id": "me_s3_em3_dec25",
+     "title": "Engineering Mathematics III · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem3-em3-dec-2025.pdf",
+     "size": "217 KB"
+    },
+    {
+     "id": "me_s3_em3_may25",
+     "title": "Engineering Mathematics III · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem3-em3-may-2025.pdf",
+     "size": "215 KB"
+    },
+    {
+     "id": "me_s3_em3_dec24",
+     "title": "Engineering Mathematics III · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem3-em3-dec-2024.pdf",
+     "size": "218 KB"
+    },
+    {
+     "id": "me_s3_em3_may24",
+     "title": "Engineering Mathematics III · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem3-em3-may-2024.pdf",
+     "size": "227 KB"
+    },
+    {
+     "id": "me_s3_em3_dec23",
+     "title": "Engineering Mathematics III · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem3-em3-dec-2023.pdf",
+     "size": "254 KB"
+    },
+    {
+     "id": "me_s3_em3_may23",
+     "title": "Engineering Mathematics III · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem3-em3-may-2023.pdf",
+     "size": "223 KB"
+    },
+    {
+     "id": "me_s3_em3_dec22",
+     "title": "Engineering Mathematics III · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem3-em3-dec-2022.pdf",
+     "size": "232 KB"
+    },
+    {
+     "id": "me_s3_em3_may22",
+     "title": "Engineering Mathematics III · May 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem3-em3-may-2022.pdf",
+     "size": "225 KB"
+    }
+   ]
+  },
+  {
    "id": "cs_sem4_em4",
    "level": "degree",
    "semester": 4,
@@ -9102,6 +9777,81 @@
      "scheme": "REV-2019 'C'",
      "file": "ee-sem4-em4-may-2022.pdf",
      "size": "240 KB"
+    }
+   ]
+  },
+  {
+   "id": "me_sem4_em4",
+   "level": "degree",
+   "branches": [
+    "me"
+   ],
+   "semester": 4,
+   "title": "Engineering Mathematics IV",
+   "papers": [
+    {
+     "id": "me_s4_em4_dec25",
+     "title": "Engineering Mathematics IV · Dec 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem4-em4-dec-2025.pdf",
+     "size": "232 KB"
+    },
+    {
+     "id": "me_s4_em4_may25",
+     "title": "Engineering Mathematics IV · May 2025",
+     "year": 2025,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem4-em4-may-2025.pdf",
+     "size": "229 KB"
+    },
+    {
+     "id": "me_s4_em4_dec24",
+     "title": "Engineering Mathematics IV · Dec 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem4-em4-dec-2024.pdf",
+     "size": "230 KB"
+    },
+    {
+     "id": "me_s4_em4_may24",
+     "title": "Engineering Mathematics IV · May 2024",
+     "year": 2024,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem4-em4-may-2024.pdf",
+     "size": "228 KB"
+    },
+    {
+     "id": "me_s4_em4_dec23",
+     "title": "Engineering Mathematics IV · Dec 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem4-em4-dec-2023.pdf",
+     "size": "234 KB"
+    },
+    {
+     "id": "me_s4_em4_may23",
+     "title": "Engineering Mathematics IV · May 2023",
+     "year": 2023,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem4-em4-may-2023.pdf",
+     "size": "235 KB"
+    },
+    {
+     "id": "me_s4_em4_dec22",
+     "title": "Engineering Mathematics IV · Dec 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem4-em4-dec-2022.pdf",
+     "size": "229 KB"
+    },
+    {
+     "id": "me_s4_em4_may22",
+     "title": "Engineering Mathematics IV · May 2022",
+     "year": 2022,
+     "scheme": "REV-2019 'C'",
+     "file": "me-sem4-em4-may-2022.pdf",
+     "size": "259 KB"
     }
    ]
   },
